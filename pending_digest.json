@@ -1,31 +1,97 @@
 {
-  "run_label": "11/30 07:00",
+  "run_label": "11/30 19:00",
   "politics_economy": [
     {
-      "title": "文部科学相への問責決議案、参院でわずか4票差で否決",
-      "summary": "政治資金パーティーを巡る問題を抱える文部科学相への問責決議案を野党が参院に提出したが、本会議でわずか4票差で否決された。野党は今後も追及を続ける姿勢で、高市政権には火種が残る形となった。(11/29報道)",
+      "title": "消費税減税法案、会期末まで2週間切る 与野党協議が活発化",
+      "summary": "臨時国会の会期末(12月中旬)まで2週間を切り、与党は食料品の消費税減税関連法案の今国会成立を目指し、野党との論戦・協議を活発化させている。(11/30午後報道)",
+      "source": "NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261130de83390"
+    },
+    {
+      "title": "衆院定数31削減法案、与党は委員会採決求め野党は質疑重視",
+      "summary": "自民・維新・国民3党提出の衆院定数31削減法案について、与党は特別委員会での早期採決を求めたが野党は質疑を聞いた上での判断を主張。この後同日中に3党の賛成で委員会可決に至ったと報じられている。(11/30報道)",
+      "source": "NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261130de83764"
+    },
+    {
+      "title": "日銀・植田総裁発言で12月利上げ観測強まる",
+      "summary": "日銀の植田総裁が講演で、次回会合を含め毎回の金融政策決定会合で適切に判断する考えを示し、市場は12月17〜18日の会合での利上げ確率を約86%とみている。(11/30報道)",
       "source": "The Japan Times",
-      "link": "https://japantimes.co.jp/news/2026/11/29/japan/politics/japan-controversy-censure-motion-defeat"
+      "link": "https://www.japantimes.co.jp/business/2026/11/30/economy/boj-ueda-december-rate-hike/"
+    },
+    {
+      "title": "10月の鉱工業生産、在庫調整響き予想外に低下",
+      "summary": "10月の鉱工業生産指数は前月比1.6%低下し市場予想に反して悪化。半導体製造装置や航空機関連部品の生産減少が主因とされるが、基調としては底堅さを指摘するエコノミストもいる。(11/30報道)",
+      "source": "The Japan Times",
+      "link": "https://www.japantimes.co.jp/business/2026/11/30/economy/industrial-production-october/"
+    },
+    {
+      "title": "来年4月の消費税減税前に食料品の値上げラッシュも",
+      "summary": "2027年4月の飲食料品消費税率引き下げを前に、食品メーカー各社が値上げを計画しており、来年1〜4月にかけて4,000品目超の価格上昇が見込まれると報じられている。(11/30報道)",
+      "source": "NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261130de83888"
     }
   ],
   "tech": [
     {
-      "title": "中国の半導体パッケージング企業Xinde、米輸出規制とAI需要を追い風に台湾勢との差縮小へ",
-      "summary": "香港上場を果たした中国本土の半導体パッケージング企業Xindeが、米国の対中輸出規制強化とAI需要の高まりを背景に、台湾の大手半導体企業との技術差を縮めようとしていると報じられた。(11/29報道)",
-      "source": "urgent.news",
-      "link": "https://urgent.news/2026/11/29/mainland-chinese-chip-packager-xinde-banks-on-us-curbs-ai-boom-to"
+      "title": "エヌビディア、フアン氏CEO電撃復帰の波紋 AIブームの行方は",
+      "summary": "11月12日に辞任したエヌビディアのジェンスン・フアン氏が電撃的にCEOに復帰し、その波紋をNHKの時論公論が分析。取締役会は復帰を一度否定していたが、従業員・投資家の声を受けた急転劇となった。(11/30報道)",
+      "source": "NHKニュース(時論公論)",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261130de83526"
     },
     {
-      "title": "中国Moonshot AI、インドネシア経由のNvidia Blackwell GPUレンタル契約(約1.5億ドル)を解消",
-      "summary": "Kimiシリーズを手がける中国AI企業Moonshot AIが、米国によるリモートアクセス規制強化を受け、東南アジアのデータセンター経由で確保していたNvidia Blackwell Ultra B300 GPUのレンタル契約(約1.5億ドル規模)を解消したと報じられた。(11月下旬報道)",
-      "source": "LetsDataScience",
-      "link": "https://letsdatascience.com/news/moonshot-ai-reportedly-scraps-150-million-nvidia-blackwell-d-c4f4c35a"
+      "title": "東京株式市場、AI・半導体関連株を中心に買い戻しが続く",
+      "summary": "11月30日の東京株式市場では、エヌビディアCEO復帰などを受けてAI・半導体関連銘柄中心に買い戻しが広がり、日経平均は午前の時点で先週末比754円高となった。(11/30報道)",
+      "source": "NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261130de83540"
     },
     {
-      "title": "DRAM・HBM価格が高騰、AI需要でメモリ市場に異変",
-      "summary": "2026年第3四半期のDRAM世界売上高は前年同期比369%増と急増し、価格は過去最高水準に。AIサーバーやHBM需要の底堅さが背景だが、スマホ・PC市場では調達コスト上昇が重荷になっている。(11月中旬の市況分析)",
-      "source": "Digital Today",
-      "link": "https://www.digitaltoday.co.kr/en/view/124563/ai-driven-dram-prices-hit-pc-smartphone-markets"
+      "title": "イビデン、AI半導体向け材料の新工場を岐阜県大野町に建設へ",
+      "summary": "電子部品大手イビデンが、AI向け半導体などに使われる製品の増産のため岐阜県大野町に新工場を建設すると発表。稼働は2030年以降を目指す。(11/30報道)",
+      "source": "NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261130de83757"
+    },
+    {
+      "title": "独DeepL、新しい翻訳モデルを発表 速度向上・話者トーンも再現",
+      "summary": "ドイツのAI企業DeepLが新しい翻訳モデルを発表。従来より高速な処理と、話者の口調やトーンを再現する機能が特徴とされる。(11/30報道)",
+      "source": "NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261130de83424"
+    },
+    {
+      "title": "生成AI企業Sakana AI、早期の株式上場を目指す",
+      "summary": "日本の生成AI専門企業Sakana AIの社長が、早ければ来年にも株式上場を目指していることを明らかにした。(11/29報道)",
+      "source": "NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261129de83362"
+    },
+    {
+      "title": "米政府、対中AIチップ輸出規制を強化 海外データセンター経由の迂回も対象に",
+      "summary": "米商務省は海外データセンターやファウンドリーを対象にライセンス要件を拡大する新規則を発表し、インドネシア・マレーシア・シンガポールなど5カ国が対象に加わった。発表直後にサムスン電子株・TSMC株が下落した。(11月中旬報道)",
+      "source": "South China Morning Post",
+      "link": "https://www.scmp.com/tech/article/3374639/us-tightens-ai-chip-export-curbs-close-chinas-overseas-data-centre-loophole"
+    },
+    {
+      "title": "中国政府、米国の新AIチップ輸出規制に対抗措置を警告",
+      "summary": "米国が発表した対中AIチップ輸出規制(遠隔アクセス制限含む)に対し、中国商務省は対抗措置を取る可能性があると警告。米中間の輸出管理摩擦が再び激化している。(11月中旬報道)",
+      "source": "TheNextWeb",
+      "link": "https://thenextweb.com/news/china-warns-us-of-countermeasures-over-new-ai-chip-remote-access-curbs"
+    },
+    {
+      "title": "サムスン電子、Meta向けカスタムHBM4Eメモリを開発中と報道",
+      "summary": "サムスン電子がMetaの自社開発AIチップ向けに第7世代HBM4Eをベースとしたカスタムメモリを開発していると報じられた。Meta専用機能をベースダイに統合し、自社2nmファウンドリー工程での生産を計画しているという。(11月中旬報道)",
+      "source": "Xenospectrum",
+      "link": "https://xenospectrum.com/en/samsung-custom-hbm4e-meta-base-die/"
+    },
+    {
+      "title": "ソフトバンクグループ、上半期7680億円の最終損失 OpenAI関連投資が影響",
+      "summary": "ソフトバンクグループは2026年4〜9月期の中間決算で純損益が7680億円の赤字になったと発表。米国のAIデータセンター事業に絡む発電設備調達計画の見直しで大規模な損失を計上したことが主因で、中間期の赤字は3年ぶり。(11月上旬報道)",
+      "source": "SBbit(ビジネス+IT)",
+      "link": "https://www.sbbit.jp/article/cont1/188256"
+    },
+    {
+      "title": "オラクル株、AI需要への期待とクラウド競合の好決算で反発",
+      "summary": "競合のAIクラウド企業の好決算が市場のAI投資への懸念を和らげたことを受け、オラクル株が約9%上昇。エヌビディアとの大型AIインフラ投資を進めており、資金調達への依存度の高さも指摘されている。(11月上旬報道)",
+      "source": "The Motley Fool",
+      "link": "https://www.fool.com/investing/2026/11/11/why-oracle-stock-is-up-today/"
     }
   ],
   "x_trending_tech": []
