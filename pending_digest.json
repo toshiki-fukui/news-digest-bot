@@ -1,6 +1,62 @@
 {
-  "run_label": "12/1 07:00",
-  "politics_economy": [],
-  "tech": [],
+  "run_label": "12/1 19:00",
+  "politics_economy": [
+    {
+      "title": "衆院、比例代表31議席削減の選挙制度改革法案を可決",
+      "summary": "自民・維新・国民民主の3党が衆院の比例代表議席を31削減し、定数を465から434に縮小する法案を衆院本会議で可決した。会期は12月12日までで、参院での審議・成立が今後の焦点(12/1付)。",
+      "source": "The Japan Times",
+      "link": "https://www.japantimes.co.jp/news/2026/12/01/japan/politics/seat-cut-bill-passes-lower-house/"
+    },
+    {
+      "title": "大企業の7-9月期資本支出が増加、高市政権の投資促進策を背景に",
+      "summary": "財務省が12/1発表した統計で、ソフトウェアを除く大企業の資本支出が前期比2.2%増と2期連続で増加。半導体・AIなど戦略分野への投資を高市政権が後押ししている一方、7-9月期の実質GDPは速報段階で前期比マイナスとなっていた(12/1付)。",
+      "source": "The Japan Times",
+      "link": "https://www.japantimes.co.jp/business/2026/12/01/economy/japan-capex-july-september-up/"
+    }
+  ],
+  "tech": [
+    {
+      "title": "アンソロピック、次期AIモデルの事前学習を来年1月まで延期 安全性ルール制定を提言",
+      "summary": "アンソロピックのダリオ・アモデイCEOは安全性確保のため次期モデルの事前学習開始を2027年1月まで延期すると表明し、米政府がAI開発を一時停止できる権限を持つべきだと提言。OpenAIのサム・アルトマン氏らも同様に開発速度の抑制を訴えている(12/1報道)。",
+      "source": "AP通信",
+      "link": "https://www.newstribune.com/news/2026/dec/01/anthropic-delays-ai-model-urges-rules-to-slow/"
+    },
+    {
+      "title": "エヌビディア、AI半導体の不正転売防止へ出荷後の設置場所確認を徹底する方針を発表",
+      "summary": "エヌビディアは11月30日、AI向け先端半導体について、出荷後に許可された設置場所にあるかどうかの確認を徹底する方針を発表した。中国への不正な密輸・転売対策を強化する狙い(11/30報道)。",
+      "source": "共同通信",
+      "link": "https://news.livedoor.com/topics/detail/32943330/"
+    },
+    {
+      "title": "前エヌビディアCEOのフアン氏、対中輸出問題で米議会証言へ 上院委は召喚状も検討",
+      "summary": "シンガポールの半導体商社メガスピード経由の対中AIチップ流出疑惑を受け辞任したジェンセン・フアン前CEOが、今週非公開形式で米議会証言に応じる見通し。上院銀行委員長は応じない場合の召喚状発動も示唆している(12/1報道)。",
+      "source": "NPR",
+      "link": "https://knpr.org/npr/2026-12-01/nvidia-ceo-jensen-huangs-week-on-capitol-hill-kicks-off-with-closed-door-hearing"
+    },
+    {
+      "title": "JPモルガン、中国のAI計算基盤における国産AIチップ比率は2028年に80%へ上昇と予測",
+      "summary": "推論需要の急増と米国の輸出規制を背景に、中国のAI計算基盤に占める国産半導体の割合が現在の約40%から2028年には80%に達するとJPモルガンが予測(12/1報道)。",
+      "source": "TechNews(技術新報)",
+      "link": "https://technews.tw/?p=1499029"
+    },
+    {
+      "title": "米半導体株が反発、フィラデルフィア半導体指数2.74%高 エヌビディアも続伸",
+      "summary": "12月1日の米株式市場でAI関連ハードウェア株に買いが入り、フィラデルフィア半導体株指数(SOX)は2.74%上昇、エヌビディア株も1.37%高で取引を終えた。",
+      "source": "新浪財経",
+      "link": "https://k.sina.com.cn/article_7857201856_1d45362c001908wg82.html"
+    },
+    {
+      "title": "アイシン、東北大学と共同で消費電力半減の省エネAI半導体を開発",
+      "summary": "アイシンは東北大学と協力し、AI処理時の電力消費を半分に抑える新型半導体を開発したと発表。センサーによる異常の“先読み”検知などへの活用を見込む(12/1報道)。",
+      "source": "中部経済新聞",
+      "link": "https://www.chukei-news.co.jp/news/2026/12/01/OK0002612010101_01/"
+    },
+    {
+      "title": "アップル、報道機関と提携してSiriのAI回答を強化",
+      "summary": "アップルはAP通信やBBC、Axiosなど複数の報道機関と提携し、SiriのAI機能がより新しいニュース情報に基づいて回答できるようにする計画を発表した(11/30報道)。",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful"
+    }
+  ],
   "x_trending_tech": []
 }

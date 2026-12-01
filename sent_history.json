@@ -1,8 +1,5 @@
 {
-  "https://japantimes.co.jp/business/2026/11/27/economy/tokyo-inflation-november": 1795861333,
   "https://japantimes.co.jp/news/2026/11/29/japan/politics/japan-controversy-censure-motion-defeat": 1795990993,
-  "https://k-tai.watch.impress.co.jp/docs/news/2157255.html": 1795861333,
-  "https://kabutan.jp/news/marketnews/?b=n202611270951": 1795861333,
   "https://letsdatascience.com/news/moonshot-ai-reportedly-scraps-150-million-nvidia-blackwell-d-c4f4c35a": 1795990993,
   "https://news.web.nhk/newsweb/na/nd-20261127de82164": 1795904717,
   "https://news.web.nhk/newsweb/na/nd-20261127de82344": 1795904717,
@@ -15,9 +12,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261128de82966": 1795904717,
   "https://news.web.nhk/newsweb/na/nd-20261128de82980": 1795904717,
   "https://urgent.news/2026/11/29/mainland-chinese-chip-packager-xinde-banks-on-us-curbs-ai-boom-to": 1795990993,
-  "https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo": 1795861333,
   "https://www.digitaltoday.co.kr/en/view/124563/ai-driven-dram-prices-hit-pc-smartphone-markets": 1795990993,
-  "https://www.fujifilm.com/jp/ja/news/list/14132": 1795861333,
   "https://www.j-cast.com/2026/11/28519464.html": 1795904717,
   "https://news.web.nhk/newsweb/na/nd-20261130de83390": 1796034179,
   "https://news.web.nhk/newsweb/na/nd-20261130de83764": 1796034179,
@@ -33,5 +28,14 @@
   "https://thenextweb.com/news/china-warns-us-of-countermeasures-over-new-ai-chip-remote-access-curbs": 1796034179,
   "https://xenospectrum.com/en/samsung-custom-hbm4e-meta-base-die/": 1796034179,
   "https://www.sbbit.jp/article/cont1/188256": 1796034179,
-  "https://www.fool.com/investing/2026/11/11/why-oracle-stock-is-up-today/": 1796034179
+  "https://www.fool.com/investing/2026/11/11/why-oracle-stock-is-up-today/": 1796034179,
+  "https://www.japantimes.co.jp/news/2026/12/01/japan/politics/seat-cut-bill-passes-lower-house/": 1796120557,
+  "https://www.japantimes.co.jp/business/2026/12/01/economy/japan-capex-july-september-up/": 1796120557,
+  "https://www.newstribune.com/news/2026/dec/01/anthropic-delays-ai-model-urges-rules-to-slow/": 1796120557,
+  "https://news.livedoor.com/topics/detail/32943330/": 1796120557,
+  "https://knpr.org/npr/2026-12-01/nvidia-ceo-jensen-huangs-week-on-capitol-hill-kicks-off-with-closed-door-hearing": 1796120557,
+  "https://technews.tw/?p=1499029": 1796120557,
+  "https://k.sina.com.cn/article_7857201856_1d45362c001908wg82.html": 1796120557,
+  "https://www.chukei-news.co.jp/news/2026/12/01/OK0002612010101_01/": 1796120557,
+  "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful": 1796120557
 }
