@@ -1,99 +1,81 @@
 {
-  "run_label": "12/2 19:00",
+  "run_label": "12/3 07:00",
   "politics_economy": [
     {
-      "title": "衆院、定数削減・消費税減税法案の審議方法で与野党攻防",
-      "summary": "衆院を通過した議員定数削減法案が参院に送付され、与党は消費税減税法案との並行審議を求めたが、立憲民主党は丁寧な審議が必要だと主張(12/2報道)。",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84743"
+      "title": "高市首相のX、芋煮写真を無断掲載 広報スタッフがおわび",
+      "summary": "「いい肉の日」に合わせて投稿した山形の郷土料理「芋煮」の写真が権利者の許可を得ていなかったことが判明し、首相周辺は投稿後に権利者へおわびを伝え、掲載の了承を得たと説明した(12/2報道)。",
+      "source": "時事通信",
+      "link": "https://news.infoseek.co.jp/article/jiji_2026120200521/"
     },
     {
-      "title": "防衛関連経費、経済安全保障分野も含めGDP比3%程度に拡大へ調整",
-      "summary": "政府は防衛費に経済安全保障関連の経費を加えた総額を、2031年度までにGDP比3%程度とする方向で調整を続けている(12/2報道)。",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84738"
+      "title": "日銀、12月会合での利上げの公算大 関係者",
+      "summary": "日本銀行は12月17〜18日の金融政策決定会合で、物価の上振れリスクに対応するため追加利上げに踏み切る公算が大きいと関係者が明らかにした(12/1報道)。",
+      "source": "Bloomberg",
+      "link": "https://www.bloomberg.com/jp/news/articles/2026-12-01/TPCO2BKK3NY800"
     },
     {
-      "title": "高市首相、プーチン氏との対話踏まえ北方墓参再開へ外交努力表明",
-      "summary": "高市首相は北方領土に近い自治体首長らとの面会で、ロシアのプーチン大統領との意見交換を踏まえ、実施が見送られている北方墓参の再開に向けて外交努力を続けると述べた(12/1報道)。",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84631"
+      "title": "高市首相「第3子に1000万円給付」は時期尚早と慎重姿勢",
+      "summary": "自民党人口戦略本部からの提言を受けた高市首相は、第3子以降への1000万円給付案について「すぐ実現するのは難しい」と慎重な考えを示した(12/1報道)。",
+      "source": "テレビ朝日系(ANN)",
+      "link": "https://news.yahoo.co.jp/articles/604e546d7c31ee0ee3d4348819feeb1b7406f572"
     },
     {
-      "title": "7~9月期の国内企業の経常利益、前年比12%増で過去最高",
-      "summary": "財務省の法人企業統計調査によると、7~9月期の国内企業の経常利益は30兆8362億円と前年同期比12%増加し、この時期として過去最高となった(12/1発表)。",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84266"
+      "title": "ガソリン補助金、12月から段階的縮小へ 電気・ガス代補助も開始",
+      "summary": "政府はレギュラーガソリンの基準価格を12月中に3回に分けて計5円引き上げる方針で、財源枯渇への懸念も指摘されている。同時に電気・ガス代への補助も12月から始まる。",
+      "source": "nippon.com",
+      "link": "https://www.nippon.com/ja/articles/-/57298"
     },
     {
-      "title": "経産省、データセンター建設の適地紹介で国内整備を加速へ",
-      "summary": "経済産業省は旧工場跡地や発電所用地などデータセンター建設に適した土地を事業者に紹介する仕組みを整え、国内でのデータセンター整備を加速させる方針を示した(12/1報道)。",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84722"
+      "title": "東京株式市場、日経平均ほぼ横ばい 日銀利上げ観測で銘柄に明暗",
+      "summary": "12月2日の東京株式市場で日経平均は前日比0.17円高の4万9303円45銭とほぼ横ばいで取引を終えた。日銀の利上げ観測を受け、恩恵を受ける銘柄と不利益を受ける銘柄とで株の物色が分かれた。",
+      "source": "幻冬舎GOLD ONLINE",
+      "link": "https://gentosha-go.com/articles/-/73870"
     }
   ],
   "tech": [
     {
-      "title": "アマゾン、コーディング特化のオープンウェイトAIモデル「Ergo」を発表",
-      "summary": "AmazonはAWS re:Inventで、1.1兆パラメータのMoEモデル「Ergo」を発表。自社チップTrainium3上でBedrock経由で利用でき、企業の入力データ保護を意識した設計とされる(12/1発表)。",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+      "title": "米司法省、Megaspeed社めぐるAIチップ密輸疑惑でNvidiaに召喚状 フアン氏は下院委で非公開聴取",
+      "summary": "司法省はシンガポールのMegaspeed社を巡るAIチップの中国への不正輸出疑惑の捜査で、Nvidiaに召喚状を送付したと報じられた。これは中国人スパイ疑惑のある人物との関係を理由に辞任したフアン前CEOが下院の非公開聴取に応じた翌日の動きとされる(12/2報道)。",
+      "source": "Washington Sun",
+      "link": "https://www.washingtonsun.com/legal/doj-subpoena-nvidia-jensen-huang-china-chip-smuggling-probe-todd-blanche"
     },
     {
-      "title": "グーグル、AIコーディングツール「Antigravity」の利用規約を更新",
-      "summary": "Googleはアカウント停止騒動を受けてAntigravityの利用規約を改定。規約違反時の停止対象をAntigravity自体に限定し、Claude CodeなどからAntigravityの実行環境を呼び出す際のルールを明記した(12/1~2報道)。",
-      "source": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261202-google-antigravity-terms/"
+      "title": "半導体株が急落、Nvidia・AMD・ブロードコムなど時価総額3200億ドル消失",
+      "summary": "ワシントンでのNvidiaへの捜査強化を受け、フィラデルフィア半導体指数が一時2%超下落するなど半導体株が広範に売られた(12/2報道)。",
+      "source": "TipRanks",
+      "link": "https://tipranks.com/news/why-chip-stocks-nvidia-amd-and-broadcom-are-falling-pre-market-today-december-2"
     },
     {
-      "title": "テンセント・アリババ・バイトダンス、Nvidia依存から中国製AIチップへ予算シフト",
-      "summary": "米国の対中輸出規制強化を受け、中国大手3社がAI向け計算資源の予算の一部をNvidia製から自国製チップへ移す動きを強めていると報じられた(12/2報道)。",
-      "source": "ChinaTechNews.com",
-      "link": "https://www.chinatechnews.com/2026/12/02/134131-tencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs"
+      "title": "Anthropic・OpenAI・Google DeepMind、AIの自己改善加速への規制強化を共同で要請",
+      "summary": "3社は12月2日、AIが自らを改善する速度に対する厳格な制限を求める見解を相次いで発表。AnthropicのアモデイCEOは、義務的なリスク評価や独立監査などを議会に提案する論考の第2弾を公表した。",
+      "source": "Axios",
+      "link": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
     },
     {
-      "title": "日本ガイシ、半導体関連製造に2000億円超を投資",
-      "summary": "日本ガイシは半導体関連製品の生産体制強化のため、国内外で2000億円超を投資する計画を発表した(12/1報道)。",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84367"
+      "title": "SKハイニックス株7%安、DRAM価格操作疑惑の集団訴訟が進行",
+      "summary": "米連邦判事がSKハイニックス、サムスン電子、マイクロンを相手にしたDRAM供給制限疑惑の集団訴訟の却下申し立てを退けたことを受け、SKハイニックス株は12月2日に7%超下落した。",
+      "source": "FinScans",
+      "link": "https://finscans.com/news/2026/12/02/sk-hynix-stock-slips-over-7-as-dram-price-fixing-class"
     },
     {
-      "title": "NEC、衛星・ドローンデータを統合する災害対応AI技術を発表",
-      "summary": "NECは衛星やドローンなど多様なデータを統合・分析し、救援ルートの決定など災害対応に必要な情報を自律的に取得するAI技術を発表した(12/2発表)。",
-      "source": "マイナビTECH+",
-      "link": "https://news.mynavi.jp/techplus/article/20261202-5462394"
-    },
-    {
-      "title": "AIと弁理士業務の法的線引き、規制改革推進会議で検討へ",
-      "summary": "規制改革担当相は、AIによる書類作成と弁理士業務との法的な線引きのあり方について、規制改革推進会議の作業グループで検討を始める方針を示した(12/1報道)。",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261201de84358"
-    },
-    {
-      "title": "マイクロンCEO、2031年以降に及ぶ新規メモリー供給契約や株主還元拡大を表明",
-      "summary": "マイクロンのCEOはUBSのカンファレンスで、2031年以降まで続く新規供給契約の追加や、株主還元枠(350億ドル超)の拡大を明らかにした(12/1報道)。",
-      "source": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mu-sndk-skhy-start-december-031037103.html"
-    },
-    {
-      "title": "AI需要でメモリー価格、2026年に最大20%上昇の可能性",
-      "summary": "AIブームによるLPDDRメモリーの不足が深刻化し、2026年のメモリー価格が最大20%上昇する可能性があると報じられた(12/1報道)。",
-      "source": "EE Times Japan",
-      "link": "https://eetimes.itmedia.co.jp/ee/articles/2512/01/news080_2.html"
-    },
-    {
-      "title": "EU AI法、生成AIコンテンツの表示義務拡大とCSAM生成AI禁止が本日適用開始",
-      "summary": "EUのAI法改正に基づき、既存システムへのAI生成コンテンツ表示義務の猶予期間が終了し、性的虐待素材等を生成するAIシステムの禁止が12月2日から適用開始となった。",
-      "source": "Steptoe",
-      "link": "https://www.steptoe.com/en/news-publications/steptechtoe-blog/eu-ai-act-amendments-enter-into-force.html"
+      "title": "サムスン・SKハイニックス、中国工場でNAND増強 中国メーカーの追い上げに対応",
+      "summary": "両社は中国の自社工場でNAND型フラッシュメモリーの生産強化を進めており、層数を伸ばす中国メーカーの技術的追い上げに対応する狙いがあるとされる(12/1報道)。",
+      "source": "Digitimes",
+      "link": "https://www.digitimes.com/news/a20261130VL220/memory-chips-market-share-samsung-2027.html"
     }
   ],
   "x_trending_tech": [
     {
-      "title": "AI業界まとめ投稿、アマゾン新モデル「Ergo」やGoogle規約改定などを速報",
-      "summary": "AI情報まとめアカウントが12/2朝、AmazonのオープンウェイトモデルErgo発表、Meta Muse Charm、OpenAIのGPT-6 Cyber、GoogleのAntigravity規約更新などをまとめて紹介し話題に。",
-      "source": "@mylifcc",
-      "link": "https://x.com/mylifcc/status/2127953902012141618"
+      "title": "DOJによるNvidia召喚状をFox Newsが速報",
+      "summary": "Fox NewsがX上で、司法省がMegaspeed社を巡るAIチップ中国密輸疑惑の捜査でNvidiaに召喚状を送付したと速報。Nvidiaは捜査対象ではなく協力要請を受けた立場と伝えた(12/2)。",
+      "source": "@FoxNews",
+      "link": "https://x.com/FoxNews/status/2128175370255859823"
+    },
+    {
+      "title": "AI業界まとめ投稿、NVIDIA-Cerebras提携やAWSの新推論チップなどを速報",
+      "summary": "AI情報まとめアカウントが12/2朝、NVIDIAとCerebrasの分離型推論提携、AWSの新チップ「Trainium3 SR」などをまとめて紹介し話題に。",
+      "source": "@MLBear2",
+      "link": "https://x.com/MLBear2/status/2127894297446080729"
     }
   ]
 }
