@@ -1,38 +1,123 @@
 {
-  "run_label": "12/3 19:00",
+  "run_label": "12/4 07:00",
   "politics_economy": [
     {
-      "title": "臨時国会、会期末(12月12日)へ与党が法案成立急ぐ 野党は会期延長の判断求める",
-      "summary": "12日に会期末を迎える臨時国会で、与党は消費税減税関連法案や定数削減関連法案など残る法案の会期内成立に全力を挙げる方針。野党側は会期延長の是非を見極める構えを示している(12/3報道)。",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85115"
+      "title": "日経平均、AI半導体株高で6日続伸 977円高の6万1609円に",
+      "summary": "12月3日の東京株式市場で日経平均株価は前日比977円17銭高の6万1609円90銭で引け、6日続伸。米グーグルのデータセンター投資計画を受けAI関連の半導体株が買われた一方、ドル円は一時1ドル=161円台まで円安が進んだ(12/3取引終了時点)。",
+      "source": "株探ニュース(Yahoo!ファイナンス)",
+      "link": "https://finance.yahoo.co.jp/news/detail/771023ce46039ac91fafa3b7b3bb5d5ee57d584d"
     },
     {
-      "title": "防衛費の財源をめぐり与党内で発言活発化 高市首相が検討指示との見方も",
-      "summary": "防衛費の財源確保について高市首相が検討を指示したとの見方が広がり、与党内で発言が活発になっている。日本維新の会の前原氏は新たな特別会計の活用を提起した(12/3報道)。",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85115"
+      "title": "衆院定数削減法案、3度目の先送りが濃厚 関文科相の新疑惑が影響",
+      "summary": "臨時国会(会期末12月12日)での成立を目指していた衆院議員定数削減法案について、関芳弘文部科学相の政治資金をめぐる新たな疑惑が審議停滞の要因となり、3度目の先送りとなる可能性が高まっていると報じられた。日本維新の会の吉村代表の対応が注目されている(直近報道)。",
+      "source": "日刊ゲンダイ",
+      "link": "https://www.nikkan-gendai.com/articles/view/news/396265"
     },
     {
-      "title": "政治資金チェックの第三者機関、権限の範囲めぐり与野党協議続く",
-      "summary": "政治資金規正法の再改正に向け、収支を監査する第三者機関にどこまで権限を持たせるかについて、与野党の協議が続いている(12/3報道)。",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85115"
+      "title": "関芳弘文科相の政治資金規正法違反疑惑、参院問責決議案は僅差で否決",
+      "summary": "関芳弘文部科学相をめぐり、少人数の食事会を政治資金パーティー収入として計上していた疑いなど複数の政治資金規正法違反疑惑が指摘されている。野党提出の問責決議案は11月27日の参院本会議で賛成120・反対124の僅差で否決された。",
+      "source": "週刊文春",
+      "link": "https://bunshun.jp/articles/-/94118"
     },
     {
-      "title": "後期高齢者医療保険料、元被扶養者の負担軽減策を見直しへ 厚労省",
-      "summary": "厚生労働省は、75歳になる前に家族の健康保険の被扶養者だった人を対象にした後期高齢者医療制度の保険料負担軽減措置について、見直しを検討する方向だ(12/3報道)。",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85115"
+      "title": "高市内閣、不支持率が支持率上回り発足以来最低に並ぶ 毎日新聞調査",
+      "summary": "毎日新聞が11月28〜29日に実施した世論調査で、高市内閣の支持率は41%、不支持率は45%となり不支持が支持を上回った。支持率は内閣発足以来の最低に並び、文部科学相の政治資金問題が背景の一つとされている。",
+      "source": "毎日新聞調査(Agora報道)",
+      "link": "https://agora-web.jp/?p=549435"
+    },
+    {
+      "title": "高市首相、食品消費税を1%へ引き下げる方針に変更なしと表明",
+      "summary": "与野党の党首討論で高市首相は、2027年4月から2年間、食料品の消費税率を1%に引き下げる基本方針に変わりはないと説明した。超党派の国民会議の議論を見極めた上で最終判断するとしている。",
+      "source": "聯合報(党首討論報道)",
+      "link": "https://udn.com/news/story/6812/9630069"
     }
   ],
   "tech": [
     {
-      "title": "AWSとAnthropic、Claudeを企業データセンターへ初のオンプレミス提供へ",
-      "summary": "AWSはre:Invent 2026で、Anthropic「Claude」を「AI Factories」経由で企業の自社データセンター内で稼働できる新サービスを発表。新ハードウェア「Nitro v7」によりプロンプトや出力などのデータをAWS・Anthropicからも分離する設計という(12/2発表)。",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      "title": "NVIDIA CEOジェンスン・フアン氏、米上院公聴会で対中輸出管理めぐり証言",
+      "summary": "フアン氏は上院銀行委員会の公開公聴会で証言し、NVIDIAが輸出管理法に違反していないと主張。中国企業へのチップ不正転送疑惑やMegaspeed社の密輸疑惑を巡り、ウォーレン上院議員らから追及を受けた(12/3)。",
+      "source": "RealClearPolitics",
+      "link": "https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03"
+    },
+    {
+      "title": "NVIDIA株が下落、AMD・Intel株は上昇 フアン氏公聴会への投資家の反応",
+      "summary": "フアン氏の上院公聴会出席を受け、NVIDIA株が下落する一方、AMD株は6%、Intel株は4%上昇するなど、半導体投資家がライバル企業に資金をシフトする動きが見られた(12/3)。",
+      "source": "24/7 Wall St.",
+      "link": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/"
+    },
+    {
+      "title": "Anthropicら米テック大手8社、ポスト量子暗号への移行を求める共同声明",
+      "summary": "Anthropic、Amazon、Apple、Google、Microsoft、OpenAIなど8社が、NIST標準のポスト量子暗号アルゴリズムの早期導入を促す共同声明を発表。Anthropicが格子暗号に関する理論的研究を公表したことを受けた動き(12/2)。",
+      "source": "YourStory",
+      "link": "https://yourstory.com/2026/12/anthropic-amazon-openai-google-microsoft-make-joint-statement-on-higher-digital-security-standards"
+    },
+    {
+      "title": "AWS、推論高速化の新チップ「Trainium3SR」を発表",
+      "summary": "AWSはre:Invent 2026で、Trainium3とSRAMベースの新チップを組み合わせた「Trainium3SR」を発表。Amazon製の推論モデル「Ergo」で最大2,200トークン/秒の生成速度を実現するとしている(12/1、限定プレビュー)。",
+      "source": "About Amazon",
+      "link": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+    },
+    {
+      "title": "AWS、「Claude Managed Agents」をAmazon Bedrockでプレビュー公開",
+      "summary": "AnthropicのClaudeを使うエージェントをAWS上で実行・管理できる「Claude Managed Agents」が、Amazon Bedrock上でプレビューとして利用可能になった。東京リージョンも対応し、利用料金はAnthropicからの追加課金なし(12/1)。",
+      "source": "Developers.IO (Classmethod)",
+      "link": "https://dev.classmethod.jp/articles/claude-managed-agents-amazon-bedrock-preview/"
+    },
+    {
+      "title": "Meta、299ドルのAIウェアラブル「Muse Charm」を米国で発売",
+      "summary": "MetaはAIエージェント「Muse」と連動するキーホルダー型デバイス「Muse Charm」(299ドル、Verizonの5G通信1年分込み)の販売を米国で開始した。通話やビデオ通話機能には対応していない(12/1〜)。",
+      "source": "iClarified",
+      "link": "https://iclarified.com/103992/metas-299-muse-charm-ai-device-goes-on-sale-in-the-us"
+    },
+    {
+      "title": "TSMC株、対中規制とNVIDIA疑惑の余波で2.6%安",
+      "summary": "TSMC株が2.62%下落。中国のテンセント・アリババ・ByteDanceがNVIDIA向け予算の一部を中国製チップへ移す動きや、米国の対中輸出規制強化の報道が重なった(12/2頃)。",
+      "source": "GuruFocus",
+      "link": "https://www.gurufocus.com/news/9235474/tsmc-stocks-slide-262-as-china-curbs-and-nvidia-scrutiny-rattle-chips"
+    },
+    {
+      "title": "台湾国家発展基金、TSMC投資で2027年に500億台湾ドルの収益見込む",
+      "summary": "台湾の国家発展基金は、TSMCへの出資を通じて2027年に約500億台湾ドルの収益を見込んでいると報じられた。台湾の半導体産業振興策の一環(12/3)。",
+      "source": "DIGITIMES",
+      "link": "https://digitimes.com/news/a20261203PD237/tsmc-investment-2027-taiwan-industrial.html"
+    },
+    {
+      "title": "Meta、スマートウォッチ復活とiPhone対抗機種を検討",
+      "summary": "Meta CTOのアンドリュー・ボズワース氏は、Muse AIエージェントを軸にしたスマートウォッチの復活や、より大型のスマートフォン型デバイスの検討を進めていると述べた。Muse Charm発売に合わせた発言(12/3)。",
+      "source": "MacRumors",
+      "link": "https://macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch"
     }
   ],
-  "x_trending_tech": []
+  "x_trending_tech": [
+    {
+      "title": "ウォーレン上院議員、政権のNVIDIA株保有を「巨大な汚職スキャンダル」と批判",
+      "summary": "フアン氏への上院公聴会で民主党のウォーレン議員が、トランプ大統領ら政権関係者がNVIDIA株を保有していることを指摘し「巨大な汚職スキャンダルだ」と述べた(12/4未明の投稿)。",
+      "source": "@Reuters",
+      "link": "https://x.com/Reuters/status/2128552553092874325"
+    },
+    {
+      "title": "フアン氏、恩赦提案の有無を問われティリス議員と握手して公聴会を退席",
+      "summary": "NVIDIAのジェンスン・フアンCEOは公聴会で事前の恩赦提供の有無を問われ、退席時にティリス上院議員(共和・ノースカロライナ州)と握手する場面が中継された(12/4未明の投稿)。",
+      "source": "@cspan",
+      "link": "https://x.com/cspan/status/2128559146593140827"
+    },
+    {
+      "title": "中国MiniMax、ファーウェイ製Ascend 950DTチップで動く新モデル「M4」を発表との投稿",
+      "summary": "中国のAI企業MiniMaxが2.74兆パラメータの新モデル「M4」を公開し、NVIDIAのGB300上で動く一部の小型オープンウェイトモデルより、ファーウェイのAscend 950DTチップ上で効率的に動作すると説明しているとの投稿(12/4未明)。",
+      "source": "@wallstengine",
+      "link": "https://x.com/wallstengine/status/2128525178510668210"
+    },
+    {
+      "title": "テスラ、車載AIチップの自社開発を中止と報道",
+      "summary": "情報サイト「The Information」が、テスラが車載AIチップの開発を中止しハードウェア計画に空白が生じたと報じたとの投稿。ヒューマノイド「Optimus」向けのAI5・AI6チップを車載用に転用する検討もあるという(12/3朝の投稿)。",
+      "source": "@FirstSquawk",
+      "link": "https://x.com/FirstSquawk/status/2128287336077353165"
+    },
+    {
+      "title": "NVIDIA CEOジェンスン・フアン氏、上院銀行委員会で公開証言を開始",
+      "summary": "CNBCが、フアン氏が「米国のAI優位性の保護:対米輸出管理の監視」を議題とする上院銀行委員会の公聴会に出席したと伝えた(12/3深夜の投稿)。対中チップ流出疑惑を巡る審議が焦点。",
+      "source": "@CNBC",
+      "link": "https://x.com/CNBC/status/2128503231990886730"
+    }
+  ]
 }
