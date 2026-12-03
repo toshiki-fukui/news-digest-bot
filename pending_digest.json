@@ -1,81 +1,38 @@
 {
-  "run_label": "12/3 07:00",
+  "run_label": "12/3 19:00",
   "politics_economy": [
     {
-      "title": "高市首相のX、芋煮写真を無断掲載 広報スタッフがおわび",
-      "summary": "「いい肉の日」に合わせて投稿した山形の郷土料理「芋煮」の写真が権利者の許可を得ていなかったことが判明し、首相周辺は投稿後に権利者へおわびを伝え、掲載の了承を得たと説明した(12/2報道)。",
-      "source": "時事通信",
-      "link": "https://news.infoseek.co.jp/article/jiji_2026120200521/"
+      "title": "臨時国会、会期末(12月12日)へ与党が法案成立急ぐ 野党は会期延長の判断求める",
+      "summary": "12日に会期末を迎える臨時国会で、与党は消費税減税関連法案や定数削減関連法案など残る法案の会期内成立に全力を挙げる方針。野党側は会期延長の是非を見極める構えを示している(12/3報道)。",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85115"
     },
     {
-      "title": "日銀、12月会合での利上げの公算大 関係者",
-      "summary": "日本銀行は12月17〜18日の金融政策決定会合で、物価の上振れリスクに対応するため追加利上げに踏み切る公算が大きいと関係者が明らかにした(12/1報道)。",
-      "source": "Bloomberg",
-      "link": "https://www.bloomberg.com/jp/news/articles/2026-12-01/TPCO2BKK3NY800"
+      "title": "防衛費の財源をめぐり与党内で発言活発化 高市首相が検討指示との見方も",
+      "summary": "防衛費の財源確保について高市首相が検討を指示したとの見方が広がり、与党内で発言が活発になっている。日本維新の会の前原氏は新たな特別会計の活用を提起した(12/3報道)。",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85115"
     },
     {
-      "title": "高市首相「第3子に1000万円給付」は時期尚早と慎重姿勢",
-      "summary": "自民党人口戦略本部からの提言を受けた高市首相は、第3子以降への1000万円給付案について「すぐ実現するのは難しい」と慎重な考えを示した(12/1報道)。",
-      "source": "テレビ朝日系(ANN)",
-      "link": "https://news.yahoo.co.jp/articles/604e546d7c31ee0ee3d4348819feeb1b7406f572"
+      "title": "政治資金チェックの第三者機関、権限の範囲めぐり与野党協議続く",
+      "summary": "政治資金規正法の再改正に向け、収支を監査する第三者機関にどこまで権限を持たせるかについて、与野党の協議が続いている(12/3報道)。",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85115"
     },
     {
-      "title": "ガソリン補助金、12月から段階的縮小へ 電気・ガス代補助も開始",
-      "summary": "政府はレギュラーガソリンの基準価格を12月中に3回に分けて計5円引き上げる方針で、財源枯渇への懸念も指摘されている。同時に電気・ガス代への補助も12月から始まる。",
-      "source": "nippon.com",
-      "link": "https://www.nippon.com/ja/articles/-/57298"
-    },
-    {
-      "title": "東京株式市場、日経平均ほぼ横ばい 日銀利上げ観測で銘柄に明暗",
-      "summary": "12月2日の東京株式市場で日経平均は前日比0.17円高の4万9303円45銭とほぼ横ばいで取引を終えた。日銀の利上げ観測を受け、恩恵を受ける銘柄と不利益を受ける銘柄とで株の物色が分かれた。",
-      "source": "幻冬舎GOLD ONLINE",
-      "link": "https://gentosha-go.com/articles/-/73870"
+      "title": "後期高齢者医療保険料、元被扶養者の負担軽減策を見直しへ 厚労省",
+      "summary": "厚生労働省は、75歳になる前に家族の健康保険の被扶養者だった人を対象にした後期高齢者医療制度の保険料負担軽減措置について、見直しを検討する方向だ(12/3報道)。",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85115"
     }
   ],
   "tech": [
     {
-      "title": "米司法省、Megaspeed社めぐるAIチップ密輸疑惑でNvidiaに召喚状 フアン氏は下院委で非公開聴取",
-      "summary": "司法省はシンガポールのMegaspeed社を巡るAIチップの中国への不正輸出疑惑の捜査で、Nvidiaに召喚状を送付したと報じられた。これは中国人スパイ疑惑のある人物との関係を理由に辞任したフアン前CEOが下院の非公開聴取に応じた翌日の動きとされる(12/2報道)。",
-      "source": "Washington Sun",
-      "link": "https://www.washingtonsun.com/legal/doj-subpoena-nvidia-jensen-huang-china-chip-smuggling-probe-todd-blanche"
-    },
-    {
-      "title": "半導体株が急落、Nvidia・AMD・ブロードコムなど時価総額3200億ドル消失",
-      "summary": "ワシントンでのNvidiaへの捜査強化を受け、フィラデルフィア半導体指数が一時2%超下落するなど半導体株が広範に売られた(12/2報道)。",
-      "source": "TipRanks",
-      "link": "https://tipranks.com/news/why-chip-stocks-nvidia-amd-and-broadcom-are-falling-pre-market-today-december-2"
-    },
-    {
-      "title": "Anthropic・OpenAI・Google DeepMind、AIの自己改善加速への規制強化を共同で要請",
-      "summary": "3社は12月2日、AIが自らを改善する速度に対する厳格な制限を求める見解を相次いで発表。AnthropicのアモデイCEOは、義務的なリスク評価や独立監査などを議会に提案する論考の第2弾を公表した。",
-      "source": "Axios",
-      "link": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
-    },
-    {
-      "title": "SKハイニックス株7%安、DRAM価格操作疑惑の集団訴訟が進行",
-      "summary": "米連邦判事がSKハイニックス、サムスン電子、マイクロンを相手にしたDRAM供給制限疑惑の集団訴訟の却下申し立てを退けたことを受け、SKハイニックス株は12月2日に7%超下落した。",
-      "source": "FinScans",
-      "link": "https://finscans.com/news/2026/12/02/sk-hynix-stock-slips-over-7-as-dram-price-fixing-class"
-    },
-    {
-      "title": "サムスン・SKハイニックス、中国工場でNAND増強 中国メーカーの追い上げに対応",
-      "summary": "両社は中国の自社工場でNAND型フラッシュメモリーの生産強化を進めており、層数を伸ばす中国メーカーの技術的追い上げに対応する狙いがあるとされる(12/1報道)。",
-      "source": "Digitimes",
-      "link": "https://www.digitimes.com/news/a20261130VL220/memory-chips-market-share-samsung-2027.html"
+      "title": "AWSとAnthropic、Claudeを企業データセンターへ初のオンプレミス提供へ",
+      "summary": "AWSはre:Invent 2026で、Anthropic「Claude」を「AI Factories」経由で企業の自社データセンター内で稼働できる新サービスを発表。新ハードウェア「Nitro v7」によりプロンプトや出力などのデータをAWS・Anthropicからも分離する設計という(12/2発表)。",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
     }
   ],
-  "x_trending_tech": [
-    {
-      "title": "DOJによるNvidia召喚状をFox Newsが速報",
-      "summary": "Fox NewsがX上で、司法省がMegaspeed社を巡るAIチップ中国密輸疑惑の捜査でNvidiaに召喚状を送付したと速報。Nvidiaは捜査対象ではなく協力要請を受けた立場と伝えた(12/2)。",
-      "source": "@FoxNews",
-      "link": "https://x.com/FoxNews/status/2128175370255859823"
-    },
-    {
-      "title": "AI業界まとめ投稿、NVIDIA-Cerebras提携やAWSの新推論チップなどを速報",
-      "summary": "AI情報まとめアカウントが12/2朝、NVIDIAとCerebrasの分離型推論提携、AWSの新チップ「Trainium3 SR」などをまとめて紹介し話題に。",
-      "source": "@MLBear2",
-      "link": "https://x.com/MLBear2/status/2127894297446080729"
-    }
-  ]
+  "x_trending_tech": []
 }
