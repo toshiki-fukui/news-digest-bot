@@ -1,55 +1,31 @@
 {
-  "run_label": "12/4 19:00",
+  "run_label": "12/5 07:00",
   "politics_economy": [
     {
-      "title": "高市首相、消費税減税を優先し防衛費拡大は後回しに",
-      "summary": "Nikkei Asiaが12/3報道。高市首相は消費税減税を政権の最優先課題としており、与党内(特に日本維新の会)が求める防衛費の上積みは後回しになる見通し。財政規律と連立内の綱引きが続いている。",
-      "source": "Nikkei Asia",
-      "link": "https://asia.nikkei.com/politics/takaichi-s-tax-cut-push-crowds-out-plans-for-more-defense-spending"
+      "title": "自民・立憲、消費税減税法案審議で7日に高市首相出席の6時間質疑に合意",
+      "summary": "時事通信が12/4報道。自民党・磯崎参院国対委員長と立憲民主党・斎藤国対委員長が4日会談し、食料品の消費税減税関連法案を審議中の参院特別委員会に7日、高市首相も出席して6時間の質疑を行うことで合意した。",
+      "source": "時事通信",
+      "link": "https://www.jiji.com/jc/article?k=2026120403970&g=pol&m=rss"
     },
     {
-      "title": "半導体株急落、日経平均は12/4朝に一時2.8%安まで下落",
-      "summary": "12/4(金)朝の東京市場で日経平均は前日比2.8%近く下落。アドバンテスト(-7.6%)、ソフトバンクグループ(-5.6%)、東京エレクトロン(-4.4%)など半導体関連株の急落が主因とされる。",
-      "source": "ts2.tech",
-      "link": "https://ts2.tech/en/why-is-the-nikkei-down-today-chip-stocks-drive-a-2-8-morning-drop/"
+      "title": "関文科相、2021年のパーティーに高市首相(当時政調会長)出席を認める",
+      "summary": "時事通信が12/4 16:45配信。関文部科学相は4日の衆院文部科学委員会で、2021年12月の自身の政治資金パーティーに当時自民党政調会長だった高市首相を講師として招いていたことを認め、収支や会費については「記録が残っていない」と述べた。",
+      "source": "時事通信",
+      "link": "https://www.jiji.com/jc/article?k=2026120403784&g=pol"
     }
   ],
   "tech": [
     {
-      "title": "NVIDIA CEOジェンセン・フアン氏、上院証言でAIチップの対中流出を事実上認める",
-      "summary": "12/3、米上院銀行委員会の公聴会でフアン氏は「Nvidiaのチップが中国に密輸されたと思う」と証言。与野党双方の議員が過去の発言との矛盾を追及し、議会はさらなる調査に動く見通し。",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+      "title": "米半導体株急騰を受けサムスン電子・SKハイニックスが3〜4%急反発",
+      "summary": "12/3にOpenAIの収益懸念を引き金にサムスン電子・SKハイニックスが6%超急落、TSMCも2.4%安となったが、12/4朝の取引ではウォール街の半導体株急騰を受けて両社株価が3〜4%上昇。AIメモリ需要への懸念と期待が綱引きしている。",
+      "source": "Seoul Economic Daily / Investing.com",
+      "link": "https://en.sedaily.com/market/2026/12/04/us-memory-chip-rally-lifts-samsung-sk-hynix-3-4-percent-in"
     },
     {
-      "title": "フアン証言の余波、Nvidiaチップの対中流出は今も続いているのか",
-      "summary": "12/4付のユーロニュース分析記事は、フアン氏の証言を受け、Nvidiaの先端AIチップが輸出規制網をかいくぐり中国に流入し続けている実態を検証している。",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows"
-    },
-    {
-      "title": "米議会、対中AIチップ輸出規制強化法案の採択に接近",
-      "summary": "ブルームバーグ(12/4)によると、Nvidiaの先端AIチップやASMLの製造装置の対中輸出を厳格化する「Chip Security Act」などが、国防権限法(NDAA)に乗せて成立する可能性が高まっている。",
-      "source": "Bloomberg",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
-    },
-    {
-      "title": "Google・OpenAI・Anthropicなど大手が耐量子暗号への移行加速を要請",
-      "summary": "NSA等米政府機関の勧告を受け、Google、OpenAI、Anthropic、Microsoft、Apple、Amazonなどが12/3(米国時間)、耐量子暗号への移行を急ぐよう求める共同メッセージを発表した。",
-      "source": "Tech Times",
-      "link": "https://techtimes.com/articles/332225/20261204/google-openai-anthropic-back-nsa-call-stronger-encryption-amid-ai-advances.htm"
-    },
-    {
-      "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し",
-      "summary": "Cloudflareは12/4、政府勧告とAIによる暗号研究の進展を受け、全製品・社内インフラの耐量子暗号(PQC)移行を従来計画より2年早い2027年末までに完了させると発表した。",
-      "source": "ITmedia NEWS",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/"
-    },
-    {
-      "title": "ChatGPTの常駐AIエージェント「dots」、月額20ドルのPlusプランでも試験提供開始",
-      "summary": "OpenAIは12/3頃、ChatGPTの常駐型AIエージェント「dots」の試験提供をPlusユーザーの一部にも拡大したと発表。これまでProプラン以上に限定されていた機能で、Business Standardにも展開済み。",
-      "source": "ITmedia NEWS",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003674/"
+      "title": "SKハイニックス、原材料調達でSKグループ系列への依存強化、外部サプライヤーに懸念",
+      "summary": "12/3付のDigitimes報道によると、SKハイニックスが半導体原材料の調達でSKグループ系列企業への依存度を高めており、既存の外部サプライヤーの間で先行きへの懸念が広がっている。",
+      "source": "Digitimes",
+      "link": "https://digitimes.com/news/a20261203VL232/sk-hynix-materials-sk-group-production-supplier.html"
     }
   ],
   "x_trending_tech": []
