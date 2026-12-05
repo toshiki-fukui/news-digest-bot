@@ -1,79 +1,31 @@
 {
-  "run_label": "12/5 19:00",
+  "run_label": "12/6 07:00",
   "politics_economy": [
     {
-      "title": "高市首相「普段のメーク代は自費」政治資金めぐる批判に反論",
-      "summary": "時事通信12/5配信。高市早苗首相は自身のXで、資金管理団体の政治資金収支報告書に記載されたメーク代などの支出は2025年9月の自民党総裁選時のみで、公務や日頃のメーク代は自費で支払っていると説明した。",
-      "source": "時事通信",
-      "link": "https://www.jiji.com/jc/article?k=2026120500388&g=pol&m=rss"
+      "title": "米雇用統計、11月は就業者数が減少に転じる 市場予想下回り円高ドル安に",
+      "summary": "11月の米雇用統計で非農業部門就業者数が市場予想(増加見込み)に反して減少に転じ、ドル売り・円買いが進んだ。日本の為替・株式市場にも影響を与えている。(12/5配信)",
+      "source": "NHK NEWS WEB",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86660"
     },
     {
-      "title": "高市氏の資金力、個人献金が3年で3.5倍に拡大",
-      "summary": "時事通信12/5 07:03配信。高市早苗首相の資金管理団体への個人献金が2025年に1億7200万円に達し、2022年の3.5倍に急拡大したことが政治資金収支報告書から判明した。",
-      "source": "時事通信",
-      "link": "https://www.jiji.com/jc/article?k=2026120404309&g=pol"
+      "title": "日本維新の会・藤田共同代表「消費税減税と定数削減、いずれも成立を」",
+      "summary": "臨時国会の会期末(12日)が迫る中、日本維新の会の藤田文武共同代表は5日、消費税減税関連法案と衆院定数削減法案の双方を会期内に成立させるべきだと述べ、並行審議を拒む野党の姿勢を批判した。",
+      "source": "NHK NEWS WEB",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86779"
     },
     {
-      "title": "日経平均1665円安、6万円割れ 「OpenAI苦戦」報道で半導体株に売り",
-      "summary": "12/4の東京株式市場で日経平均は前日比1665円17銭安の5万9944円73銭で取引を終え、7日ぶりに6万円を割った。米オープンAIが増収目標の達成に苦戦していると伝わり、AI・半導体関連株に売りが広がった。",
+      "title": "日経平均、荒い値動き続く 為替介入への警戒感根強く",
+      "summary": "5日の東京株式市場で日経平均株価は荒い値動きとなった。前日のAI・半導体株急落からの反動に加え、円安進行を受けた政府・日銀による為替介入への警戒感が相場の重荷となっている。",
       "source": "日本経済新聞",
-      "link": "https://www.nikkei.com/article/DGXZQOUB03CK8TT01C26A2000000/"
+      "link": "https://www.nikkei.com/article/DGXZQOUB038MX0T01C26A2000000/"
     }
   ],
   "tech": [
     {
-      "title": "米エヌビディア、四半期報告書の提出を延期 内部統制に「重大な不備」",
-      "summary": "エヌビディアは決算発表と同時に出してきた四半期報告書(10-Q)の提出を見送り、提出は数週間以内になるとした。ジェンスン・フアンCEOに関する内部調査を受け、追加のリスク開示が必要か検討しているとされる。",
-      "source": "TechCrunch / Digital Today",
-      "link": "https://www.digitaltoday.co.kr/jp/view/127767/nvidia-delays-quarterly-report-filing-sparking-wall-street-focus-on-risk-disclosures"
-    },
-    {
-      "title": "Google、「Gemini 4 Live」と同時通訳機能を発表 応答速度を3倍に高速化",
-      "summary": "Google DeepMindは音声応答までの時間を0.39秒に短縮した「Gemini 4 Live」と「Gemini 4 Live Translate」を発表。Geminiアプリや検索に加え、12/10には開発中のスマートグラスにも展開予定。",
-      "source": "Android Headlines",
-      "link": "https://www.androidheadlines.com/2026/12/google-gemini-4-live-translate-launch.html"
-    },
-    {
-      "title": "Apple、SiriのAI回答強化へAP・CNN・ワシントン・ポストなど20社超のニュース媒体と提携",
-      "summary": "Appleは11/30、SiriのAI回答が最新の報道を参照できるようにするため、AP通信やCNN、ワシントン・ポスト、USAトゥデイなど20社超のニュース媒体と提携したと発表した。回答には元記事へのリンクが付く。",
-      "source": "MacRumors",
-      "link": "https://macrumors.com/2026/11/30/news-deals-to-improve-siri-ai"
-    },
-    {
-      "title": "Apple、保守系メディアNewsmaxともSiri AI提携 コンテンツの偏りに批判も",
-      "summary": "AppleのSiri向けニュース提携先にNewsmaxも含まれていることが判明し、一部からは報道姿勢を問題視する批判が出ている。",
-      "source": "Khanlist (Fact-check)",
-      "link": "https://khanlist.com/story/newsmax-is-partnering-with-apple-for-siri-ai-its-not-alone-b14663be"
-    },
-    {
-      "title": "Apple、iOS 27.3ベータでHomePod mini 2にSiri AI対応、利用量上限と有料プランも導入",
-      "summary": "iOS 27.3ベータ3でHomePod mini 2がSiri AIに対応した。あわせてSiri AIには1日あたりの無料利用枠が設定され、超過分はiCloud+の有料プランで利用量を増やせる仕組みが導入されている。",
-      "source": "MacTrast",
-      "link": "https://www.mactrast.com/2026/12/ios-27-3-beta-3-enables-siri-ai-on-homepod-mini-2/"
-    },
-    {
-      "title": "エヌビディアCEOの上院証言に余波、ウォーレン議員「議会に偽証」と非難",
-      "summary": "対中流出疑惑をめぐる上院銀行委員会証言(12/3)から一夜明け、民主党のウォーレン議員はジェンスン・フアンCEOが「議会に明らかに偽証した」と批判。追及は始まりに過ぎないとした。",
-      "source": "CBS News",
-      "link": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/"
-    },
-    {
-      "title": "Anthropic、Claudeのサイドバーを新デザインにベータ展開",
-      "summary": "AnthropicはClaudeのウェブ・デスクトップ版で、ピン留めやカスタムセクション、ライブラリ機能を備えた新しいサイドバーデザインのベータ展開を12/4から始めた。",
-      "source": "TestingCatalog",
-      "link": "https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/"
-    },
-    {
-      "title": "AWS、独自AIチップ事業が四半期売上25億ドル超に 新型推論チップも発表",
-      "summary": "AWSはre:Inventで推論向け新チップ「Trainium3SR」を発表。Trainium・Graviton・Nitroからなる独自シリコン事業は2026年第2四半期に年間売上換算25億ドルを突破したと明らかにした。",
-      "source": "Constellation Research",
-      "link": "https://constellationr.com/insights/news/aws-launches-ai-factory-service-trainium-3-trainium-4-deck"
-    },
-    {
-      "title": "TSMC、米アリゾナ第5期拡張の起工式 対米投資2650億ドルに拡大",
-      "summary": "TSMCは12/4、トランプ大統領も出席してアリゾナ州フェニックスの第5期拡張(サウスキャンパス)の起工式を実施。新たに1000億ドルを追加投資し、対米投資総額は2650億ドルまで積み上がった。",
-      "source": "Phoenix.gov / Construction Review",
-      "link": "https://www.phoenix.gov/newsroom/ced-news/tsmc-announces-additional--100-billion-investment-in-arizona.html"
+      "title": "OpenAIとAnthropic、ネット暗号の数学的弱点を発見 「即時の脅威ではない」と共同声明",
+      "summary": "OpenAIとAnthropicは12/5、自社モデルの検証中に研究者が独立してインターネット暗号の数学的弱点を発見したと共同声明を発表。新たな耐量子暗号標準には影響せず、公衆への直接的な脅威はないとしつつ、2027年までの耐量子暗号への移行を進めるとした。具体的な発見内容は非公開。",
+      "source": "TechCrunch / Axios",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     }
   ],
   "x_trending_tech": []
