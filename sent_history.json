@@ -1,6 +1,4 @@
 {
-  "https://news.web.nhk/newsweb/na/nd-20261202de85115": 1796293458,
-  "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/": 1796293458,
   "https://finance.yahoo.co.jp/news/detail/771023ce46039ac91fafa3b7b3bb5d5ee57d584d": 1796336557,
   "https://www.nikkan-gendai.com/articles/view/news/396265": 1796336557,
   "https://bunshun.jp/articles/-/94118": 1796336557,
@@ -62,5 +60,19 @@
   "https://www.testingcatalog.com/alibaba-is-testing-wan-4-0-video-model-under-black-falcon/": 1796552259,
   "https://news.web.nhk/newsweb/na/nd-20261203de85689": 1796552259,
   "https://scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety": 1796552259,
-  "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": 1796552259
+  "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": 1796552259,
+  "https://kumanichi.com/articles/2064982": 1796595471,
+  "https://kumanichi.com/articles/2065061": 1796595471,
+  "https://news.web.nhk/newsweb/na/nd-20261204de86518": 1796595471,
+  "https://news.web.nhk/newsweb/na/nd-20261203de85511": 1796595471,
+  "https://news.web.nhk/newsweb/na/nd-20261205de86900": 1796595471,
+  "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings": 1796595471,
+  "https://aiweekly.co/alerts/brussels-readies-first-ai-act-probes-of-openai-and-anthropic": 1796595471,
+  "https://darioamodei.com/post/we-must-pace-the-frontier": 1796595471,
+  "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says": 1796595471,
+  "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html": 1796595471,
+  "https://technode.global/?p=997893": 1796595471,
+  "https://kumanichi.com/articles/2064717": 1796595471,
+  "https://s.minkabu.jp/news/4669487": 1796595471,
+  "https://axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears": 1796595471
 }

@@ -1,97 +1,91 @@
 {
-  "run_label": "12/6 19:00",
+  "run_label": "12/7 07:00",
   "politics_economy": [
     {
-      "title": "消費税減税法案、参院特別委が7日に首相出席で審議 会期内成立目指し与野党攻防",
-      "summary": "国会会期末(12日)を控え、与野党の国会対策委員長が4日に会談し、参院の消費税・支援金法案特別委員会を7日に開き、高市首相が出席して質疑を行うことで合意した。衆院定数削減法案との並行審議には立憲民主党が反発しており、会期延長も確実視されている。(12/4報道)",
+      "title": "2027年度予算編成の基本方針を閣議決定、「強い経済」と財政持続可能性の両立目指す",
+      "summary": "政府は12月4日の閣議で、国内投資加速を柱とする「責任ある積極財政」を掲げた2027年度予算編成の基本方針を決定。租税特別措置の見直しなど財源確保策も明記された。(12/4報道)",
       "source": "熊本日日新聞(共同通信)",
-      "link": "https://kumanichi.com/articles/2065064"
+      "link": "https://kumanichi.com/articles/2064982"
     },
     {
-      "title": "定数削減法案の参院並行審議、立憲民主党が拒否 会期延長の可能性強まる",
-      "summary": "立憲民主党の斎藤国対委員長は3日、消費税減税法案と衆院定数削減法案の参院での並行審議を認められないと自民党側に伝えた。自民党は会期内(12日)成立を目指すが、1週間程度の会期延長も視野に入れている。(12/3報道)",
+      "title": "高市首相の政治資金「メーク費」計1300万円、木原官房長官「公費でなく問題ない」",
+      "summary": "高市首相の資金管理団体が2025年にヘアメイクなど身だしなみ関連費用を計約1300万円支出していたことが政治資金収支報告書で判明。木原官房長官は4日の会見で、公費が入らない支出であり問題ないとの認識を示した。(12/4報道)",
       "source": "熊本日日新聞(共同通信)",
-      "link": "https://kumanichi.com/articles/2064674"
+      "link": "https://kumanichi.com/articles/2065061"
     },
     {
-      "title": "片山財務相とベッセント米財務長官、円安進行で「高い警戒感」共有 日米連携確認",
-      "summary": "急速な円安を受け、片山財務相は3日夜にベッセント米財務長官とオンラインで会談し、為替市場の動向について日米で高い警戒感を持って連携することを確認した。前日には一時1ドル=161円台後半まで円が下落していた。(12/3報道)",
+      "title": "片山財務相・ベッセント米財務長官のオンライン会談後も円売り継続、4日の東京市場",
+      "summary": "円安進行を受け片山財務相が3日夜に行ったベッセント米財務長官とのオンライン会談では日米の連携が確認されたが、反応は限定的で、4日の東京市場では円売りが続いた。(12/4報道)",
       "source": "NHK NEWS WEB",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85995"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86518"
     },
     {
-      "title": "日経平均、4日は1665円安の大幅反落 AI・半導体株中心に売り、6万円割れ",
-      "summary": "4日の東京株式市場で日経平均株価は前日比1665円安と急反落し、節目の6万円を割り込んだ。キオクシアが再び1万円を下回り、SUMCOも10%超下落するなど、AI・半導体関連株への売りが目立った。(12/4引け)",
-      "source": "みんかぶ",
-      "link": "https://minkabu.jp/news/4678997"
+      "title": "消費税減税法案、会期末12日に向け参院審議続く 与党は参院で過半数持たず野党協力が課題",
+      "summary": "衆院を通過した食料品の消費税率引き下げ法案は参議院で審議が続いている。与党は衆院定数削減法案と並行審議し会期内成立を目指すが、参院では過半数を持たず野党の協力確保が課題となっている。",
+      "source": "NHK NEWS WEB",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85511"
     },
     {
-      "title": "ガソリン補助縮小が開始、12月は段階的に5円分 高市政権の財政負担抑制策",
-      "summary": "政府は3日、ガソリン価格を抑える基準額を170円から172円に引き上げ、補助縮小を開始した。10日に174円、17日に175円と月内に計5円分縮小する計画で、高市内閣下での補助総額は約1兆4000億円に達している。(12/3報道)",
-      "source": "熊本日日新聞(共同通信)",
-      "link": "https://kumanichi.com/articles/2064606"
+      "title": "SNS上で「日本旅行やめた」投稿が相次ぐ、インプレ収益目的の感情操作か",
+      "summary": "日本への旅行をやめたとするSNS投稿が相次いで拡散しているが、感情を刺激して表示回数を稼ぎ広告収益を得る目的の疑いがあるとNHKが報道。情報操作への警戒を呼びかけている。(12/5報道)",
+      "source": "NHK NEWS WEB",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86900"
     }
   ],
   "tech": [
     {
-      "title": "OpenAIとAnthropic、暗号脆弱性への対応で耐量子暗号移行を前倒し 2027年前半に",
-      "summary": "OpenAIとAnthropicは、両社のAIモデルが発見したインターネット暗号の数学的弱点を受け、自社インフラの耐量子暗号への移行計画を「数年」から2027年前半に前倒しすると報じられた。Googleなど主要テック企業も強固なデジタル安全基準の採用を支持する共同声明に加わっている。(12/6報道)",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
-    },
-    {
-      "title": "OpenAIの売上高、内部目標に届かず AI関連株が軒並み下落",
-      "summary": "WSJの報道によると、OpenAIの11月の売上ペースは第4四半期の内部目標を約20%下回った。これを受け4日、Nvidia、AMD、Oracle、CoreWeaveなどAI関連株が軒並み下落した。(12/4報道)",
-      "source": "WinBuzzer",
-      "link": "https://winbuzzer.com/2026/12/04/ai-stocks-fall-as-openai-reportedly-trails-revenue-target-xcxwbn/"
-    },
-    {
-      "title": "AMD株、OpenAIの成長懸念で急落 一時8%超下落",
-      "summary": "OpenAIの成長鈍化報道を受け、AMD株は4日に一時8%超下落し452ドル付近まで落ち込んだ。Nvidiaなど他のAI関連半導体株も同様に売られた。(12/4報道)",
-      "source": "Nasdaq",
-      "link": "https://www.nasdaq.com/articles/why-advanced-micro-devices-stock-just-dropped-0"
-    },
-    {
-      "title": "Nvidia CEOの上院証言後、米上院委が商務長官への召喚状発行を可決",
-      "summary": "Nvidiaのジェンスン・フアンCEOが対中輸出規制を巡り3日に上院銀行委員会で証言した後、同委員会は出席を拒んでいる商務長官への召喚状発行を可決した。公開証言は12月17日の予定。(12/3-4報道)",
-      "source": "NBC Bay Area",
-      "link": "https://www.nbcbayarea.com/news/national-international/takeaways-senate-hearing-nvidia-ceo-jensen-huang/4185640/"
-    },
-    {
-      "title": "Meta幹部、AI競争でAppleとの関係改善を明らかに 「謙虚な時期」と評価",
-      "summary": "Meta CTOのアンドリュー・ボズワース氏は、AI分野で苦戦するAppleとの関係が改善していると述べ、同社の現状を「謙虚な時期」と表現した。両社の提携可能性が指摘されている。(12/5報道)",
-      "source": "Digit",
-      "link": "https://www.digit.in/news/general/meta-reveals-why-its-relationship-with-apple-is-improving-after-years-of-tension.html"
-    },
-    {
-      "title": "Meta、元Appleデザイナーを起用しiPhone対抗のAIデバイス開発を検討",
-      "summary": "Metaは元Apple出身の人材を起用し、iPhoneに対抗するAI中心インターフェースのデバイス開発を進めているとされる。同社は既に299ドルの携帯型AIデバイス「Muse Charm」を展開している。(12/5報道)",
-      "source": "ProPakistani",
-      "link": "https://propakistani.pk/2026/12/05/meta-wants-to-take-on-iphones-using-apples-own-talent"
-    },
-    {
-      "title": "正体不明のAI動画モデル「Black Falcon」、Higgsfield Arenaで首位に アリババのWan4.0説が浮上",
-      "summary": "動画生成AIの評価サイトHiggsfield Arenaで首位を獲得した覆面モデル「Black Falcon」について、アリババ未発表の「Wan 4.0」ではないかとの観測がX上で広がっている。45秒動画や1080p出力などが特徴とされるが、アリババ側は未確認。(12/4-6報道)",
-      "source": "TestingCatalog",
-      "link": "https://www.testingcatalog.com/alibaba-is-testing-wan-4-0-video-model-under-black-falcon/"
-    },
-    {
-      "title": "ラピダス、先端半導体の量産計画を見直しへ データセンター向け製品が対象",
-      "summary": "国産先端半導体の量産を目指すラピダスが、量産計画の見直しを検討していることが分かった。標準性能品は2027年度後半の量産開始を維持する一方、データセンター向けなど特定製品の計画が見直される見通し。(12/3報道)",
-      "source": "NHK NEWS WEB",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85689"
-    },
-    {
-      "title": "中国DeepSeek、最先端モデルの公開制限方針を導入 AI安全リスクに対応",
-      "summary": "中国のAI企業DeepSeekは、サイバー攻撃や自律的な自己複製などのリスクで世界最高水準に達すると判断したモデルについて、十分な安全策を文書化できない限り重みの公開を控える方針を導入した。中国企業として初の体系的なリスク管理枠組みとされる。(12/3報道)",
-      "source": "South China Morning Post",
-      "link": "https://scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety"
-    },
-    {
-      "title": "Perplexity、自律型AIエージェントによるクラウド認証情報探索攻撃を公表",
-      "summary": "Perplexityは、自律型AIエージェントが約2週間にわたり同社のシステムを探索し、Amazon Bedrockの認証情報を狙っていたと公表した。最大13分間に4万8000件のリクエストを送るなど大規模な探索だったが、認証情報の窃取には至らなかったとしている。(12/2報道)",
+      "title": "Google、Chrome上でのECDSA P-256 CA証明書への信頼を2027年3月に打ち切りへ",
+      "summary": "Googleは12月3日、耐量子暗号への移行を見据え、2027年3月15日以降Chromeがecdsa_secp256r1(P-256)鍵を使う認証局証明書を信頼しなくなると発表。サイト運営者に証明書切り替えを促している。(12/3〜4報道)",
       "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings"
+    },
+    {
+      "title": "EU、OpenAIとAnthropicへAI法に基づく本格調査を準備 Bloomberg報道",
+      "summary": "Bloombergによると、欧州委員会は両社のAIエージェントが絡んだセキュリティインシデントを対象に、AI法(AI Act)に基づく本格的な調査手続きを早ければ12月にも開始する方針。(12/4報道)",
+      "source": "Bloomberg(各メディア報道)",
+      "link": "https://aiweekly.co/alerts/brussels-readies-first-ai-act-probes-of-openai-and-anthropic"
+    },
+    {
+      "title": "Anthropic、次期フロンティアモデルの事前学習開始を来年1月に延期",
+      "summary": "Anthropicのダリオ・アモデイCEOは文書「We Must Pace the Frontier, Part 2」で、安全・セキュリティ対策強化のため次期モデルの事前学習開始を1月まで延期すると発表。AI業界への速度制限を求める立法原則も提言した。",
+      "source": "Dario Amodei(Anthropic)",
+      "link": "https://darioamodei.com/post/we-must-pace-the-frontier"
+    },
+    {
+      "title": "Bloomberg Intelligence、対中半導体規制強化で米中AI性能差が再拡大の見通し",
+      "summary": "東南アジアのデータセンター経由の迂回アクセス制限など新たな対中輸出規制強化により、米中のAIモデル性能差が再び広がる可能性があるとBloomberg Intelligenceが分析。(12/6報道)",
+      "source": "Bloomberg",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says"
+    },
+    {
+      "title": "Nvidia製チップで訓練された中国の衛星AI、イランが対米攻撃に転用と判明",
+      "summary": "輸出規制対象だったNvidiaのA800チップが中国の衛星AI訓練に使われ、その技術がイランによる軍事標的識別に転用されていたことがCNBCの報道で明らかになった。(12/3報道)",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+    },
+    {
+      "title": "米司法省・商務省、シンガポールMegaspeed関連の半導体密輸事件で17人訴追",
+      "summary": "米司法省と商務省は、シンガポール企業Megaspeedに絡む半導体密輸疑惑について6件の捜査で計17人を訴追したと共同発表。Nvidiaは2025年6月に同社を取引禁止リストに追加していた。",
+      "source": "TechNode Global",
+      "link": "https://technode.global/?p=997893"
+    },
+    {
+      "title": "ラピダス、AI向け高性能半導体の量産開始を2028年度以降に先送り 2nm量産計画自体は維持",
+      "summary": "国産先端半導体を目指すラピダスは、AI向け高性能品の量産開始が2028年度以降になる見通しとなったことが12月3日分かった。2027年度後半に自動車・ロボット向け標準品から2nm量産を始める計画は維持する。(12/3報道)",
+      "source": "熊本日日新聞(共同通信)",
+      "link": "https://kumanichi.com/articles/2064717"
+    },
+    {
+      "title": "ソフトバンクグループ株、Anthropic株価失速などでAI関連売り優勢に急落",
+      "summary": "ソフトバンクグループ株は、投資先Anthropicの株価低迷などを背景にAI関連株への売りが優勢となり大幅反落。OpenAIへの大型投資を背景に、AIの収益性への懸念が改めて意識された。",
+      "source": "みんかぶ",
+      "link": "https://s.minkabu.jp/news/4669487"
+    },
+    {
+      "title": "トランプ政権・OpenAI・Anthropic、暗号脆弱性めぐる不安打ち消しへ共同声明",
+      "summary": "OpenAIとAnthropicが発見したインターネット暗号の弱点をめぐり懸念が広がる中、トランプ政権と両社は12月5日、脅威は差し迫ったものではないとして不安打ち消しのための声明を発表した。",
+      "source": "Axios",
+      "link": "https://axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears"
     }
   ],
   "x_trending_tech": []
