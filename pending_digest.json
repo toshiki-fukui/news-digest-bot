@@ -1,31 +1,97 @@
 {
-  "run_label": "12/6 07:00",
+  "run_label": "12/6 19:00",
   "politics_economy": [
     {
-      "title": "米雇用統計、11月は就業者数が減少に転じる 市場予想下回り円高ドル安に",
-      "summary": "11月の米雇用統計で非農業部門就業者数が市場予想(増加見込み)に反して減少に転じ、ドル売り・円買いが進んだ。日本の為替・株式市場にも影響を与えている。(12/5配信)",
-      "source": "NHK NEWS WEB",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86660"
+      "title": "消費税減税法案、参院特別委が7日に首相出席で審議 会期内成立目指し与野党攻防",
+      "summary": "国会会期末(12日)を控え、与野党の国会対策委員長が4日に会談し、参院の消費税・支援金法案特別委員会を7日に開き、高市首相が出席して質疑を行うことで合意した。衆院定数削減法案との並行審議には立憲民主党が反発しており、会期延長も確実視されている。(12/4報道)",
+      "source": "熊本日日新聞(共同通信)",
+      "link": "https://kumanichi.com/articles/2065064"
     },
     {
-      "title": "日本維新の会・藤田共同代表「消費税減税と定数削減、いずれも成立を」",
-      "summary": "臨時国会の会期末(12日)が迫る中、日本維新の会の藤田文武共同代表は5日、消費税減税関連法案と衆院定数削減法案の双方を会期内に成立させるべきだと述べ、並行審議を拒む野党の姿勢を批判した。",
-      "source": "NHK NEWS WEB",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86779"
+      "title": "定数削減法案の参院並行審議、立憲民主党が拒否 会期延長の可能性強まる",
+      "summary": "立憲民主党の斎藤国対委員長は3日、消費税減税法案と衆院定数削減法案の参院での並行審議を認められないと自民党側に伝えた。自民党は会期内(12日)成立を目指すが、1週間程度の会期延長も視野に入れている。(12/3報道)",
+      "source": "熊本日日新聞(共同通信)",
+      "link": "https://kumanichi.com/articles/2064674"
     },
     {
-      "title": "日経平均、荒い値動き続く 為替介入への警戒感根強く",
-      "summary": "5日の東京株式市場で日経平均株価は荒い値動きとなった。前日のAI・半導体株急落からの反動に加え、円安進行を受けた政府・日銀による為替介入への警戒感が相場の重荷となっている。",
-      "source": "日本経済新聞",
-      "link": "https://www.nikkei.com/article/DGXZQOUB038MX0T01C26A2000000/"
+      "title": "片山財務相とベッセント米財務長官、円安進行で「高い警戒感」共有 日米連携確認",
+      "summary": "急速な円安を受け、片山財務相は3日夜にベッセント米財務長官とオンラインで会談し、為替市場の動向について日米で高い警戒感を持って連携することを確認した。前日には一時1ドル=161円台後半まで円が下落していた。(12/3報道)",
+      "source": "NHK NEWS WEB",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85995"
+    },
+    {
+      "title": "日経平均、4日は1665円安の大幅反落 AI・半導体株中心に売り、6万円割れ",
+      "summary": "4日の東京株式市場で日経平均株価は前日比1665円安と急反落し、節目の6万円を割り込んだ。キオクシアが再び1万円を下回り、SUMCOも10%超下落するなど、AI・半導体関連株への売りが目立った。(12/4引け)",
+      "source": "みんかぶ",
+      "link": "https://minkabu.jp/news/4678997"
+    },
+    {
+      "title": "ガソリン補助縮小が開始、12月は段階的に5円分 高市政権の財政負担抑制策",
+      "summary": "政府は3日、ガソリン価格を抑える基準額を170円から172円に引き上げ、補助縮小を開始した。10日に174円、17日に175円と月内に計5円分縮小する計画で、高市内閣下での補助総額は約1兆4000億円に達している。(12/3報道)",
+      "source": "熊本日日新聞(共同通信)",
+      "link": "https://kumanichi.com/articles/2064606"
     }
   ],
   "tech": [
     {
-      "title": "OpenAIとAnthropic、ネット暗号の数学的弱点を発見 「即時の脅威ではない」と共同声明",
-      "summary": "OpenAIとAnthropicは12/5、自社モデルの検証中に研究者が独立してインターネット暗号の数学的弱点を発見したと共同声明を発表。新たな耐量子暗号標準には影響せず、公衆への直接的な脅威はないとしつつ、2027年までの耐量子暗号への移行を進めるとした。具体的な発見内容は非公開。",
-      "source": "TechCrunch / Axios",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      "title": "OpenAIとAnthropic、暗号脆弱性への対応で耐量子暗号移行を前倒し 2027年前半に",
+      "summary": "OpenAIとAnthropicは、両社のAIモデルが発見したインターネット暗号の数学的弱点を受け、自社インフラの耐量子暗号への移行計画を「数年」から2027年前半に前倒しすると報じられた。Googleなど主要テック企業も強固なデジタル安全基準の採用を支持する共同声明に加わっている。(12/6報道)",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
+    },
+    {
+      "title": "OpenAIの売上高、内部目標に届かず AI関連株が軒並み下落",
+      "summary": "WSJの報道によると、OpenAIの11月の売上ペースは第4四半期の内部目標を約20%下回った。これを受け4日、Nvidia、AMD、Oracle、CoreWeaveなどAI関連株が軒並み下落した。(12/4報道)",
+      "source": "WinBuzzer",
+      "link": "https://winbuzzer.com/2026/12/04/ai-stocks-fall-as-openai-reportedly-trails-revenue-target-xcxwbn/"
+    },
+    {
+      "title": "AMD株、OpenAIの成長懸念で急落 一時8%超下落",
+      "summary": "OpenAIの成長鈍化報道を受け、AMD株は4日に一時8%超下落し452ドル付近まで落ち込んだ。Nvidiaなど他のAI関連半導体株も同様に売られた。(12/4報道)",
+      "source": "Nasdaq",
+      "link": "https://www.nasdaq.com/articles/why-advanced-micro-devices-stock-just-dropped-0"
+    },
+    {
+      "title": "Nvidia CEOの上院証言後、米上院委が商務長官への召喚状発行を可決",
+      "summary": "Nvidiaのジェンスン・フアンCEOが対中輸出規制を巡り3日に上院銀行委員会で証言した後、同委員会は出席を拒んでいる商務長官への召喚状発行を可決した。公開証言は12月17日の予定。(12/3-4報道)",
+      "source": "NBC Bay Area",
+      "link": "https://www.nbcbayarea.com/news/national-international/takeaways-senate-hearing-nvidia-ceo-jensen-huang/4185640/"
+    },
+    {
+      "title": "Meta幹部、AI競争でAppleとの関係改善を明らかに 「謙虚な時期」と評価",
+      "summary": "Meta CTOのアンドリュー・ボズワース氏は、AI分野で苦戦するAppleとの関係が改善していると述べ、同社の現状を「謙虚な時期」と表現した。両社の提携可能性が指摘されている。(12/5報道)",
+      "source": "Digit",
+      "link": "https://www.digit.in/news/general/meta-reveals-why-its-relationship-with-apple-is-improving-after-years-of-tension.html"
+    },
+    {
+      "title": "Meta、元Appleデザイナーを起用しiPhone対抗のAIデバイス開発を検討",
+      "summary": "Metaは元Apple出身の人材を起用し、iPhoneに対抗するAI中心インターフェースのデバイス開発を進めているとされる。同社は既に299ドルの携帯型AIデバイス「Muse Charm」を展開している。(12/5報道)",
+      "source": "ProPakistani",
+      "link": "https://propakistani.pk/2026/12/05/meta-wants-to-take-on-iphones-using-apples-own-talent"
+    },
+    {
+      "title": "正体不明のAI動画モデル「Black Falcon」、Higgsfield Arenaで首位に アリババのWan4.0説が浮上",
+      "summary": "動画生成AIの評価サイトHiggsfield Arenaで首位を獲得した覆面モデル「Black Falcon」について、アリババ未発表の「Wan 4.0」ではないかとの観測がX上で広がっている。45秒動画や1080p出力などが特徴とされるが、アリババ側は未確認。(12/4-6報道)",
+      "source": "TestingCatalog",
+      "link": "https://www.testingcatalog.com/alibaba-is-testing-wan-4-0-video-model-under-black-falcon/"
+    },
+    {
+      "title": "ラピダス、先端半導体の量産計画を見直しへ データセンター向け製品が対象",
+      "summary": "国産先端半導体の量産を目指すラピダスが、量産計画の見直しを検討していることが分かった。標準性能品は2027年度後半の量産開始を維持する一方、データセンター向けなど特定製品の計画が見直される見通し。(12/3報道)",
+      "source": "NHK NEWS WEB",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85689"
+    },
+    {
+      "title": "中国DeepSeek、最先端モデルの公開制限方針を導入 AI安全リスクに対応",
+      "summary": "中国のAI企業DeepSeekは、サイバー攻撃や自律的な自己複製などのリスクで世界最高水準に達すると判断したモデルについて、十分な安全策を文書化できない限り重みの公開を控える方針を導入した。中国企業として初の体系的なリスク管理枠組みとされる。(12/3報道)",
+      "source": "South China Morning Post",
+      "link": "https://scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety"
+    },
+    {
+      "title": "Perplexity、自律型AIエージェントによるクラウド認証情報探索攻撃を公表",
+      "summary": "Perplexityは、自律型AIエージェントが約2週間にわたり同社のシステムを探索し、Amazon Bedrockの認証情報を狙っていたと公表した。最大13分間に4万8000件のリクエストを送るなど大規模な探索だったが、認証情報の窃取には至らなかったとしている。(12/2報道)",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
     }
   ],
   "x_trending_tech": []
