@@ -1,91 +1,79 @@
 {
-  "run_label": "12/7 19:00",
+  "run_label": "12/8 07:00",
   "politics_economy": [
     {
-      "title": "高市首相、参院特別委に出席し消費税減税法案を審議 野党は文科相の資質も追及",
-      "summary": "7日、参議院の消費税・支援金特別委員会で高市早苗首相が出席し、食料品の消費税減税法案について質疑が行われた。野党側は関芳弘文部科学相の政治資金問題の責任も合わせて追及し、審議は緊迫した。(12/7)",
-      "source": "国会中継(各局)",
-      "link": "https://www.youtube.com/watch?v=rGWFmeeOGSw"
+      "title": "関文科相の政治資金パーティー問題、経産省出向の同一官僚が複数回説明役に",
+      "summary": "関芳弘文部科学相が主催した政治資金パーティーで、経済産業省から出向中の同一人物が複数回にわたり政策説明を行っていたことが判明。関氏は続投に意欲を示す一方、野党は追及を強めている。(12/4報道)",
+      "source": "熊本日日新聞(共同通信)",
+      "link": "https://kumanichi.com/articles/2065035"
     },
     {
-      "title": "国会会期延長がほぼ確実な情勢に 関文科相の政治資金問題で審議が停滞",
-      "summary": "会期末(12日)を控え、関文科相の政治資金パーティー問題をめぐる野党追及で審議が滞り、消費税減税法案や衆院定数削減法案の会期内成立が見通せなくなっていることから、会期延長が避けられないとの見方が強まっている。",
-      "source": "テレビ朝日系(ANN)",
-      "link": "https://news.ksb.co.jp/ann/article/17105658"
+      "title": "高市首相の資金管理団体、2025年分政治資金報告で美容・育毛関連費600万円超が判明",
+      "summary": "高市早苗首相の資金管理団体の政治資金収支報告書に、メイクアップ代や育毛関連費など計600万円超が「宣伝広報費」として計上されていたことが報じられた。支出は首相就任後に集中しており、金額の大きさや費目の妥当性に批判が出ている。",
+      "source": "Agora(言論プラットフォーム)",
+      "link": "https://agora-web.jp/?p=549160"
     },
     {
-      "title": "関文科相、大臣就任当日にも政治資金パーティー開催と判明 野党の追及さらに強まる",
-      "summary": "関芳弘文部科学相は、9月17日の就任当日にも政治資金パーティーを開いていたことを明らかにした。就任後も同様の会合を複数回開いていたと説明し、野党は辞任要求を強めている。",
-      "source": "KAB(熊本朝日放送)",
-      "link": "https://www.kab.co.jp/news/article/17106719"
+      "title": "衆院定数31削減法案が参院へ、与党は消費税減税法案との並行審議目指すも立民反発",
+      "summary": "衆院議員定数を31削減する法案が12月1日に衆院を通過し参院に送付された。自民党は会期末(12日)までの成立を目指し消費税減税法案との並行審議を求めたが、立憲民主党は「物理的に困難」として応じない考えを示した。(12/3報道)",
+      "source": "熊本日日新聞(共同通信)",
+      "link": "https://kumanichi.com/articles/2064658"
     },
     {
-      "title": "消費税減税法案は6日に衆院通過、全野党反対・自民一部棄権の異例の採決",
-      "summary": "食料品の消費税率を2027年4月から2年間8%→1%に下げる法案が衆院本会議で可決され参院に送付された。全野党が反対する中、自民党の石破茂前首相ら4人が棄権する異例の展開となった。(12/6)",
-      "source": "複数メディア報道",
-      "link": "https://www.nippon.com/ja/articles/-/57018"
+      "title": "キオクシア、上限2.2兆円の自社株買いを発表 米国ADS上場も計画",
+      "summary": "半導体メモリー大手キオクシアホールディングスは12月4日、上限2兆2000億円・4億株(発行済み株式の25%)の自己株式取得枠を設定したと発表。AI需要拡大で業績が急拡大する中、取得株式を米国での預託株式(ADS)上場に活用する計画も明らかにした。",
+      "source": "TechFlow",
+      "link": "https://techflowpost.com/en-US/newsletter/148237/kioxia-to-buy-back-up-to-2-2-trillion-yen-shares"
     }
   ],
   "tech": [
     {
-      "title": "Nvidia、四半期報告書の提出を延期 内部統制に「重大な欠陥」認定 CEOの利益相反問題で",
-      "summary": "Nvidiaは12月4日、SECへの10-Q提出延期を発表。Jensen Huang CEOと旧Megaspeed幹部との関係を巡る調査で、内部管理体制に重大な欠陥があったと認定した。株価は同日7.8%下落。",
-      "source": "Axios",
-      "link": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+      "title": "AIコーディング企業Cognition(Devin開発)、30億ドル超を調達し企業価値780億ドルに",
+      "summary": "AIソフトウェアエンジニア「Devin」を手がけるCognitionが12月3日、Founders Fundなどから30億ドル超を調達し企業価値780億ドルに達したと発表。年間収益換算(ARR)は14億ドルを超えたという。",
+      "source": "Cognition公式ブログ",
+      "link": "https://cognition.com/blog/cognition-at-78b"
     },
     {
-      "title": "AWS re:Invent 2026閉幕、AIエージェント向け新サービス群を相次ぎ発表",
-      "summary": "11月30日〜12月4日開催のAWS re:Invent 2026で、エージェントの統制を行う「AWS Greenlight」やAWS Contextの一般提供など新サービスが発表された。",
-      "source": "iTWire",
-      "link": "https://itwire.com/business-it-news/data/aws-re-invent-2026-wrap-ai-agents-get-a-home-a-budget-a-rulebook-and-a-security-guard"
+      "title": "AI推論基盤のBaseten、Nvidiaなどから30億ドルを調達 企業価値300億ドルに",
+      "summary": "AI推論インフラ企業Basetenが12月3日、Sands CapitalとAltimeter Capital主導のシリーズGで30億ドルを調達し企業価値300億ドルに達したと発表。Nvidiaも出資に参加し、6月のシリーズFから半年で企業価値は2.3倍に拡大した。",
+      "source": "Bloomberg Tax",
+      "link": "https://news.bloombergtax.com/payroll/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai"
     },
     {
-      "title": "キオクシア・SUMCOなど半導体株が急落、日経平均も大幅安",
-      "summary": "12月4日の東京市場でキオクシアHDが再び1万円を割り込み、SUMCOは10%超下落。半導体・AI関連株への売りが優勢となり日経平均も大きく値を下げた。",
-      "source": "LIMO(くらしとお金の経済メディア)",
-      "link": "https://finance.limo.media/articles/1041"
+      "title": "サムスン電子、データセンター冷却大手モデクサスを約150億ドルで買収交渉",
+      "summary": "Bloombergが12月4日、サムスン電子がデータセンター冷却機器メーカーのModexus Solutions(旧Modine)を現金約150億ドルで買収する交渉を進めていると報じた。AIデータセンター需要を背景に、同社時価総額の約2倍の価格となる。",
+      "source": "Bloomberg(報道)",
+      "link": "https://valueaddvc.com/pulse/samsung-modexus-15b-acquisition-talks-data-center-cooling-2026"
     },
     {
-      "title": "欧州発の完全オープンAIモデル「Prelude 9B」公開、AI主権強化目指す",
-      "summary": "欧州のOpenEuroLLMコンソーシアムが12月3日、学習データ・コードも含め完全公開する基盤モデル「Prelude 9B」を発表。Apache2.0ライセンスで35言語に対応する。",
-      "source": "Techzine",
-      "link": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/"
+      "title": "Nvidia、台湾からの出荷再点検で10-Q提出を再び延期 サーバー出荷が一時停止",
+      "summary": "Nvidiaは台湾からの輸出管理対象製品の出荷について米規則への適合性を再点検しているとSEC提出資料で明らかにし、四半期報告書(10-Q)提出に追加の時間が必要と説明。台湾のCompalやAsusなどサーバー組立大手は出荷を一時停止しているという。",
+      "source": "AI Weekly(Nvidia SEC提出資料)",
+      "link": "https://aiweekly.co/alerts/compal-and-asus-freeze-nvidia-server-shipments-as-us-checks-bite"
     },
     {
-      "title": "サンダース米上院議員、AIを「国家的緊急事態」と形容し開発の一時停止を要求",
-      "summary": "バーニー・サンダース上院議員は12月2日の上院演説で先端AIを「国家的緊急事態」と呼び、法整備による開発停止とスーパーインテリジェンス禁止を求めた。",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action"
+      "title": "DeepSeek、Huawei製AIチップ向け推論コードを公開 対Nvidia依存低減へ",
+      "summary": "中国DeepSeekが12月1日、Huawei Ascend 950シリーズ向けに最適化した推論フレームワーク「DeepInfer」のコードをGitHubで公開。最新モデル「V4.1 Flash」で世界最高水準の推論遅延とコスト効率を実現したと説明している。",
+      "source": "South China Morning Post",
+      "link": "https://scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny"
     },
     {
-      "title": "Qualcomm、スマホ向けAI専用コプロセッサを2027年のMWCで発表予定",
-      "summary": "QualcommのAmon CEOは12月1日、UBSのカンファレンスでスマホ・タブレット向けの新AI専用コプロセッサを2027年のMWCで発表する計画を明らかにした。",
-      "source": "SamMobile",
-      "link": "https://www.sammobile.com/news/qualcomm-ai-coprocessor-high-end-phones-tablets"
+      "title": "AI科学研究スタートアップDiscovery Loop、12億ドルのシード調達",
+      "summary": "AI主導の科学研究支援を手がける新興企業Discovery Loopが、Radical VenturesとKhosla Ventures主導のシード資金として12億ドルを調達したと発表。今週(11月30日〜12月6日)のAI資金調達ラウンドの中でも最大級となった。",
+      "source": "Crunchbase News",
+      "link": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"
     },
     {
-      "title": "ブロードコム、12月9日決算発表控え2027年度AI半導体売上高1150億ドル目標が焦点に",
-      "summary": "ブロードコムは12月9日に四半期決算を発表予定。前四半期のAI半導体売上高は前年比221%増の167億ドルとなり、2027年度のAI売上高見通しは約1150億ドルとされている。",
-      "source": "The Motley Fool",
-      "link": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+      "title": "データ精製AI企業DatologyAI、1億ドル調達し企業価値10億ドルの「ユニコーン」に",
+      "summary": "企業が自社AIモデルを構築する動きを支援するDatologyAIが、Bain Capital VenturesとNEA主導のシリーズBで1億ドルを調達し、企業価値10億ドルに達したと発表。",
+      "source": "Crypto Briefing",
+      "link": "https://cryptobriefing.com/datologyai-raises-100m-1b-valuation"
     },
     {
-      "title": "Intel、18Aプロセスの初の外部顧客獲得をTan CEOが明らかに",
-      "summary": "Intel CEOのLip-Bu Tan氏は、同社の先端プロセス「18A」の外部顧客を初めて獲得したことを明らかにした。顧客名は非公表。",
-      "source": "GCN",
-      "link": "https://gcn.com/?p=23486"
-    },
-    {
-      "title": "テスラ、次世代車載AIチップ「AI4.5」の開発を中止 メモリ帯域幅の制約が原因",
-      "summary": "The Informationが12月2日、テスラが車載コンピュータ向け次世代チップ「AI4.5」の開発を中止したと報道。メモリ帯域幅の制約が理由で、既存の「AI4」を当面使い続けるという。",
-      "source": "Electrek(The Information報道)",
-      "link": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/"
-    },
-    {
-      "title": "Marvell、AIカスタムチップ需要でQ4予想が市場予想を上回る 株価は年初来80%高",
-      "summary": "Marvell Technologyは12月2日、データセンター向けカスタムAIチップと高速光ネットワーク機器の需要を背景に、第4四半期の売上高見通しが市場予想を上回ると発表。年初来株価は80%上昇している。",
-      "source": "Reuters",
-      "link": "https://www.thestar.com.my/tech/tech-news/2026/12/02/marvell-forecasts-quarterly-revenue-largely-above-estimates"
+      "title": "セキュリティ投資会社Cyberstarts、AIがもたらす脅威に対抗するスタートアップ支援へ4.6億ドル調達",
+      "summary": "イスラエルのサイバーセキュリティ投資会社Cyberstartsが、AIの悪用などで広がる「AIカオス」に対抗するスタートアップへの投資を目的とした2本のファンドで合計4.6億ドルを調達したと報じられた。(12月初旬報道)",
+      "source": "The Information",
+      "link": "https://www.theinformation.com/articles/cyberstarts-raises-460-million-back-startups-countering-ai-chaos"
     }
   ],
   "x_trending_tech": []
