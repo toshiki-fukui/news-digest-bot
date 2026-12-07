@@ -1,91 +1,91 @@
 {
-  "run_label": "12/7 07:00",
+  "run_label": "12/7 19:00",
   "politics_economy": [
     {
-      "title": "2027年度予算編成の基本方針を閣議決定、「強い経済」と財政持続可能性の両立目指す",
-      "summary": "政府は12月4日の閣議で、国内投資加速を柱とする「責任ある積極財政」を掲げた2027年度予算編成の基本方針を決定。租税特別措置の見直しなど財源確保策も明記された。(12/4報道)",
-      "source": "熊本日日新聞(共同通信)",
-      "link": "https://kumanichi.com/articles/2064982"
+      "title": "高市首相、参院特別委に出席し消費税減税法案を審議 野党は文科相の資質も追及",
+      "summary": "7日、参議院の消費税・支援金特別委員会で高市早苗首相が出席し、食料品の消費税減税法案について質疑が行われた。野党側は関芳弘文部科学相の政治資金問題の責任も合わせて追及し、審議は緊迫した。(12/7)",
+      "source": "国会中継(各局)",
+      "link": "https://www.youtube.com/watch?v=rGWFmeeOGSw"
     },
     {
-      "title": "高市首相の政治資金「メーク費」計1300万円、木原官房長官「公費でなく問題ない」",
-      "summary": "高市首相の資金管理団体が2025年にヘアメイクなど身だしなみ関連費用を計約1300万円支出していたことが政治資金収支報告書で判明。木原官房長官は4日の会見で、公費が入らない支出であり問題ないとの認識を示した。(12/4報道)",
-      "source": "熊本日日新聞(共同通信)",
-      "link": "https://kumanichi.com/articles/2065061"
+      "title": "国会会期延長がほぼ確実な情勢に 関文科相の政治資金問題で審議が停滞",
+      "summary": "会期末(12日)を控え、関文科相の政治資金パーティー問題をめぐる野党追及で審議が滞り、消費税減税法案や衆院定数削減法案の会期内成立が見通せなくなっていることから、会期延長が避けられないとの見方が強まっている。",
+      "source": "テレビ朝日系(ANN)",
+      "link": "https://news.ksb.co.jp/ann/article/17105658"
     },
     {
-      "title": "片山財務相・ベッセント米財務長官のオンライン会談後も円売り継続、4日の東京市場",
-      "summary": "円安進行を受け片山財務相が3日夜に行ったベッセント米財務長官とのオンライン会談では日米の連携が確認されたが、反応は限定的で、4日の東京市場では円売りが続いた。(12/4報道)",
-      "source": "NHK NEWS WEB",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86518"
+      "title": "関文科相、大臣就任当日にも政治資金パーティー開催と判明 野党の追及さらに強まる",
+      "summary": "関芳弘文部科学相は、9月17日の就任当日にも政治資金パーティーを開いていたことを明らかにした。就任後も同様の会合を複数回開いていたと説明し、野党は辞任要求を強めている。",
+      "source": "KAB(熊本朝日放送)",
+      "link": "https://www.kab.co.jp/news/article/17106719"
     },
     {
-      "title": "消費税減税法案、会期末12日に向け参院審議続く 与党は参院で過半数持たず野党協力が課題",
-      "summary": "衆院を通過した食料品の消費税率引き下げ法案は参議院で審議が続いている。与党は衆院定数削減法案と並行審議し会期内成立を目指すが、参院では過半数を持たず野党の協力確保が課題となっている。",
-      "source": "NHK NEWS WEB",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85511"
-    },
-    {
-      "title": "SNS上で「日本旅行やめた」投稿が相次ぐ、インプレ収益目的の感情操作か",
-      "summary": "日本への旅行をやめたとするSNS投稿が相次いで拡散しているが、感情を刺激して表示回数を稼ぎ広告収益を得る目的の疑いがあるとNHKが報道。情報操作への警戒を呼びかけている。(12/5報道)",
-      "source": "NHK NEWS WEB",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261205de86900"
+      "title": "消費税減税法案は6日に衆院通過、全野党反対・自民一部棄権の異例の採決",
+      "summary": "食料品の消費税率を2027年4月から2年間8%→1%に下げる法案が衆院本会議で可決され参院に送付された。全野党が反対する中、自民党の石破茂前首相ら4人が棄権する異例の展開となった。(12/6)",
+      "source": "複数メディア報道",
+      "link": "https://www.nippon.com/ja/articles/-/57018"
     }
   ],
   "tech": [
     {
-      "title": "Google、Chrome上でのECDSA P-256 CA証明書への信頼を2027年3月に打ち切りへ",
-      "summary": "Googleは12月3日、耐量子暗号への移行を見据え、2027年3月15日以降Chromeがecdsa_secp256r1(P-256)鍵を使う認証局証明書を信頼しなくなると発表。サイト運営者に証明書切り替えを促している。(12/3〜4報道)",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings"
-    },
-    {
-      "title": "EU、OpenAIとAnthropicへAI法に基づく本格調査を準備 Bloomberg報道",
-      "summary": "Bloombergによると、欧州委員会は両社のAIエージェントが絡んだセキュリティインシデントを対象に、AI法(AI Act)に基づく本格的な調査手続きを早ければ12月にも開始する方針。(12/4報道)",
-      "source": "Bloomberg(各メディア報道)",
-      "link": "https://aiweekly.co/alerts/brussels-readies-first-ai-act-probes-of-openai-and-anthropic"
-    },
-    {
-      "title": "Anthropic、次期フロンティアモデルの事前学習開始を来年1月に延期",
-      "summary": "Anthropicのダリオ・アモデイCEOは文書「We Must Pace the Frontier, Part 2」で、安全・セキュリティ対策強化のため次期モデルの事前学習開始を1月まで延期すると発表。AI業界への速度制限を求める立法原則も提言した。",
-      "source": "Dario Amodei(Anthropic)",
-      "link": "https://darioamodei.com/post/we-must-pace-the-frontier"
-    },
-    {
-      "title": "Bloomberg Intelligence、対中半導体規制強化で米中AI性能差が再拡大の見通し",
-      "summary": "東南アジアのデータセンター経由の迂回アクセス制限など新たな対中輸出規制強化により、米中のAIモデル性能差が再び広がる可能性があるとBloomberg Intelligenceが分析。(12/6報道)",
-      "source": "Bloomberg",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says"
-    },
-    {
-      "title": "Nvidia製チップで訓練された中国の衛星AI、イランが対米攻撃に転用と判明",
-      "summary": "輸出規制対象だったNvidiaのA800チップが中国の衛星AI訓練に使われ、その技術がイランによる軍事標的識別に転用されていたことがCNBCの報道で明らかになった。(12/3報道)",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
-    },
-    {
-      "title": "米司法省・商務省、シンガポールMegaspeed関連の半導体密輸事件で17人訴追",
-      "summary": "米司法省と商務省は、シンガポール企業Megaspeedに絡む半導体密輸疑惑について6件の捜査で計17人を訴追したと共同発表。Nvidiaは2025年6月に同社を取引禁止リストに追加していた。",
-      "source": "TechNode Global",
-      "link": "https://technode.global/?p=997893"
-    },
-    {
-      "title": "ラピダス、AI向け高性能半導体の量産開始を2028年度以降に先送り 2nm量産計画自体は維持",
-      "summary": "国産先端半導体を目指すラピダスは、AI向け高性能品の量産開始が2028年度以降になる見通しとなったことが12月3日分かった。2027年度後半に自動車・ロボット向け標準品から2nm量産を始める計画は維持する。(12/3報道)",
-      "source": "熊本日日新聞(共同通信)",
-      "link": "https://kumanichi.com/articles/2064717"
-    },
-    {
-      "title": "ソフトバンクグループ株、Anthropic株価失速などでAI関連売り優勢に急落",
-      "summary": "ソフトバンクグループ株は、投資先Anthropicの株価低迷などを背景にAI関連株への売りが優勢となり大幅反落。OpenAIへの大型投資を背景に、AIの収益性への懸念が改めて意識された。",
-      "source": "みんかぶ",
-      "link": "https://s.minkabu.jp/news/4669487"
-    },
-    {
-      "title": "トランプ政権・OpenAI・Anthropic、暗号脆弱性めぐる不安打ち消しへ共同声明",
-      "summary": "OpenAIとAnthropicが発見したインターネット暗号の弱点をめぐり懸念が広がる中、トランプ政権と両社は12月5日、脅威は差し迫ったものではないとして不安打ち消しのための声明を発表した。",
+      "title": "Nvidia、四半期報告書の提出を延期 内部統制に「重大な欠陥」認定 CEOの利益相反問題で",
+      "summary": "Nvidiaは12月4日、SECへの10-Q提出延期を発表。Jensen Huang CEOと旧Megaspeed幹部との関係を巡る調査で、内部管理体制に重大な欠陥があったと認定した。株価は同日7.8%下落。",
       "source": "Axios",
-      "link": "https://axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears"
+      "link": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    },
+    {
+      "title": "AWS re:Invent 2026閉幕、AIエージェント向け新サービス群を相次ぎ発表",
+      "summary": "11月30日〜12月4日開催のAWS re:Invent 2026で、エージェントの統制を行う「AWS Greenlight」やAWS Contextの一般提供など新サービスが発表された。",
+      "source": "iTWire",
+      "link": "https://itwire.com/business-it-news/data/aws-re-invent-2026-wrap-ai-agents-get-a-home-a-budget-a-rulebook-and-a-security-guard"
+    },
+    {
+      "title": "キオクシア・SUMCOなど半導体株が急落、日経平均も大幅安",
+      "summary": "12月4日の東京市場でキオクシアHDが再び1万円を割り込み、SUMCOは10%超下落。半導体・AI関連株への売りが優勢となり日経平均も大きく値を下げた。",
+      "source": "LIMO(くらしとお金の経済メディア)",
+      "link": "https://finance.limo.media/articles/1041"
+    },
+    {
+      "title": "欧州発の完全オープンAIモデル「Prelude 9B」公開、AI主権強化目指す",
+      "summary": "欧州のOpenEuroLLMコンソーシアムが12月3日、学習データ・コードも含め完全公開する基盤モデル「Prelude 9B」を発表。Apache2.0ライセンスで35言語に対応する。",
+      "source": "Techzine",
+      "link": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/"
+    },
+    {
+      "title": "サンダース米上院議員、AIを「国家的緊急事態」と形容し開発の一時停止を要求",
+      "summary": "バーニー・サンダース上院議員は12月2日の上院演説で先端AIを「国家的緊急事態」と呼び、法整備による開発停止とスーパーインテリジェンス禁止を求めた。",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action"
+    },
+    {
+      "title": "Qualcomm、スマホ向けAI専用コプロセッサを2027年のMWCで発表予定",
+      "summary": "QualcommのAmon CEOは12月1日、UBSのカンファレンスでスマホ・タブレット向けの新AI専用コプロセッサを2027年のMWCで発表する計画を明らかにした。",
+      "source": "SamMobile",
+      "link": "https://www.sammobile.com/news/qualcomm-ai-coprocessor-high-end-phones-tablets"
+    },
+    {
+      "title": "ブロードコム、12月9日決算発表控え2027年度AI半導体売上高1150億ドル目標が焦点に",
+      "summary": "ブロードコムは12月9日に四半期決算を発表予定。前四半期のAI半導体売上高は前年比221%増の167億ドルとなり、2027年度のAI売上高見通しは約1150億ドルとされている。",
+      "source": "The Motley Fool",
+      "link": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+    },
+    {
+      "title": "Intel、18Aプロセスの初の外部顧客獲得をTan CEOが明らかに",
+      "summary": "Intel CEOのLip-Bu Tan氏は、同社の先端プロセス「18A」の外部顧客を初めて獲得したことを明らかにした。顧客名は非公表。",
+      "source": "GCN",
+      "link": "https://gcn.com/?p=23486"
+    },
+    {
+      "title": "テスラ、次世代車載AIチップ「AI4.5」の開発を中止 メモリ帯域幅の制約が原因",
+      "summary": "The Informationが12月2日、テスラが車載コンピュータ向け次世代チップ「AI4.5」の開発を中止したと報道。メモリ帯域幅の制約が理由で、既存の「AI4」を当面使い続けるという。",
+      "source": "Electrek(The Information報道)",
+      "link": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/"
+    },
+    {
+      "title": "Marvell、AIカスタムチップ需要でQ4予想が市場予想を上回る 株価は年初来80%高",
+      "summary": "Marvell Technologyは12月2日、データセンター向けカスタムAIチップと高速光ネットワーク機器の需要を背景に、第4四半期の売上高見通しが市場予想を上回ると発表。年初来株価は80%上昇している。",
+      "source": "Reuters",
+      "link": "https://www.thestar.com.my/tech/tech-news/2026/12/02/marvell-forecasts-quarterly-revenue-largely-above-estimates"
     }
   ],
   "x_trending_tech": []
