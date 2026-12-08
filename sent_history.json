@@ -1,8 +1,4 @@
 {
-  "https://www.jiji.com/jc/article?k=2026120403970&g=pol&m=rss": 1796422621,
-  "https://www.jiji.com/jc/article?k=2026120403784&g=pol": 1796422621,
-  "https://en.sedaily.com/market/2026/12/04/us-memory-chip-rally-lifts-samsung-sk-hynix-3-4-percent-in": 1796422621,
-  "https://digitimes.com/news/a20261203VL232/sk-hynix-materials-sk-group-production-supplier.html": 1796422621,
   "https://www.jiji.com/jc/article?k=2026120500388&g=pol&m=rss": 1796466114,
   "https://www.jiji.com/jc/article?k=2026120404309&g=pol": 1796466114,
   "https://www.nikkei.com/article/DGXZQOUB03CK8TT01C26A2000000/": 1796466114,
@@ -73,5 +69,13 @@
   "https://scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny": 1796681428,
   "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/": 1796681428,
   "https://cryptobriefing.com/datologyai-raises-100m-1b-valuation": 1796681428,
-  "https://www.theinformation.com/articles/cyberstarts-raises-460-million-back-startups-countering-ai-chaos": 1796681428
+  "https://www.theinformation.com/articles/cyberstarts-raises-460-million-back-startups-countering-ai-chaos": 1796681428,
+  "https://www.nikkei.com/article/DGXZQOUA083DA0Y6A201C2000000/": 1796725284,
+  "https://news.infoseek.co.jp/article/yomiuri_20261208_gyt1t00022/": 1796725284,
+  "https://kumanichi.com/articles/2065790": 1796725284,
+  "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list": 1796725284,
+  "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips": 1796725284,
+  "https://monoist.itmedia.co.jp/mn/articles/2612/08/news065.html": 1796725284,
+  "https://news.mynavi.jp/techplus/article/20261207-5504122": 1796725284,
+  "https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/": 1796725284
 }

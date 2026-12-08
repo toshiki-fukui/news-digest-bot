@@ -1,79 +1,55 @@
 {
-  "run_label": "12/8 07:00",
+  "run_label": "12/8 19:00",
   "politics_economy": [
     {
-      "title": "関文科相の政治資金パーティー問題、経産省出向の同一官僚が複数回説明役に",
-      "summary": "関芳弘文部科学相が主催した政治資金パーティーで、経済産業省から出向中の同一人物が複数回にわたり政策説明を行っていたことが判明。関氏は続投に意欲を示す一方、野党は追及を強めている。(12/4報道)",
+      "title": "消費税減税法案「特別委否決でも本会議で議決」自民・萩生田氏",
+      "summary": "自民党の萩生田光一幹事長代行は8日、参院特別委員会で消費税減税関連法案が否決されても本会議で可決・成立を目指す考えを示した。12月12日の会期末が迫るなか、与党は本会議でも過半数に届いておらず野党・無所属の賛成取り込みが課題。(12/8報道)",
+      "source": "日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUA083DA0Y6A201C2000000/"
+    },
+    {
+      "title": "消費税減税・定数削減法案、会期内成立巡り攻防激化 延長不可避か",
+      "summary": "消費税減税関連法案と衆院定数削減(選挙制度見直し)法案の会期内成立を巡り、与党と野党の攻防が激化。野党は徹底抗戦の構えで、12日の会期末までの処理は難しく会期延長が避けられないとの見方が強まっている。(12/8報道)",
+      "source": "読売新聞(Infoseekニュース)",
+      "link": "https://news.infoseek.co.jp/article/yomiuri_20261208_gyt1t00022/"
+    },
+    {
+      "title": "小泉進次郎防衛相、妻・滝川クリステルさんの事故でXにおわび投稿",
+      "summary": "フリーアナウンサーの滝川クリステルさんが6日、東京都港区のスーパー駐車場で運転中に自身の6歳の長男と警備員男性をはねる事故を起こした。夫の小泉進次郎防衛相は同日X(旧ツイッター)に「被害に遭われた方に心よりおわび申し上げます」と投稿した。警視庁は過失運転致傷の疑いで任意聴取を進めている。(12/6発生・同日投稿)",
       "source": "熊本日日新聞(共同通信)",
-      "link": "https://kumanichi.com/articles/2065035"
-    },
-    {
-      "title": "高市首相の資金管理団体、2025年分政治資金報告で美容・育毛関連費600万円超が判明",
-      "summary": "高市早苗首相の資金管理団体の政治資金収支報告書に、メイクアップ代や育毛関連費など計600万円超が「宣伝広報費」として計上されていたことが報じられた。支出は首相就任後に集中しており、金額の大きさや費目の妥当性に批判が出ている。",
-      "source": "Agora(言論プラットフォーム)",
-      "link": "https://agora-web.jp/?p=549160"
-    },
-    {
-      "title": "衆院定数31削減法案が参院へ、与党は消費税減税法案との並行審議目指すも立民反発",
-      "summary": "衆院議員定数を31削減する法案が12月1日に衆院を通過し参院に送付された。自民党は会期末(12日)までの成立を目指し消費税減税法案との並行審議を求めたが、立憲民主党は「物理的に困難」として応じない考えを示した。(12/3報道)",
-      "source": "熊本日日新聞(共同通信)",
-      "link": "https://kumanichi.com/articles/2064658"
-    },
-    {
-      "title": "キオクシア、上限2.2兆円の自社株買いを発表 米国ADS上場も計画",
-      "summary": "半導体メモリー大手キオクシアホールディングスは12月4日、上限2兆2000億円・4億株(発行済み株式の25%)の自己株式取得枠を設定したと発表。AI需要拡大で業績が急拡大する中、取得株式を米国での預託株式(ADS)上場に活用する計画も明らかにした。",
-      "source": "TechFlow",
-      "link": "https://techflowpost.com/en-US/newsletter/148237/kioxia-to-buy-back-up-to-2-2-trillion-yen-shares"
+      "link": "https://kumanichi.com/articles/2065790"
     }
   ],
   "tech": [
     {
-      "title": "AIコーディング企業Cognition(Devin開発)、30億ドル超を調達し企業価値780億ドルに",
-      "summary": "AIソフトウェアエンジニア「Devin」を手がけるCognitionが12月3日、Founders Fundなどから30億ドル超を調達し企業価値780億ドルに達したと発表。年間収益換算(ARR)は14億ドルを超えたという。",
-      "source": "Cognition公式ブログ",
-      "link": "https://cognition.com/blog/cognition-at-78b"
+      "title": "Anthropic、「Claude Sonnet 4.6」をモデル選択リストから削除 Sonnet 5.5へ移行",
+      "summary": "Anthropicは、Free/Pro/Max/Ultraプランのチャット選択リストから12月8日以降Claude Sonnet 4.6を削除すると公式サポートページで発表。Claude Codeでは12月17日以降に一覧から外れる。既存チャットは利用継続時にSonnet 5.5などへ順次移行する。",
+      "source": "Anthropic公式サポート",
+      "link": "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list"
     },
     {
-      "title": "AI推論基盤のBaseten、Nvidiaなどから30億ドルを調達 企業価値300億ドルに",
-      "summary": "AI推論インフラ企業Basetenが12月3日、Sands CapitalとAltimeter Capital主導のシリーズGで30億ドルを調達し企業価値300億ドルに達したと発表。Nvidiaも出資に参加し、6月のシリーズFから半年で企業価値は2.3倍に拡大した。",
-      "source": "Bloomberg Tax",
-      "link": "https://news.bloombergtax.com/payroll/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai"
+      "title": "Nvidia、不正転売懸念でSuper Microとの一部取引を停止",
+      "summary": "Bloombergが12月7日、Nvidiaの最高法務責任者の証言をもとに、不正な最終顧客への流出懸念からNvidiaがSuper Micro Computerとの複数の取引を停止していたと報じた。",
+      "source": "Bloomberg",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips"
     },
     {
-      "title": "サムスン電子、データセンター冷却大手モデクサスを約150億ドルで買収交渉",
-      "summary": "Bloombergが12月4日、サムスン電子がデータセンター冷却機器メーカーのModexus Solutions(旧Modine)を現金約150億ドルで買収する交渉を進めていると報じた。AIデータセンター需要を背景に、同社時価総額の約2倍の価格となる。",
-      "source": "Bloomberg(報道)",
-      "link": "https://valueaddvc.com/pulse/samsung-modexus-15b-acquisition-talks-data-center-cooling-2026"
+      "title": "ダイヘン、先進後工程向けEFEMシステム「PLTシリーズ」を投入 半導体事業を拡大",
+      "summary": "ダイヘンは12月8日、先端パッケージング工程向けの新EFEM(装置前面搬送モジュール)システム「PLTシリーズ」を市場投入すると発表。12月9日から受注を開始する。",
+      "source": "MONOist",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/08/news065.html"
     },
     {
-      "title": "Nvidia、台湾からの出荷再点検で10-Q提出を再び延期 サーバー出荷が一時停止",
-      "summary": "Nvidiaは台湾からの輸出管理対象製品の出荷について米規則への適合性を再点検しているとSEC提出資料で明らかにし、四半期報告書(10-Q)提出に追加の時間が必要と説明。台湾のCompalやAsusなどサーバー組立大手は出荷を一時停止しているという。",
-      "source": "AI Weekly(Nvidia SEC提出資料)",
-      "link": "https://aiweekly.co/alerts/compal-and-asus-freeze-nvidia-server-shipments-as-us-checks-bite"
+      "title": "NEDO・レゾナックなど国内14社、先端半導体パッケージの接続不良率を59%から15%に低減",
+      "summary": "NEDOとレゾナックが主導する先端半導体パッケージ開発コンソーシアム「JOINT2」が12月7日、国内14社の参加で10μmピッチの微細バンプ接合における接続不良率を59%から15%に低減したと発表した。",
+      "source": "マイナビTECH+",
+      "link": "https://news.mynavi.jp/techplus/article/20261207-5504122"
     },
     {
-      "title": "DeepSeek、Huawei製AIチップ向け推論コードを公開 対Nvidia依存低減へ",
-      "summary": "中国DeepSeekが12月1日、Huawei Ascend 950シリーズ向けに最適化した推論フレームワーク「DeepInfer」のコードをGitHubで公開。最新モデル「V4.1 Flash」で世界最高水準の推論遅延とコスト効率を実現したと説明している。",
-      "source": "South China Morning Post",
-      "link": "https://scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny"
-    },
-    {
-      "title": "AI科学研究スタートアップDiscovery Loop、12億ドルのシード調達",
-      "summary": "AI主導の科学研究支援を手がける新興企業Discovery Loopが、Radical VenturesとKhosla Ventures主導のシード資金として12億ドルを調達したと発表。今週(11月30日〜12月6日)のAI資金調達ラウンドの中でも最大級となった。",
-      "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"
-    },
-    {
-      "title": "データ精製AI企業DatologyAI、1億ドル調達し企業価値10億ドルの「ユニコーン」に",
-      "summary": "企業が自社AIモデルを構築する動きを支援するDatologyAIが、Bain Capital VenturesとNEA主導のシリーズBで1億ドルを調達し、企業価値10億ドルに達したと発表。",
-      "source": "Crypto Briefing",
-      "link": "https://cryptobriefing.com/datologyai-raises-100m-1b-valuation"
-    },
-    {
-      "title": "セキュリティ投資会社Cyberstarts、AIがもたらす脅威に対抗するスタートアップ支援へ4.6億ドル調達",
-      "summary": "イスラエルのサイバーセキュリティ投資会社Cyberstartsが、AIの悪用などで広がる「AIカオス」に対抗するスタートアップへの投資を目的とした2本のファンドで合計4.6億ドルを調達したと報じられた。(12月初旬報道)",
-      "source": "The Information",
-      "link": "https://www.theinformation.com/articles/cyberstarts-raises-460-million-back-startups-countering-ai-chaos"
+      "title": "Google「Gemini 4 Neon」が人気定着、12月のAndroidアップデートも展開",
+      "summary": "9to5Googleが12月6日、AIを頻繁に使うユーザーの間でGoogleの新モデル「Gemini 4 Neon」が本当に人気を集めていると報道。同時期にAndroidの12月アップデートやGoogle Antigravityの利用規約変更も行われた。",
+      "source": "9to5Google",
+      "link": "https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/"
     }
   ],
   "x_trending_tech": []
