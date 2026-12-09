@@ -1,91 +1,73 @@
 {
-  "run_label": "12/9 07:00",
+  "run_label": "12/9 19:00",
   "politics_economy": [
     {
-      "title": "消費税減税関連法案、高市首相出席で参院審議 会期末12日に向け採決へ",
-      "summary": "7日の参院特別委員会で食料品の消費税減税関連法案が審議され、高市首相も3時間出席した。与党は11日の成立を目指すが野党の協力は得られておらず、公明党は反対方向に調整しているとも報じられている。",
+      "title": "参院野党5党、消費減税法案の否決方針を確認 本会議への緊急上程認めず",
+      "summary": "立憲民主党や国民民主党など参院野党5党は9日、国会内で会談し、食料品の消費税減税関連法案について参院特別委員会で否決する方針を確認した。本会議への緊急上程も認めない構えで、会期末12日に向け与党との対立が深まっている。",
+      "source": "共同通信",
+      "link": "http://373news.com/news/national/detail/2026120901000679/"
+    },
+    {
+      "title": "立憲民主党代表、消費減税法案の参院採決めぐり自民幹部を批判",
+      "summary": "立憲民主党の代表は9日、特別委員会で否決されても本会議で成立を期すとする自民党幹部の発言を批判した。会期末が迫るなか、与野党の応酬が激しくなっている。",
+      "source": "共同通信(東京新聞)",
+      "link": "https://www.tokyo-np.co.jp/article/533836"
+    },
+    {
+      "title": "与党、消費減税法案「逆転可決」の構えに野党反発 委員会軽視と批判",
+      "summary": "与党は特別委員会で否決された場合でも本会議で改めて採決する案を検討しているとされ、野党側は委員会での審議を軽視していると批判を強めている(9日)。",
       "source": "時事通信",
-      "link": "https://www.jiji.com/jc/article?k=2026120700885&g=pol"
+      "link": "https://news.yahoo.co.jp/pickup/6605543"
     },
     {
-      "title": "日銀、政策金利1.5%程度へ利上げ方針を政府に伝達 37年ぶり年3回に",
-      "summary": "日銀が原油高・円安による物価上昇を抑えるため、政策金利を現行の1.25%程度から1.5%程度へ引き上げる方針を政府に伝えたと報道された。12月17・18日の決定会合で市場状況を見極めて最終判断する。",
-      "source": "共同通信(熊本日日新聞)",
-      "link": "https://kumanichi.com/articles/2065682"
+      "title": "日銀・植田総裁、参院特別委で追加利上げ継続の姿勢示す",
+      "summary": "日銀の植田総裁は9日午後、参院特別委員会に出席し、金融政策は国庫納付金の増減への配慮ではなく物価安定のために行うと説明、追加利上げを続ける姿勢を示した。",
+      "source": "みんかぶFX/為替",
+      "link": "https://fx.minkabu.jp/news/386660"
     },
     {
-      "title": "日韓首脳会談、来年1月上旬に福井県で調整 北朝鮮核・ミサイル問題が議題に",
-      "summary": "高市首相と韓国の李在明大統領が2027年1月上旬、福井県で首脳会談を行う方向で日韓両政府が調整していると報じられた。北朝鮮の核・ミサイル問題に加え、日本の安保関連3文書改定の説明なども想定される。",
-      "source": "時事通信(台湾UDN報道)",
-      "link": "https://udn.com/news/story/6809/9918796"
-    },
-    {
-      "title": "企業・団体献金96.2%が自民党に集中 政治資金関連法案は棚上げ状態",
-      "summary": "2025年分の政治資金収支報告書を基にした集計で、現職議員の政党支部への企業・団体献金の96.2%が自民党に集まっていたことが判明した。献金の受け手限定や全面禁止を含む関連3法案は事実上棚上げになっている。",
-      "source": "共同通信(熊本日日新聞)",
-      "link": "https://kumanichi.com/articles/2065182"
-    },
-    {
-      "title": "裏金事件関与議員の関係団体、パーティー開催が前年比6割増",
-      "summary": "2024年の裏金事件に関与した自民党現職議員63人のうち38人の関係団体が2025年に計132回の政治資金パーティーを開催し、前年の82回から約1.6倍に増えた。旧安倍派幹部の団体を中心に再開が目立つという。",
-      "source": "共同通信(熊本日日新聞)",
-      "link": "https://kumanichi.com/articles/2065547"
+      "title": "ドル円160円台後半まで上昇 FOMC控え円売り優勢、政府は日米連携強調",
+      "summary": "9日の東京外国為替市場でドル円は160.98円まで上昇し円売りが優勢となった。米FOMCの結果公表を控え、木原官房長官は為替動向に高い警戒感を持ち日米当局が連携する考えを示した。",
+      "source": "みんかぶFX/為替",
+      "link": "https://fx.minkabu.jp/news/386636"
     }
   ],
   "tech": [
     {
-      "title": "SEMICON Japan 2026、本日開幕 50回目の節目 量子コンピューター実機も展示",
-      "summary": "世界最大級の半導体展示会「SEMICON Japan 2026」が12月9〜11日、東京ビッグサイトで開催される。今回で50回目の節目となり、新企画「TechLeadersARENA」では稼働する量子コンピューターの展示も予定されている。",
-      "source": "SEMI",
-      "link": "https://www.semi.org/en/semi-press-release/semicon-japan-2026-marks-50th-edition-with-launch-of-new-techleadersarena"
+      "title": "NVIDIA、SEMICON Japan 2026で基調講演 AIで次世代半導体設計・製造を加速",
+      "summary": "東京ビッグサイトで開催中のSEMICON Japan 2026にて、NVIDIAは9日、AIを活用した次世代半導体の設計・製造をテーマにした基調講演を実施。Cadence、Synopsys、TSMCなどとのAI活用事例も紹介された。",
+      "source": "NVIDIA",
+      "link": "https://www.nvidia.com/ja-jp/events/semicon-japan/"
     },
     {
-      "title": "AI防衛スタートアップMethod Security、シリーズBで1.4億ドル調達 評価額14億ドルに",
-      "summary": "元Palantirのサイバーセキュリティ部門責任者が創業したMethod Securityが、Thrive CapitalとElad Gil主導のシリーズBで1.4億ドルを調達したと発表した(12/3)。米サイバー軍などを顧客に持つ。",
-      "source": "Help Net Security",
-      "link": "https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding"
+      "title": "東京株式、AI・半導体株中心に売られ大幅反落 日経平均657円安",
+      "summary": "9日の東京株式市場で日経平均は657.34円安の59354.99円で取引を終えた。前日の米SOX指数下落を受け、アドバンテストやキオクシア、東京エレクトロンなどAI・半導体関連株が売られた。",
+      "source": "ZAIKEI(Fisco)",
+      "link": "https://www.zaikei.co.jp/article/20261209/881408.html"
     },
     {
-      "title": "Ant Group傘下Robbyant、ロボット向け3D空間認識AI「LingBot-Map 2.0」をオープンソース公開",
-      "summary": "Ant Groupの身体性AI企業Robbyantが、ロボットの長期的な空間記憶とナビゲーションを支えるストリーミング3D再構築モデル「LingBot-Map 2.0」と「LingBot-Navi」をオープンソース化した。長距離走行でのマッピング誤差を約85%削減したという。",
-      "source": "IT Brief",
-      "link": "https://itbrief.com.au/story/robbyant-open-sources-robot-ai-models-to-cut-mapping-drift"
+      "title": "アジア株、エヌビディア10-Q提出遅延・ブロードコム決算控え警戒感",
+      "summary": "9日のアジア株市場では、エヌビディアの四半期報告書(10-Q)提出遅延や米議会証言、ブロードコムの決算発表を控えて警戒感が広がった。",
+      "source": "みんかぶFX/為替",
+      "link": "https://fx.minkabu.jp/news/386649"
     },
     {
-      "title": "Nvidia、四半期報告書の提出延期問題でCFOが説明 SEC調査にも言及",
-      "summary": "NvidiaのCFOコレット・クレス氏が、リスク開示の追加点検により10-Q提出が遅れていると説明した。SECの調査についても範囲は明らかにしなかったが、全面的に協力すると述べた。",
-      "source": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delayed-cfo-colette-kress-141317187.html"
+      "title": "欧州株、AI関連株の構成比率の低さが評価され堅調推移",
+      "summary": "9日の欧州株式市場は堅調に推移した。米国のAI関連株安の影響を受けにくい、AI関連銘柄の構成比率の低さが相対的に評価されたとみられる。",
+      "source": "みんかぶFX/為替",
+      "link": "https://fx.minkabu.jp/news/386680"
     },
     {
-      "title": "フアンCEO、上院銀行委員会で証言 内部統制めぐり追及続く",
-      "summary": "Nvidiaのジェンセン・フアンCEOが上院銀行委員会で証言した。ケネディ上院議員は、不倫問題に関わった幹部が休職中である一方でフアン氏がCEOに復帰したことを「不公平」と批判するなど、同社の内部統制への追及が続いている。",
-      "source": "Benzinga",
-      "link": "https://www.benzinga.com/news/26/12/63922099/sen-john-kennedy-tells-jensen-huang-its-not-fair-hes-back-as-nvidia-ceo-while-the-senior-employee-in-his-affair-is-reportedly-on-leave"
+      "title": "アリババ、1回の生成で45秒動画を作れる新AI動画モデル「HappyWan」公開",
+      "summary": "アリババは12月7日、セリフや音楽・効果音を含む最長45秒の動画を一度の生成で作成できるAI動画モデル「HappyWan」を発表した。WanチームとHappyHorseチームの技術を統合したモデルとされる。",
+      "source": "Cryptopolitan",
+      "link": "https://www.cryptopolitan.com/alibabas-happywan-generates-45-second-ai-videos-in-a-single-pass/"
     },
     {
-      "title": "Broadcom、9日に決算発表 AI半導体収入236%増の見通しに注目",
-      "summary": "Broadcomが米国時間9日に2026年度第4四半期決算を発表する予定。AI半導体収入は前年比236%増の217億ドルと見込まれ、2027年度は約1150億ドルとする経営陣の目標が市場の焦点となっている。",
-      "source": "Nasdaq",
-      "link": "https://www.nasdaq.com/articles/1-thing-ill-be-watching-when-broadcom-reports-dec-9"
-    },
-    {
-      "title": "Datadog、AIエージェントの自律運用とガバナンスを統合する新機能「AI Control Plane」を発表",
-      "summary": "Datadogが、AIエージェントの行動分析・ガードレール適用・コスト管理などを一元化する「AI Control Plane」と、自律的なインシデント対応を行う「Bits AI」の新機能を発表した。調査コストは従来の10分の1になったという。",
-      "source": "Unite.AI",
-      "link": "https://unite.ai/datadog-automates-incident-response-and-adds-controls-for-ai-agents"
-    },
-    {
-      "title": "Anthropic、未発表のClaudeモデルが後量子暗号2規格の数学的弱点を発見",
-      "summary": "Anthropicは、未発表のClaudeモデルがNIST後量子暗号標準のML-KEMとML-DSAの基盤となる数学に理論上の攻撃手法を見出したと発表した。現時点で実用上の脅威はないとしつつ、業界に移行の前倒しを促している。",
-      "source": "Malwarebytes",
-      "link": "https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found"
-    },
-    {
-      "title": "キオクシア、上期純利益が2兆円超え 「明らかなスーパーサイクル」",
-      "summary": "キオクシアホールディングスの2026年4〜9月期決算で、純利益が半期で2兆円を超えた。生成AI向けデータセンターSSD需要の急増が背景で、2027年の生産能力は既に「完売」状態という。",
-      "source": "EE Times Japan",
-      "link": "https://eetimes.itmedia.co.jp/ee/spv/2611/02/news034_3.html"
+      "title": "OpenAI、韓国ソウルに初のポップアップストア 12月17〜20日開催",
+      "summary": "OpenAIは12月7日、AIエージェント「dots」を体験できる初のポップアップストアをソウル・聖水洞に12月17〜20日の期間で開設すると発表した。韓国はdotsの週間利用者数で世界3位という。",
+      "source": "Korea Times",
+      "link": "https://koreatimes.co.kr/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong"
     }
   ],
   "x_trending_tech": []
