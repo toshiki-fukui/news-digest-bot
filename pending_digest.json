@@ -1,73 +1,97 @@
 {
-  "run_label": "12/9 19:00",
+  "run_label": "12/10 07:00",
   "politics_economy": [
     {
-      "title": "参院野党5党、消費減税法案の否決方針を確認 本会議への緊急上程認めず",
-      "summary": "立憲民主党や国民民主党など参院野党5党は9日、国会内で会談し、食料品の消費税減税関連法案について参院特別委員会で否決する方針を確認した。本会議への緊急上程も認めない構えで、会期末12日に向け与党との対立が深まっている。",
-      "source": "共同通信",
-      "link": "http://373news.com/news/national/detail/2026120901000679/"
+      "title": "日経平均、半導体株売りで657円安 5万9354円で終了",
+      "summary": "12月9日の東京株式市場は半導体関連株への売りが広がり、日経平均株価は前日比657円34銭安の5万9354円99銭で取引を終えた。TOPIXも下落した。",
+      "source": "株探",
+      "link": "https://kabutan.jp/news/marketnews/?b=n202612091115"
     },
     {
-      "title": "立憲民主党代表、消費減税法案の参院採決めぐり自民幹部を批判",
-      "summary": "立憲民主党の代表は9日、特別委員会で否決されても本会議で成立を期すとする自民党幹部の発言を批判した。会期末が迫るなか、与野党の応酬が激しくなっている。",
-      "source": "共同通信(東京新聞)",
-      "link": "https://www.tokyo-np.co.jp/article/533836"
+      "title": "関文科相の政治資金問題、豊島区議会が辞職要求決議",
+      "summary": "政治資金パーティーへの省庁職員出席問題が続く関芳弘文部科学相について、東京都豊島区議会は12月8日、辞職を求める決議を可決。内閣支持率への影響も指摘されている。",
+      "source": "J-CASTニュース",
+      "link": "https://www.j-cast.com/2026/12/09519667.html"
     },
     {
-      "title": "与党、消費減税法案「逆転可決」の構えに野党反発 委員会軽視と批判",
-      "summary": "与党は特別委員会で否決された場合でも本会議で改めて採決する案を検討しているとされ、野党側は委員会での審議を軽視していると批判を強めている(9日)。",
-      "source": "時事通信",
-      "link": "https://news.yahoo.co.jp/pickup/6605543"
+      "title": "衆院定数削減法案、参院へ 与党は消費減税法案と並行審議目指す",
+      "summary": "衆院議員定数を1割削減する法案が参院に送られ、与党は食料品の消費税減税関連法案と並行して審議入りを進めたい考え。野党側は日程闘争だと反発している。",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261202de84743"
     },
     {
-      "title": "日銀・植田総裁、参院特別委で追加利上げ継続の姿勢示す",
-      "summary": "日銀の植田総裁は9日午後、参院特別委員会に出席し、金融政策は国庫納付金の増減への配慮ではなく物価安定のために行うと説明、追加利上げを続ける姿勢を示した。",
-      "source": "みんかぶFX/為替",
-      "link": "https://fx.minkabu.jp/news/386660"
+      "title": "日銀、12月17・18日会合で追加利上げの観測強まる",
+      "summary": "国際通貨研究所(IIMA)などの分析では、日銀が12月17・18日の金融政策決定会合で0.25%の追加利上げを行い、無担保コールレートを1.50%に引き上げるとの見方が出ている。",
+      "source": "国際通貨研究所(IIMA)",
+      "link": "https://www.iima.or.jp/docs/column/2026/ei2026.40.pdf"
     },
     {
-      "title": "ドル円160円台後半まで上昇 FOMC控え円売り優勢、政府は日米連携強調",
-      "summary": "9日の東京外国為替市場でドル円は160.98円まで上昇し円売りが優勢となった。米FOMCの結果公表を控え、木原官房長官は為替動向に高い警戒感を持ち日米当局が連携する考えを示した。",
-      "source": "みんかぶFX/為替",
-      "link": "https://fx.minkabu.jp/news/386636"
+      "title": "日韓首脳会談、来年1月に福井で調整",
+      "summary": "日韓両政府が、高市首相と韓国・李在明大統領による首脳会談を2027年1月8~9日ごろ福井県で開く方向で調整していると報じられた。北朝鮮対応などが議題になる見通し。",
+      "source": "神奈川新聞(共同通信配信)",
+      "link": "https://www.kanaloco.jp/news/social/article-1325878.html"
     }
   ],
   "tech": [
     {
-      "title": "NVIDIA、SEMICON Japan 2026で基調講演 AIで次世代半導体設計・製造を加速",
-      "summary": "東京ビッグサイトで開催中のSEMICON Japan 2026にて、NVIDIAは9日、AIを活用した次世代半導体の設計・製造をテーマにした基調講演を実施。Cadence、Synopsys、TSMCなどとのAI活用事例も紹介された。",
-      "source": "NVIDIA",
-      "link": "https://www.nvidia.com/ja-jp/events/semicon-japan/"
+      "title": "Google、Gemini企業向けAIエージェントを全世界展開 Claude/OpenAIモデルにも対応",
+      "summary": "Googleは12月9日、ビジネス向けGemini AIエージェントの全世界展開を開始。独自の企業メールやカレンダーを持つAI同僚「minis」も導入し、管理者はAnthropicやOpenAIのモデルも選択できるようになる。",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
     },
     {
-      "title": "東京株式、AI・半導体株中心に売られ大幅反落 日経平均657円安",
-      "summary": "9日の東京株式市場で日経平均は657.34円安の59354.99円で取引を終えた。前日の米SOX指数下落を受け、アドバンテストやキオクシア、東京エレクトロンなどAI・半導体関連株が売られた。",
-      "source": "ZAIKEI(Fisco)",
-      "link": "https://www.zaikei.co.jp/article/20261209/881408.html"
+      "title": "ブロードコム、AI半導体の売上急増で好決算",
+      "summary": "ブロードコムは12月9日、2026年度第4四半期決算を発表。売上高は前年比97%増の354億ドル、AI半導体関連の売上高は前年比245%増の223億ドルとなり市場予想を上回った。",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
     },
     {
-      "title": "アジア株、エヌビディア10-Q提出遅延・ブロードコム決算控え警戒感",
-      "summary": "9日のアジア株市場では、エヌビディアの四半期報告書(10-Q)提出遅延や米議会証言、ブロードコムの決算発表を控えて警戒感が広がった。",
-      "source": "みんかぶFX/為替",
-      "link": "https://fx.minkabu.jp/news/386649"
+      "title": "ブルーオリジン、初の外部資金調達で100億ドル超 企業価値1400億ドルに",
+      "summary": "ジェフ・ベゾス氏の宇宙企業ブルーオリジンが12月7日、創業以来初となる外部からの資金調達で100億ドル超を獲得したと発表。企業価値は約1400億ドルとされ、Amazon、Nvidia、OpenAIなどが出資した。",
+      "source": "GeekWire",
+      "link": "https://www.geekwire.com/2026/blue-origin-raises-10b-in-its-first-outside-funding-round-with-amazon-among-the-investors/"
     },
     {
-      "title": "欧州株、AI関連株の構成比率の低さが評価され堅調推移",
-      "summary": "9日の欧州株式市場は堅調に推移した。米国のAI関連株安の影響を受けにくい、AI関連銘柄の構成比率の低さが相対的に評価されたとみられる。",
-      "source": "みんかぶFX/為替",
-      "link": "https://fx.minkabu.jp/news/386680"
+      "title": "テスラとスペースXの合併協議が決裂 企業価値で折り合わず",
+      "summary": "テスラとスペースXは12月7日、両社合併に向けた協議を取りやめたと発表。両社の特別委員会が企業価値などの条件で合意できなかったことが理由で、実現すれば過去最大規模の合併だった。",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
     },
     {
-      "title": "アリババ、1回の生成で45秒動画を作れる新AI動画モデル「HappyWan」公開",
-      "summary": "アリババは12月7日、セリフや音楽・効果音を含む最長45秒の動画を一度の生成で作成できるAI動画モデル「HappyWan」を発表した。WanチームとHappyHorseチームの技術を統合したモデルとされる。",
-      "source": "Cryptopolitan",
-      "link": "https://www.cryptopolitan.com/alibabas-happywan-generates-45-second-ai-videos-in-a-single-pass/"
+      "title": "NYT、映画レビューアプリ「Letterboxd」を330億円で買収",
+      "summary": "ニューヨーク・タイムズは12月7日、映画レビューSNS「Letterboxd」を3億3000万ドルで買収すると発表。独立ブランドとして運営を継続する方針。",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
     },
     {
-      "title": "OpenAI、韓国ソウルに初のポップアップストア 12月17〜20日開催",
-      "summary": "OpenAIは12月7日、AIエージェント「dots」を体験できる初のポップアップストアをソウル・聖水洞に12月17〜20日の期間で開設すると発表した。韓国はdotsの週間利用者数で世界3位という。",
-      "source": "Korea Times",
-      "link": "https://koreatimes.co.kr/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong"
+      "title": "Anthropicの研究者、Claudeと共に数論の難問を複数解決と主張(未検証)",
+      "summary": "Anthropicの数学研究者レベント・アルプオゲ氏は12月7日ごろ、Claudeを用いてabc予想など数論の主要な未解決問題を複数解決したと発表。証明の全文は未公開で、専門家による検証はまだ行われていない。",
+      "source": "The Decoder",
+      "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/"
+    },
+    {
+      "title": "AIチップ企業Groq、新CEOに元Google Cloud幹部",
+      "summary": "AIチップスタートアップのGroqは12月2日、元Google Cloudインフラ部門責任者のサチン・グプタ氏を新CEOに任命したと発表。Nvidiaとのライセンス契約以降、同社初の正式CEOとなる。",
+      "source": "Mobile World Live",
+      "link": "https://www.mobileworldlive.com/ai-cloud/groq-hires-ex-google-cloud-exec-as-ceo/"
+    },
+    {
+      "title": "NvidiaのフアンCEO、対中チップ流出疑惑で米議会証言",
+      "summary": "Nvidiaのジェンスン・フアンCEOは、シンガポール企業MegaSpeedを巡る対中チップ流出疑惑について米議会で説明し、国家安全保障を損なっていないと主張した。議員からは厳しい追及が続いている。",
+      "source": "OPB",
+      "link": "https://www.opb.org/article/2026/12/02/nvidia-ceo-tells-congress-he-didn-t-compromise-national-security/"
+    },
+    {
+      "title": "英議会、プライバシー懸念からスマートグラスの議事堂内使用を禁止",
+      "summary": "英国議会は12月7日から、カメラ付きスマートグラスなどのウェアラブル端末を議事堂(ウェストミンスター)敷地内で使用禁止とした。無断撮影への懸念が背景にある。",
+      "source": "Digital Trends",
+      "link": "https://www.digitaltrends.com/uk/no-more-smart-glasses-in-parliament-westminster-cracks-down-on-covert-filming/"
+    },
+    {
+      "title": "英国防AIスタートアップArondite、約46億円のシリーズAを調達",
+      "summary": "英国防衛AI企業Aronditeは12月7日、HV Capital主導のシリーズAで3000万ドルを調達したと発表。英国防省の主権AI調達プログラム初の契約獲得から1週間後の発表となった。",
+      "source": "Tech.eu",
+      "link": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/"
     }
   ],
   "x_trending_tech": []
