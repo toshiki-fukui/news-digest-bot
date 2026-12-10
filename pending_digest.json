@@ -68,6 +68,30 @@
       "summary": "3人のアマチュア研究者がAnthropicのClaudeを使ってコードを作成し、ルービン天文台の公開データから直径約590kmの準惑星候補を発見したと報じられた。約500億通りの軌道候補を過去の観測データと照合する手法を用いた。(11月末報道)",
       "source": "aiweekly.co(Scientific American報道を引用)",
       "link": "https://aiweekly.co/alerts/amateurs-use-claude-to-spot-candidate-dwarf-planet-in-rubin-data"
+    },
+    {
+      "title": "ブロードコム、2027年度AI半導体収益目標を1250億ドルに上方修正",
+      "summary": "12月9日発表の第4四半期決算でAI半導体売上高が前年比245%増の223億ドルに達し、次期は約260億ドルを見込むと説明。需要が供給を上回る状況が続くとして2027年度のAI収益目標を従来の1150億ドルから1250億ドルへ引き上げた。(12/9発表)",
+      "source": "Chip Dispatch",
+      "link": "https://chipdispatch.com/articles/125b-ai-chip-forecast-broadcom-demand-still-exceeds-supply"
+    },
+    {
+      "title": "サムスン・SKハイニックス株、FRB利上げ下でもブロードコム好決算受け急伸",
+      "summary": "12月10日、米FRBの利上げ発表後もブロードコムの力強いAI半導体需要見通しを受けてサムスン電子とSKハイニックスの株価が上昇。AI向け半導体需要の強さが相場を支えた。(12/10報道)",
+      "source": "Invezz",
+      "link": "https://invezz.com/ng/news/2026/12/10/why-samsung-and-sk-hynix-stocks-are-soaring-despite-the-fed-rate-hike/"
+    },
+    {
+      "title": "エヌビディア株7%急落、延期していた四半期報告書で内部統制の重大な欠陥を開示",
+      "summary": "12月9日、CEOジェンセン・フアン氏の交際関係に関する取締役会調査を理由に提出を延期していた四半期報告書(10-Q)を提出。「経営陣の姿勢(tone at the top)」の問題から内部統制に重大な欠陥があったと開示し、株価は7%下落した。(12/9報道)",
+      "source": "Yahoo Finance",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html"
+    },
+    {
+      "title": "Google「Gemini minis」投入でAIエージェント競争に対抗、MetaのMuseもMessengerへ統合",
+      "summary": "12月9日、Googleは企業向けAIエージェント「Gemini」を拡張し特定業務に特化した小型AIエージェント群「minis」を発表。同日、MetaのパーソナルAIエージェント「Muse」がMessengerに統合されることも明らかになった。(12/9報道)",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger"
     }
   ],
   "x_trending_tech": []
