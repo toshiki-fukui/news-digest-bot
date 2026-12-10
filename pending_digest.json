@@ -1,97 +1,31 @@
 {
-  "run_label": "12/10 19:00",
+  "run_label": "12/11 07:00",
   "politics_economy": [
     {
-      "title": "参院、11日に決算質疑で与野党合意 高市首相と全閣僚出席へ",
-      "summary": "自民・立憲など与野党は、12月11日の参院本会議で令和6年度決算の概要報告と質疑を行うことに合意した。高市首相と全閣僚が出席する予定で、今国会の会期末は12日。(12/10報道)",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89588"
+      "title": "臨時国会、会期を23日まで延長へ最終調整 消費減税・定数削減法案の処理優先",
+      "summary": "政府・与党は12日に会期末を迎える臨時国会について、23日まで最長10日間程度延長する方向で最終調整に入ったと報じられた。食料品消費税減税法案や衆院定数削減法案の処理を優先する狙いで、11日夕にも延長手続きが行われる見通し。(12/10報道)",
+      "source": "共同通信",
+      "link": "https://www.niigata-nippo.co.jp/articles/-/959186"
     },
     {
-      "title": "日経平均、3日ぶり反発 FOMC通過で459円高の5万9814円",
-      "summary": "12月10日の東京株式市場で日経平均株価は前日比459.05円高(+0.77%)の5万9814.04円で取引を終えた。FOMC結果を受けた買いが先行したが、米株先物安が重しとなった。",
+      "title": "全銀協運営システムに不正アクセス、最大12万人分の個人情報漏えいの恐れ",
+      "summary": "全国銀行協会が運営する個人情報登録・信用情報開示システムが9日に不正アクセスを受け、氏名や住所など延べ約12万4千人分、うち約8千人分の借り入れ情報が漏えいした可能性があると10日発表。全銀協は11日午後に記者会見し詳細を説明する予定。(12/10発表)",
+      "source": "TBS NEWS DIG",
+      "link": "https://news.infoseek.co.jp/article/tbs_3149747/"
+    },
+    {
+      "title": "日経平均の新たな牽引役に非AI系ソフトウェア・ゲーム株が浮上",
+      "summary": "米半導体株安を背景にAI関連株への懸念が深まる中、日本株市場では非AI系のソフトウェア・ゲーム関連株が日経平均の新たな牽引役として浮上していると相場展望コラムが分析。(12/10配信)",
       "source": "ザイ経済新聞",
-      "link": "https://www.zaikei.co.jp/article/20261210/881617.html"
-    },
-    {
-      "title": "食料品消費税減税法案、自民が参院11日審議入りを提案 立憲は反発",
-      "summary": "自民党は食料品の消費税減税法案について参院での早期審議を提案したが、立憲民主党の国対委員長は高市首相への質疑機会を求め反発した。会期末の12日までの成立を目指す。(12/9報道)",
-      "source": "時事通信",
-      "link": "https://jen.jiji.com/japan/politics/2026120901325"
-    },
-    {
-      "title": "7-9月期GDP2次速報、年率0.8%減に下方修正 輸出不振が主因",
-      "summary": "内閣府が発表した2026年7-9月期の実質GDP改定値は、1次速報の年率0.1%減から0.8%減に下方修正された。輸出や在庫の下振れが響いたが、設備投資はAI・データセンター投資に支えられ上方修正された。(12/8発表)",
-      "source": "内閣府(報道:OANDA Japan)",
-      "link": "https://www.oanda.jp/lab-education/market_news/jpgdp-q3-2026-2nd-review/"
-    },
-    {
-      "title": "高市内閣支持率55.5%に急落 JNN調査、「政治とカネ」問題響く",
-      "summary": "JNNが12月5-6日に実施した世論調査で、高市内閣の支持率は前回比9.4ポイント減の55.5%となった。不支持率は8.3ポイント増の40.8%で、関芳弘文科相の政治資金問題が影響したとみられる。(12/7報道)",
-      "source": "JNN",
-      "link": "https://www.khan.co.kr/en/article/202612071813047/"
+      "link": "https://zaikei.co.jp/article/20261210/881658.html"
     }
   ],
   "tech": [
     {
-      "title": "Cohere、音声認識モデル「Transcribe 2.0」と軽量版「Nano」をオープンウェイトで公開",
-      "summary": "Cohereは新しい音声認識(ASR)モデル「Transcribe 2.0」と、ノートPCでも動作する4.5億パラメータ版「Nano」を発表。Apache2.0ライセンスで14言語に対応し、単語レベルのタイムスタンプ機能も追加された。(12/7発表)",
+      "title": "元Palantir幹部のAI企業Conduct、評価額13.5億ドルで1億ドル調達 老朽ERP刷新を支援",
+      "summary": "ロンドン拠点のAIスタートアップConductは、Iconiq主導のラウンドで1億ドルを調達し評価額13.5億ドルに達したと発表。創業者はPalantir出身で、既存のAIコーディングツールが苦手とする企業の老朽SAP/ERPシステム刷新を支援する。(12/10報道)",
       "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
-    },
-    {
-      "title": "米議会、対中AIチップ規制強化を国防権限法(NDAA)に追加検討",
-      "summary": "米議会は、AI Overwatch法やChip Security法など対中半導体輸出規制の強化策を、今会期の国防権限法(NDAA)に組み込む方向で調整が進んでいると報じられた。(12/3-4報道)",
-      "source": "Bloomberg Tax",
-      "link": "https://news.bloombergtax.com/tech-and-telecom-law/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
-    },
-    {
-      "title": "クアルコム、日本にロボット開発拠点「QJRC」開所 トヨタ・ソニー等参画",
-      "summary": "クアルコムは「フィジカルAI」の社会実装を目指す拠点「Qualcomm Japan Robotics Center」の開所セレモニーを開催。トヨタ自動車、ソニー、NTTドコモ、KDDI、NEC、富士通などが参画し共同研究・開発を進める。(12/1報道)",
-      "source": "EE Times Japan",
-      "link": "https://eetimes.itmedia.co.jp/ee/spv/2612/04/news041.html"
-    },
-    {
-      "title": "世界半導体市場、2027年は前年比44.1%増に上方修正 キオクシアはNAND世界3位に返り咲き",
-      "summary": "世界半導体市場統計(WSTS)が2027年の市場予測を大幅に上方修正。キオクシアは7-9月期のNAND売上高が前期比40%増とNAND大手5社で最高の伸びを記録し世界3位に返り咲いた。富士フイルムは台湾新竹市の先端半導体材料新工場完成も発表した。(12/1-5報道)",
-      "source": "EE Times Japan",
-      "link": "https://eetimes.itmedia.co.jp/ee/articles/2612/05/news005.html"
-    },
-    {
-      "title": "バンス米副大統領、NvidiaのフアンCEOは捜査対象ではないと言明",
-      "summary": "米上院で厳しい追及を受けたNvidiaのジェンセン・フアンCEOについて、バンス副大統領は米政府が「捜査対象ではない」と伝えたと発言した。フアン氏は自社AIチップが中国に迂回出荷されていた事実を初めて認めている。(12/7報道)",
-      "source": "South China Morning Post",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3377195/us-told-nvidias-jensen-huang-he-not-under-investigation-vance-says"
-    },
-    {
-      "title": "アマチュア天文家、Claudeの力を借りて新たな準惑星候補を発見",
-      "summary": "3人のアマチュア研究者がAnthropicのClaudeを使ってコードを作成し、ルービン天文台の公開データから直径約590kmの準惑星候補を発見したと報じられた。約500億通りの軌道候補を過去の観測データと照合する手法を用いた。(11月末報道)",
-      "source": "aiweekly.co(Scientific American報道を引用)",
-      "link": "https://aiweekly.co/alerts/amateurs-use-claude-to-spot-candidate-dwarf-planet-in-rubin-data"
-    },
-    {
-      "title": "ブロードコム、2027年度AI半導体収益目標を1250億ドルに上方修正",
-      "summary": "12月9日発表の第4四半期決算でAI半導体売上高が前年比245%増の223億ドルに達し、次期は約260億ドルを見込むと説明。需要が供給を上回る状況が続くとして2027年度のAI収益目標を従来の1150億ドルから1250億ドルへ引き上げた。(12/9発表)",
-      "source": "Chip Dispatch",
-      "link": "https://chipdispatch.com/articles/125b-ai-chip-forecast-broadcom-demand-still-exceeds-supply"
-    },
-    {
-      "title": "サムスン・SKハイニックス株、FRB利上げ下でもブロードコム好決算受け急伸",
-      "summary": "12月10日、米FRBの利上げ発表後もブロードコムの力強いAI半導体需要見通しを受けてサムスン電子とSKハイニックスの株価が上昇。AI向け半導体需要の強さが相場を支えた。(12/10報道)",
-      "source": "Invezz",
-      "link": "https://invezz.com/ng/news/2026/12/10/why-samsung-and-sk-hynix-stocks-are-soaring-despite-the-fed-rate-hike/"
-    },
-    {
-      "title": "エヌビディア株7%急落、延期していた四半期報告書で内部統制の重大な欠陥を開示",
-      "summary": "12月9日、CEOジェンセン・フアン氏の交際関係に関する取締役会調査を理由に提出を延期していた四半期報告書(10-Q)を提出。「経営陣の姿勢(tone at the top)」の問題から内部統制に重大な欠陥があったと開示し、株価は7%下落した。(12/9報道)",
-      "source": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html"
-    },
-    {
-      "title": "Google「Gemini minis」投入でAIエージェント競争に対抗、MetaのMuseもMessengerへ統合",
-      "summary": "12月9日、Googleは企業向けAIエージェント「Gemini」を拡張し特定業務に特化した小型AIエージェント群「minis」を発表。同日、MetaのパーソナルAIエージェント「Muse」がMessengerに統合されることも明らかになった。(12/9報道)",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger"
+      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
     }
   ],
   "x_trending_tech": []
