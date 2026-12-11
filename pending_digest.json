@@ -1,49 +1,79 @@
 {
-  "run_label": "12/11 19:00",
+  "run_label": "12/12 07:00",
   "politics_economy": [
     {
-      "title": "日経平均、11日は2249円安と急反落 AI・半導体株中心に売り広がる",
-      "summary": "前日の米国市場でインフレ高止まり懸念とAIデータセンター投資への不透明感からNYダウが大幅続落した流れを受け、11日の東京株式市場も急落。日経平均は前日比2249円安の5万7564円で取引を終え、キオクシアやソフトバンクGなど半導体・AI関連株が軒並み大幅安となった。(12/11大引け速報)",
-      "source": "テレビ朝日(ANN)",
-      "link": "https://news.ksb.co.jp/ann/article/17125638"
+      "title": "高市首相、防衛財源で建設国債の活用に言及",
+      "summary": "11日の参院決算審議で高市首相は防衛力整備の財源について「現状で一部活用」と述べ、国債の一部活用を認めた。具体的な財源論議は今後も続く見通し。(12/11)",
+      "source": "時事通信",
+      "link": "https://www.jiji.com/jc/article?k=2026121100175&g=pol"
     },
     {
-      "title": "全銀協、不正アクセスで個人情報流出の恐れ謝罪 12万人超に影響か",
-      "summary": "全国銀行協会は11日に記者会見を開き、個人の信用情報システムへの不正アクセスにより、借り入れ情報を含む約12万4千人分の個人情報が流出した恐れがあると謝罪した。8日夕に異常なデータ出力に気づき9日に発覚、現時点で情報の悪用は確認されていないという。(12/11会見)",
-      "source": "日本経済新聞",
-      "link": "https://www.nikkei.com/article/DGXZQOUB10COR0Q6A211C2000000/"
+      "title": "首相、政治資金問題の関文科相を続投擁護／防衛相は安保文書改定に意欲",
+      "summary": "11日の国会答弁で高市首相は政治資金パーティー問題が指摘される関文科相について「真摯に説明してきている」と続投を重ねて擁護した。小泉防衛相は安全保障関連文書の改定に意欲を示した。(12/11、共同通信配信)",
+      "source": "東京新聞",
+      "link": "https://www.tokyo-np.co.jp/article/534268"
     },
     {
-      "title": "消費税減税法案、11日に参院特別委で採決へ 野党は否決後の緊急上程に反対",
-      "summary": "臨時国会会期末(12日)を控え、与党は食料品等の消費税減税関連法案を11日の参院特別委員会で採決し本会議に緊急上程したい考え。立憲など野党5党は、特別委で否決された場合に本会議への緊急上程・採決は認められないとの認識で一致しており、与野党の対立が続いている。(9日時点の報道、採決は11日実施予定)",
-      "source": "共同通信(熊本日日新聞)",
-      "link": "https://kumanichi.com/articles/2066684"
+      "title": "木原官房長官、中国・ロシアの「軍国主義」批判に反論",
+      "summary": "中国の王毅外相とロシアのショイグ安全保障会議書記が日本を「軍国主義」だと批判したことについて、木原官房長官が記者会見で反論し、防衛政策に変更はないとの立場を示した。",
+      "source": "熊本日日新聞",
+      "link": "https://kumanichi.com/articles/2066688"
+    },
+    {
+      "title": "JNN世論調査、高市内閣支持率が55.5%に急落",
+      "summary": "TBS系JNNが12月5・6両日に実施した世論調査で、高市内閣の支持率は55.5%となり前回調査から9.4ポイント下落、内閣発足以来の最低値を記録した。不支持率も40.8%で過去最高に。",
+      "source": "しんぶん赤旗(JNN調査)",
+      "link": "https://www.jcp.or.jp/akahata/aik26/2026-12-08/2026120801_02_0.php"
+    },
+    {
+      "title": "臨時国会、会期延長は不可避の情勢 消費税減税・定数削減法案が越年の恐れ",
+      "summary": "会期末を控えた臨時国会で、消費税減税関連法案と衆院議員定数削減法案の年内成立の見通しが立っておらず、会期延長が避けられない情勢になっていると分析されている。",
+      "source": "現代ビジネス",
+      "link": "https://gendai.media/articles/-/173556"
     }
   ],
   "tech": [
     {
-      "title": "OpenAI、GPT-5・o3系の旧モデル6種のAPI提供を本日停止",
-      "summary": "OpenAIは6月に予告していた計画通り、12月11日付でgpt-5/gpt-5-mini/gpt-5-nano/gpt-5-pro/o3/o3-proのAPI提供を終了した。これらのモデルを使う開発者は後継モデルへの移行が必要となる。(12/11)",
-      "source": "OpenAI(報道:FourWeekMBA)",
-      "link": "https://fourweekmba.com/ai-openai-shuts-off-gpt-5-o3-and-4-other-api-models-on-dec-11/"
+      "title": "OpenAI、新フラッグシップモデル「GPT-6.3 Astra」の展開を開始",
+      "summary": "OpenAIは11日、ChatGPTとCodexで新しい基幹モデル「GPT-6.3 Astra」の展開を開始したと発表。Plus/Pro/Business/Edu/Enterprise向けに段階的に提供される。(12/11)",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
     },
     {
-      "title": "Google、Gemini AgentをWorkspace向けに全世界展開 Claude・OpenAIモデルも選択可能に",
-      "summary": "Googleはビジネス向けAIエージェント「Gemini Agent」をウェブ・モバイルで全世界に展開開始。管理者はAnthropicのClaude Opus 5.5/Sonnet 5.5を利用可能になり、OpenAIモデルも来週以降プレビュー対応予定。専用の同僚役AIエージェント「Minis」も発表された。(12/9発表)",
-      "source": "VentureBeat",
-      "link": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees"
+      "title": "OpenAI、ChatGPTに有害な対話を早期に遮断する新対策を導入",
+      "summary": "OpenAIは、ChatGPT利用中に見られる潜在的に有害な対話をより早く中断するための自動警告や会話終了、アカウント制限などの新機能を導入したと発表した。(12/9)",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
     },
     {
-      "title": "米下院、対中AIチップ輸出規制を含む国防権限法案を審議へ NvidiaのBlackwell輸出18カ月禁止案",
-      "summary": "下院軍事委員長ロジャース議員が4000頁超の2027年度国防権限法案を公開。NvidiaのBlackwell級AIチップの対中輸出を18カ月間禁止する内容を含み、SamsungとSK hynixの既存中国工場は適用除外の可能性があるという。(12/10報道)",
-      "source": "Korea Times",
-      "link": "https://www.koreatimes.co.kr/world/20261210/us-house-to-consider-bill-with-new-china-tech-curbs-amid-nvidia-scandal"
+      "title": "TSMC、11月売上高が前年比63.5%増 AI需要の強さを裏付け",
+      "summary": "TSMCの2026年11月売上高は前年同月比63.5%増の約561.9億台湾ドル(約170億ドル)。前月比では4.3%減ながら、AI向け半導体需要の強さを示した。(12/10発表)",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
     },
     {
-      "title": "半導体・AI関連株が軒並み急落、キオクシア8%安 米SOX指数も4.7%安",
-      "summary": "11日の東京市場でJX金属、キオクシア、イビデンなど半導体・AI関連株が軒並み前日比マイナスとなった。前日の米国市場でSOX指数(フィラデルフィア半導体株指数)が4.69%安となった流れを受けたもので、AIデータセンター投資の先行き不透明感が背景にあるとみられる。(12/11)",
-      "source": "LIMO",
-      "link": "https://limo.media/articles/-/152502"
+      "title": "HP、企業PCのAI利用を一元管理する「AI Command」を発表",
+      "summary": "HPは企業向けPCで使われるAIツールやエージェントの利用状況を可視化・管理する新サービス「AI Command」を発表。2027年初めにベータ版提供を予定している。(12/10)",
+      "source": "Techzine",
+      "link": "https://www.techzine.eu/news/devices/146457/hp-brings-ai-governance-to-wxp-with-ai-command-and-beacon/"
+    },
+    {
+      "title": "軍用自律走行ロボット開発のOverland AI、3.6億ドルを調達",
+      "summary": "米Overland AIはBenchmark主導のシリーズBで3.6億ドルを調達し、評価額は約15億ドルに。資金は量産向け新工場建設などに充てる計画。(12/8)",
+      "source": "GeekWire",
+      "link": "https://geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles"
+    },
+    {
+      "title": "AIエージェント企業Zo、2000万ドルのシリーズAを調達",
+      "summary": "ブルックリン拠点のAIスタートアップZoがDecibelとLightspeed Venture Partners主導で2000万ドルのシリーズAを調達。企業向けエージェント基盤「Zo Cloud」も発表した。(12/9)",
+      "source": "AI Market Watch",
+      "link": "https://www.ai-market-watch.com/news/zo-raises-20-million-in-series-a-funding-and-launches-zo-cloud-i6wvoj"
+    },
+    {
+      "title": "Amazon、AIエージェント基盤向け自社開発モデル「Ergo」を発表",
+      "summary": "AWSはre:Inventで、ソフトウェア開発やエージェント処理向けの高速・低コストな新フロンティアモデル「Ergo」を発表するなど、エージェント型クラウド基盤への投資を強化している。",
+      "source": "YourStory",
+      "link": "https://yourstory.com/2026/12/amazon-unveils-ergo-custom-hardware-to-fuel-agentic-cloud-era"
     }
   ],
   "x_trending_tech": []
