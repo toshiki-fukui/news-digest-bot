@@ -1,31 +1,49 @@
 {
-  "run_label": "12/11 07:00",
+  "run_label": "12/11 19:00",
   "politics_economy": [
     {
-      "title": "臨時国会、会期を23日まで延長へ最終調整 消費減税・定数削減法案の処理優先",
-      "summary": "政府・与党は12日に会期末を迎える臨時国会について、23日まで最長10日間程度延長する方向で最終調整に入ったと報じられた。食料品消費税減税法案や衆院定数削減法案の処理を優先する狙いで、11日夕にも延長手続きが行われる見通し。(12/10報道)",
-      "source": "共同通信",
-      "link": "https://www.niigata-nippo.co.jp/articles/-/959186"
+      "title": "日経平均、11日は2249円安と急反落 AI・半導体株中心に売り広がる",
+      "summary": "前日の米国市場でインフレ高止まり懸念とAIデータセンター投資への不透明感からNYダウが大幅続落した流れを受け、11日の東京株式市場も急落。日経平均は前日比2249円安の5万7564円で取引を終え、キオクシアやソフトバンクGなど半導体・AI関連株が軒並み大幅安となった。(12/11大引け速報)",
+      "source": "テレビ朝日(ANN)",
+      "link": "https://news.ksb.co.jp/ann/article/17125638"
     },
     {
-      "title": "全銀協運営システムに不正アクセス、最大12万人分の個人情報漏えいの恐れ",
-      "summary": "全国銀行協会が運営する個人情報登録・信用情報開示システムが9日に不正アクセスを受け、氏名や住所など延べ約12万4千人分、うち約8千人分の借り入れ情報が漏えいした可能性があると10日発表。全銀協は11日午後に記者会見し詳細を説明する予定。(12/10発表)",
-      "source": "TBS NEWS DIG",
-      "link": "https://news.infoseek.co.jp/article/tbs_3149747/"
+      "title": "全銀協、不正アクセスで個人情報流出の恐れ謝罪 12万人超に影響か",
+      "summary": "全国銀行協会は11日に記者会見を開き、個人の信用情報システムへの不正アクセスにより、借り入れ情報を含む約12万4千人分の個人情報が流出した恐れがあると謝罪した。8日夕に異常なデータ出力に気づき9日に発覚、現時点で情報の悪用は確認されていないという。(12/11会見)",
+      "source": "日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUB10COR0Q6A211C2000000/"
     },
     {
-      "title": "日経平均の新たな牽引役に非AI系ソフトウェア・ゲーム株が浮上",
-      "summary": "米半導体株安を背景にAI関連株への懸念が深まる中、日本株市場では非AI系のソフトウェア・ゲーム関連株が日経平均の新たな牽引役として浮上していると相場展望コラムが分析。(12/10配信)",
-      "source": "ザイ経済新聞",
-      "link": "https://zaikei.co.jp/article/20261210/881658.html"
+      "title": "消費税減税法案、11日に参院特別委で採決へ 野党は否決後の緊急上程に反対",
+      "summary": "臨時国会会期末(12日)を控え、与党は食料品等の消費税減税関連法案を11日の参院特別委員会で採決し本会議に緊急上程したい考え。立憲など野党5党は、特別委で否決された場合に本会議への緊急上程・採決は認められないとの認識で一致しており、与野党の対立が続いている。(9日時点の報道、採決は11日実施予定)",
+      "source": "共同通信(熊本日日新聞)",
+      "link": "https://kumanichi.com/articles/2066684"
     }
   ],
   "tech": [
     {
-      "title": "元Palantir幹部のAI企業Conduct、評価額13.5億ドルで1億ドル調達 老朽ERP刷新を支援",
-      "summary": "ロンドン拠点のAIスタートアップConductは、Iconiq主導のラウンドで1億ドルを調達し評価額13.5億ドルに達したと発表。創業者はPalantir出身で、既存のAIコーディングツールが苦手とする企業の老朽SAP/ERPシステム刷新を支援する。(12/10報道)",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+      "title": "OpenAI、GPT-5・o3系の旧モデル6種のAPI提供を本日停止",
+      "summary": "OpenAIは6月に予告していた計画通り、12月11日付でgpt-5/gpt-5-mini/gpt-5-nano/gpt-5-pro/o3/o3-proのAPI提供を終了した。これらのモデルを使う開発者は後継モデルへの移行が必要となる。(12/11)",
+      "source": "OpenAI(報道:FourWeekMBA)",
+      "link": "https://fourweekmba.com/ai-openai-shuts-off-gpt-5-o3-and-4-other-api-models-on-dec-11/"
+    },
+    {
+      "title": "Google、Gemini AgentをWorkspace向けに全世界展開 Claude・OpenAIモデルも選択可能に",
+      "summary": "Googleはビジネス向けAIエージェント「Gemini Agent」をウェブ・モバイルで全世界に展開開始。管理者はAnthropicのClaude Opus 5.5/Sonnet 5.5を利用可能になり、OpenAIモデルも来週以降プレビュー対応予定。専用の同僚役AIエージェント「Minis」も発表された。(12/9発表)",
+      "source": "VentureBeat",
+      "link": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees"
+    },
+    {
+      "title": "米下院、対中AIチップ輸出規制を含む国防権限法案を審議へ NvidiaのBlackwell輸出18カ月禁止案",
+      "summary": "下院軍事委員長ロジャース議員が4000頁超の2027年度国防権限法案を公開。NvidiaのBlackwell級AIチップの対中輸出を18カ月間禁止する内容を含み、SamsungとSK hynixの既存中国工場は適用除外の可能性があるという。(12/10報道)",
+      "source": "Korea Times",
+      "link": "https://www.koreatimes.co.kr/world/20261210/us-house-to-consider-bill-with-new-china-tech-curbs-amid-nvidia-scandal"
+    },
+    {
+      "title": "半導体・AI関連株が軒並み急落、キオクシア8%安 米SOX指数も4.7%安",
+      "summary": "11日の東京市場でJX金属、キオクシア、イビデンなど半導体・AI関連株が軒並み前日比マイナスとなった。前日の米国市場でSOX指数(フィラデルフィア半導体株指数)が4.69%安となった流れを受けたもので、AIデータセンター投資の先行き不透明感が背景にあるとみられる。(12/11)",
+      "source": "LIMO",
+      "link": "https://limo.media/articles/-/152502"
     }
   ],
   "x_trending_tech": []
