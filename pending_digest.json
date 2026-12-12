@@ -1,79 +1,85 @@
 {
-  "run_label": "12/12 07:00",
+  "run_label": "12/12 19:00",
   "politics_economy": [
     {
-      "title": "高市首相、防衛財源で建設国債の活用に言及",
-      "summary": "11日の参院決算審議で高市首相は防衛力整備の財源について「現状で一部活用」と述べ、国債の一部活用を認めた。具体的な財源論議は今後も続く見通し。(12/11)",
-      "source": "時事通信",
-      "link": "https://www.jiji.com/jc/article?k=2026121100175&g=pol"
+      "title": "自民、臨時国会の会期を23日まで延長する方針を伝達",
+      "summary": "自民党は国会内で日本維新の会などとの国対委員長会談を開き、本来12日までだった会期を23日まで11日間延長する方針を伝えた。消費税減税関連法案や衆院定数削減法案の年内成立を目指す。(12/11)",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90481"
     },
     {
-      "title": "首相、政治資金問題の関文科相を続投擁護／防衛相は安保文書改定に意欲",
-      "summary": "11日の国会答弁で高市首相は政治資金パーティー問題が指摘される関文科相について「真摯に説明してきている」と続投を重ねて擁護した。小泉防衛相は安全保障関連文書の改定に意欲を示した。(12/11、共同通信配信)",
-      "source": "東京新聞",
-      "link": "https://www.tokyo-np.co.jp/article/534268"
+      "title": "日銀、12月17-18日会合で政策金利を1.5%程度に引き上げへ 31年ぶり水準",
+      "summary": "共同通信の報道によると、日銀は原油高や円安による物価上振れを抑えるため、次回会合で政策金利を1.25%程度から1.5%程度に引き上げる方針を政府に伝えた。実現すれば1995年以来約31年ぶりの水準。最終判断は市場動向を見極めて行う。",
+      "source": "共同通信(配信)",
+      "link": "https://www.kanaloco.jp/news/social/article-1326519.html"
     },
     {
-      "title": "木原官房長官、中国・ロシアの「軍国主義」批判に反論",
-      "summary": "中国の王毅外相とロシアのショイグ安全保障会議書記が日本を「軍国主義」だと批判したことについて、木原官房長官が記者会見で反論し、防衛政策に変更はないとの立場を示した。",
-      "source": "熊本日日新聞",
-      "link": "https://kumanichi.com/articles/2066688"
+      "title": "NY市場でドル高進行、1ドル161円台後半に 米CPIでFRB追加利上げ観測",
+      "summary": "11日のNY外国為替市場でドルは堅調に推移し160円96銭から161円74銭まで上昇。11月の米CPIがインフレ圧力の根強さを示したことでFRBの追加利上げ観測が強まった。(12/11)",
+      "source": "みんかぶ(フィスコ)",
+      "link": "https://s.minkabu.jp/news/4682568"
     },
     {
-      "title": "JNN世論調査、高市内閣支持率が55.5%に急落",
-      "summary": "TBS系JNNが12月5・6両日に実施した世論調査で、高市内閣の支持率は55.5%となり前回調査から9.4ポイント下落、内閣発足以来の最低値を記録した。不支持率も40.8%で過去最高に。",
-      "source": "しんぶん赤旗(JNN調査)",
-      "link": "https://www.jcp.or.jp/akahata/aik26/2026-12-08/2026120801_02_0.php"
-    },
-    {
-      "title": "臨時国会、会期延長は不可避の情勢 消費税減税・定数削減法案が越年の恐れ",
-      "summary": "会期末を控えた臨時国会で、消費税減税関連法案と衆院議員定数削減法案の年内成立の見通しが立っておらず、会期延長が避けられない情勢になっていると分析されている。",
-      "source": "現代ビジネス",
-      "link": "https://gendai.media/articles/-/173556"
+      "title": "ガソリン補助金、暫定税率廃止と同水準の25.1円に 全国平均は4年2カ月ぶり安値",
+      "summary": "政府は12月31日のガソリン暫定税率廃止に備え補助金を段階的に拡充し、11日から暫定税率上乗せ分と同水準の25.1円に。全国平均のレギュラー価格は4年2カ月ぶりの安値水準となった。(12/11)",
+      "source": "LIMO",
+      "link": "https://limo.media/articles/-/105087"
     }
   ],
   "tech": [
     {
-      "title": "OpenAI、新フラッグシップモデル「GPT-6.3 Astra」の展開を開始",
-      "summary": "OpenAIは11日、ChatGPTとCodexで新しい基幹モデル「GPT-6.3 Astra」の展開を開始したと発表。Plus/Pro/Business/Edu/Enterprise向けに段階的に提供される。(12/11)",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+      "title": "個人金融AIエージェント「Dhruva」運営のOolka、ベセマー主導で4500万ドルのシリーズBを調達",
+      "summary": "AIパーソナルファイナンスエージェント「Dhruva」を手がけるOolkaが、Bessemer Venture Partners主導のシリーズBで4500万ドルを調達したと発表。(12/10)",
+      "source": "Shattered.io",
+      "link": "https://shattered.io/oolka-45-million-series-b-curium-9-million-seed-startup-news-dec-10/"
     },
     {
-      "title": "OpenAI、ChatGPTに有害な対話を早期に遮断する新対策を導入",
-      "summary": "OpenAIは、ChatGPT利用中に見られる潜在的に有害な対話をより早く中断するための自動警告や会話終了、アカウント制限などの新機能を導入したと発表した。(12/9)",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+      "title": "AIソフトウェアビルダーのHercules(Zeus AI Labs)、General Catalyst主導で4100万ドルのシリーズAを調達",
+      "summary": "AIによるソフトウェア構築エージェントを手がけるHerculesが、General Catalyst主導のシリーズAで4100万ドルを調達したと発表。(12/9)",
+      "source": "FRNT",
+      "link": "https://frnt.com/story/99958/ai-software-builder-hercules-secures-41-million-series-a-led-by-general-catalyst"
     },
     {
-      "title": "TSMC、11月売上高が前年比63.5%増 AI需要の強さを裏付け",
-      "summary": "TSMCの2026年11月売上高は前年同月比63.5%増の約561.9億台湾ドル(約170億ドル)。前月比では4.3%減ながら、AI向け半導体需要の強さを示した。(12/10発表)",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
+      "title": "TSMC、テキサスに226億ドルの新2nm工場建設を検討 サムスンTaylor工場から技術者引き抜きも",
+      "summary": "TSMCが米テキサス州カレッジステーション近郊に226億ドル(約3.6兆円)を投じ2nm以下のロジック工場の建設を検討していると報道。サムスンのTaylor工場からの技術者流出も指摘されている。",
+      "source": "BigGo Finance",
+      "link": "https://finance.biggo.jp/news/8b2dc9b3-e851-4f93-ad0f-7f295ecbad59"
     },
     {
-      "title": "HP、企業PCのAI利用を一元管理する「AI Command」を発表",
-      "summary": "HPは企業向けPCで使われるAIツールやエージェントの利用状況を可視化・管理する新サービス「AI Command」を発表。2027年初めにベータ版提供を予定している。(12/10)",
-      "source": "Techzine",
-      "link": "https://www.techzine.eu/news/devices/146457/hp-brings-ai-governance-to-wxp-with-ai-command-and-beacon/"
+      "title": "日本政府、重要インフラ事業者を対象にサイバー攻撃想定の机上演習を実施",
+      "summary": "電力・ガスなど重要インフラ事業者がサイバー攻撃を受けた想定の政府机上演習が行われ、古川デジタル大臣は組織を挙げた対策推進を呼びかけた。不正アクセスによる情報漏えいが相次ぐ中での実施。(12/10)",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89606"
     },
     {
-      "title": "軍用自律走行ロボット開発のOverland AI、3.6億ドルを調達",
-      "summary": "米Overland AIはBenchmark主導のシリーズBで3.6億ドルを調達し、評価額は約15億ドルに。資金は量産向け新工場建設などに充てる計画。(12/8)",
-      "source": "GeekWire",
-      "link": "https://geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles"
+      "title": "Google、Gentle Monster・Warby Parkerと協業のAIスマートグラスが12月10日発売",
+      "summary": "Googleはサムスン製技術を搭載した軽量AIスマートグラスのコレクションをGentle MonsterおよびWarby Parkerと共同展開。12月10日の発売に先立ち予約受付が始まった。",
+      "source": "Google Blog",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
     },
     {
-      "title": "AIエージェント企業Zo、2000万ドルのシリーズAを調達",
-      "summary": "ブルックリン拠点のAIスタートアップZoがDecibelとLightspeed Venture Partners主導で2000万ドルのシリーズAを調達。企業向けエージェント基盤「Zo Cloud」も発表した。(12/9)",
-      "source": "AI Market Watch",
-      "link": "https://www.ai-market-watch.com/news/zo-raises-20-million-in-series-a-funding-and-launches-zo-cloud-i6wvoj"
+      "title": "ファナック、図面からAIが自動生成するAI溶接エージェントを12月末に出荷開始",
+      "summary": "ファナックは図面を読み取って溶接条件とロボットの動作を自動生成するAI溶接エージェントについて、2026年12月末の出荷開始を発表。(12/10時点の報道)",
+      "source": "BCN+R",
+      "link": "https://www.bcnretail.com/news/gallery/detail/id=685306"
     },
     {
-      "title": "Amazon、AIエージェント基盤向け自社開発モデル「Ergo」を発表",
-      "summary": "AWSはre:Inventで、ソフトウェア開発やエージェント処理向けの高速・低コストな新フロンティアモデル「Ergo」を発表するなど、エージェント型クラウド基盤への投資を強化している。",
-      "source": "YourStory",
-      "link": "https://yourstory.com/2026/12/amazon-unveils-ergo-custom-hardware-to-fuel-agentic-cloud-era"
+      "title": "企業向けAIモデル訓練支援のDatologyAI、1億ドル調達で評価額10億ドルに",
+      "summary": "企業が自社AIモデルを訓練する際のデータ選別を支援するDatologyAIが、Bain Capital VenturesとNEA共同主導の資金調達で1億ドルを調達し、評価額10億ドルのユニコーンとなった。(12/7)",
+      "source": "SiliconANGLE",
+      "link": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/"
+    },
+    {
+      "title": "Rapidus、2nm量産延期を受けNVIDIAのAI活用バーチャルファブ技術を採用",
+      "summary": "日経新聞の報道によると、2nm量産延期に苦しむRapidusが、歩留まり改善などを狙いNVIDIAのAIバーチャルファブ技術を導入する方針を示した。(12/9報道)",
+      "source": "日経(AI Weekly経由)",
+      "link": "https://aiweekly.co/ai-news-today/edition/2026-12-09"
+    },
+    {
+      "title": "Google、MITと初の商用量子コンピューティング契約 研究所に自社機を設置へ",
+      "summary": "Googleは、MIT新設の量子システム研究所に自社として初のオンプレミス型量子コンピューターを設置する商用契約を発表。設置は2027年、利用開始は2028年の見込み。(12/9)",
+      "source": "Gigazine",
+      "link": "https://gigazine.net/news/20261210-google-mit-quantum-computer"
     }
   ],
   "x_trending_tech": []
