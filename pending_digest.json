@@ -1,85 +1,97 @@
 {
-  "run_label": "12/12 19:00",
+  "run_label": "12/13 07:00",
   "politics_economy": [
     {
-      "title": "自民、臨時国会の会期を23日まで延長する方針を伝達",
-      "summary": "自民党は国会内で日本維新の会などとの国対委員長会談を開き、本来12日までだった会期を23日まで11日間延長する方針を伝えた。消費税減税関連法案や衆院定数削減法案の年内成立を目指す。(12/11)",
+      "title": "消費税減税法案、参院特別委で否決 与党は本会議での逆転可決を目指す",
+      "summary": "飲食料品の消費税率を引き下げる関連法案が参院特別委員会で野党の反対多数により否決された。会期は23日まで延長されており、与党は本会議での採決による成立を目指す。(12/12)",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90481"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90494"
     },
     {
-      "title": "日銀、12月17-18日会合で政策金利を1.5%程度に引き上げへ 31年ぶり水準",
-      "summary": "共同通信の報道によると、日銀は原油高や円安による物価上振れを抑えるため、次回会合で政策金利を1.25%程度から1.5%程度に引き上げる方針を政府に伝えた。実現すれば1995年以来約31年ぶりの水準。最終判断は市場動向を見極めて行う。",
-      "source": "共同通信(配信)",
-      "link": "https://www.kanaloco.jp/news/social/article-1326519.html"
+      "title": "高市首相、防衛費「来年度から5年間で66.3兆円」を表明",
+      "summary": "高市早苗首相は11日、2027年度から5年間の防衛費総額を66.3兆円程度とする方針を表明した。関連予算を合わせた安保関連経費は90兆円程度で、2031年度にはGDP比約3%に相当するとした。財源は法人税増税も含め検討する。",
+      "source": "時事通信",
+      "link": "https://www.jiji.com/jc/article?k=2026121101467&g=pol"
     },
     {
-      "title": "NY市場でドル高進行、1ドル161円台後半に 米CPIでFRB追加利上げ観測",
-      "summary": "11日のNY外国為替市場でドルは堅調に推移し160円96銭から161円74銭まで上昇。11月の米CPIがインフレ圧力の根強さを示したことでFRBの追加利上げ観測が強まった。(12/11)",
-      "source": "みんかぶ(フィスコ)",
-      "link": "https://s.minkabu.jp/news/4682568"
+      "title": "楽天証券、外部サービス「KARTE」不正アクセスで顧客情報最大156万件が漏えいの可能性",
+      "summary": "楽天証券は、ウェブサイトでの情報発信に使う外部サービス「KARTE」への不正アクセスにより、顧客の年齢・性別など最大156万件余りの情報が漏えいしたと発表した。同社は11月以降、複数の不正アクセス事案が続いている。(12/10)",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89902"
     },
     {
-      "title": "ガソリン補助金、暫定税率廃止と同水準の25.1円に 全国平均は4年2カ月ぶり安値",
-      "summary": "政府は12月31日のガソリン暫定税率廃止に備え補助金を段階的に拡充し、11日から暫定税率上乗せ分と同水準の25.1円に。全国平均のレギュラー価格は4年2カ月ぶりの安値水準となった。(12/11)",
-      "source": "LIMO",
-      "link": "https://limo.media/articles/-/105087"
+      "title": "円相場、一時1ドル=161円台後半に値下がり FRBの追加利上げ観測で",
+      "summary": "9日のニューヨーク外国為替市場で、FRBが来年も複数回利上げを行うとの観測から円売り・ドル買いが進み、円相場は一時1ドル=161円台後半まで値下がりした。(12/10報道)",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89351"
+    },
+    {
+      "title": "サントリー、サイバー攻撃の疑いで商品の出荷管理システムに障害",
+      "summary": "サントリーホールディングスは、グループ商品の出荷管理システムで障害が発生していることを明らかにした。不正アクセスによるものかどうかや出荷への影響を確認中としている。(12/10)",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89867"
     }
   ],
   "tech": [
     {
-      "title": "個人金融AIエージェント「Dhruva」運営のOolka、ベセマー主導で4500万ドルのシリーズBを調達",
-      "summary": "AIパーソナルファイナンスエージェント「Dhruva」を手がけるOolkaが、Bessemer Venture Partners主導のシリーズBで4500万ドルを調達したと発表。(12/10)",
-      "source": "Shattered.io",
-      "link": "https://shattered.io/oolka-45-million-series-b-curium-9-million-seed-startup-news-dec-10/"
+      "title": "ブロードコム、AI半導体売上高が前年比245%増の223億ドル 2027年度見通しを1250億ドルに上方修正",
+      "summary": "ブロードコムは2026年度第4四半期決算でAI半導体売上高が223億ドル(前年比245%増)に達したと発表。2027年度のAI半導体収益見通しを従来の1150億ドルから1250億ドルへ上方修正した。(12/9)",
+      "source": "AI Weekly / Broadcom 8-K",
+      "link": "https://aiweekly.co/alerts/broadcom-q4-revenue-jumps-97-to-354b-as-ai-chip-sales-hit-223b-raises-fy27-ai"
     },
     {
-      "title": "AIソフトウェアビルダーのHercules(Zeus AI Labs)、General Catalyst主導で4100万ドルのシリーズAを調達",
-      "summary": "AIによるソフトウェア構築エージェントを手がけるHerculesが、General Catalyst主導のシリーズAで4100万ドルを調達したと発表。(12/9)",
-      "source": "FRNT",
-      "link": "https://frnt.com/story/99958/ai-software-builder-hercules-secures-41-million-series-a-led-by-general-catalyst"
+      "title": "Nvidiaフアン氏、議会証言で地域クラウド向けAIシステムを「売らずに所有維持」する方針を表明",
+      "summary": "Nvidiaのジェンスン・フアンCEOは下院情報委員会での証言で、中国への不正転用防止のため、地域クラウド事業者に供給するAIシステム(Vera Rubin世代)の所有権を自社が維持し続けると明らかにした。(12/10)",
+      "source": "CryptoBriefing / Axios",
+      "link": "https://cryptobriefing.com/nvidia-own-computers-regional-cloud-customers/"
     },
     {
-      "title": "TSMC、テキサスに226億ドルの新2nm工場建設を検討 サムスンTaylor工場から技術者引き抜きも",
-      "summary": "TSMCが米テキサス州カレッジステーション近郊に226億ドル(約3.6兆円)を投じ2nm以下のロジック工場の建設を検討していると報道。サムスンのTaylor工場からの技術者流出も指摘されている。",
-      "source": "BigGo Finance",
-      "link": "https://finance.biggo.jp/news/8b2dc9b3-e851-4f93-ad0f-7f295ecbad59"
+      "title": "米国17州以上の失業保険システムにAI活用型サイバー攻撃 複数州がポータル停止",
+      "summary": "AP通信によると、過去6日間で少なくとも17州の失業保険システムがAIを活用したとみられるサイバー攻撃を受け、うち7州がポータルを一時停止した。米労働省は刑事捜査を開始している。(12/10)",
+      "source": "ITV News (AP)",
+      "link": "https://www.itv.com/news/2026-12-10/ai-attacks-hit-at-least-17-states-unemployment-systems-ap-source-says"
     },
     {
-      "title": "日本政府、重要インフラ事業者を対象にサイバー攻撃想定の机上演習を実施",
-      "summary": "電力・ガスなど重要インフラ事業者がサイバー攻撃を受けた想定の政府机上演習が行われ、古川デジタル大臣は組織を挙げた対策推進を呼びかけた。不正アクセスによる情報漏えいが相次ぐ中での実施。(12/10)",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89606"
+      "title": "DeepSeek、上海IPOで評価額2500億ドルを目指すと報道",
+      "summary": "ロイターによると、中国のAI企業DeepSeekは上海証券取引所への上場に向け、現在の評価額の約3倍となる2500億ドルの評価額を目指しており、2027年2月上旬までに申請を目指しているという。(12/10)",
+      "source": "StockAnalysis (Reuters報道)",
+      "link": "https://stockanalysis.com/news/deepseek-weighs-250b-ipo-valuation/"
     },
     {
-      "title": "Google、Gentle Monster・Warby Parkerと協業のAIスマートグラスが12月10日発売",
-      "summary": "Googleはサムスン製技術を搭載した軽量AIスマートグラスのコレクションをGentle MonsterおよびWarby Parkerと共同展開。12月10日の発売に先立ち予約受付が始まった。",
-      "source": "Google Blog",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+      "title": "米TIME誌、2026年「今年の人」にAnthropicのダリオ・アモデイCEOを選出",
+      "summary": "TIME誌は2026年のPerson of the Yearに、AnthropicのCEOダリオ・アモデイ氏を選んだと発表。AI開発におけるリスクと可能性の両方を体現する人物として評価された一方、批判的な声も出ている。(12/10)",
+      "source": "StockAnalysis / TIME",
+      "link": "https://stockanalysis.com/news/time-person-of-the-year-2026-dario-amodei/"
     },
     {
-      "title": "ファナック、図面からAIが自動生成するAI溶接エージェントを12月末に出荷開始",
-      "summary": "ファナックは図面を読み取って溶接条件とロボットの動作を自動生成するAI溶接エージェントについて、2026年12月末の出荷開始を発表。(12/10時点の報道)",
-      "source": "BCN+R",
-      "link": "https://www.bcnretail.com/news/gallery/detail/id=685306"
+      "title": "Nscale、資金調達難でAnthropic向け米ウェストバージニア州データセンター建設を一時停止",
+      "summary": "AIクラウド企業Nscaleは、Anthropicの計算資源利用を支える大型データセンター「Monarchキャンパス」の建設を、資金調達が確定していないことを理由に一時停止した。2027年第1四半期の資金確保を目指す。(12/9-10)",
+      "source": "StockAnalysis",
+      "link": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
     },
     {
-      "title": "企業向けAIモデル訓練支援のDatologyAI、1億ドル調達で評価額10億ドルに",
-      "summary": "企業が自社AIモデルを訓練する際のデータ選別を支援するDatologyAIが、Bain Capital VenturesとNEA共同主導の資金調達で1億ドルを調達し、評価額10億ドルのユニコーンとなった。(12/7)",
+      "title": "Cloudflare、裁判所命令受けベルギーでのDNSサービス「1.1.1.1」提供を1月2日に終了",
+      "summary": "Cloudflareは著作権侵害サイトのブロッキングを命じたブルッセルの裁判所命令を受け、2027年1月2日からベルギー国内での無料DNSリゾルバ「1.1.1.1」の提供を停止すると発表した。同社は命令を不服として控訴中。(12/10)",
+      "source": "Cloudflare Blog",
+      "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+    },
+    {
+      "title": "米司法省、Nvidia製サーバーの中国への不正転売容疑で中国人幹部を起訴",
+      "summary": "米司法省はMegaspeedを実質的な買い手としてNvidia製サーバー約25億ドル相当を中国へ不正転送したとして、中国人幹部Shuwei Shao氏を追加起訴した。NvidiaやJensen Huang氏への容疑はないとされる。(12/8)",
+      "source": "StockAnalysis",
+      "link": "https://stockanalysis.com/news/megaspeed-indictment-chinese-ceo-nvidia-chips/"
+    },
+    {
+      "title": "AI検索スタートアップExa、5億ドルのシリーズD調達 評価額70億ドルに",
+      "summary": "AIエージェント向け検索エンジンを手がけるExaが、Menlo Ventures主導のシリーズDで5億ドルを調達し、評価額70億ドルとなった。前回シリーズC(22億ドル評価)から3倍超の評価額となる。(12/9)",
       "source": "SiliconANGLE",
-      "link": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/"
+      "link": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/"
     },
     {
-      "title": "Rapidus、2nm量産延期を受けNVIDIAのAI活用バーチャルファブ技術を採用",
-      "summary": "日経新聞の報道によると、2nm量産延期に苦しむRapidusが、歩留まり改善などを狙いNVIDIAのAIバーチャルファブ技術を導入する方針を示した。(12/9報道)",
-      "source": "日経(AI Weekly経由)",
-      "link": "https://aiweekly.co/ai-news-today/edition/2026-12-09"
-    },
-    {
-      "title": "Google、MITと初の商用量子コンピューティング契約 研究所に自社機を設置へ",
-      "summary": "Googleは、MIT新設の量子システム研究所に自社として初のオンプレミス型量子コンピューターを設置する商用契約を発表。設置は2027年、利用開始は2028年の見込み。(12/9)",
-      "source": "Gigazine",
-      "link": "https://gigazine.net/news/20261210-google-mit-quantum-computer"
+      "title": "Microsoft IISの重大脆弱性「NemesIIS」、パッチ公開直後から悪用拡大 CISAが連邦機関に対応命令",
+      "summary": "ASP.NET/IISの事前認証不要なリモートコード実行脆弱性「NemesIIS」(CVSS9.8)が、12月8日の修正パッチ公開からわずか1日で悪用が始まり、2200台以上のホストに影響。CISAは連邦機関に12日までの対応を命じた。",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
     }
   ],
   "x_trending_tech": []
