@@ -1,55 +1,61 @@
 {
-  "run_label": "12/13 19:00",
+  "run_label": "12/14 07:00",
   "politics_economy": [
     {
-      "title": "消費税減税法案、参院本会議での採決見送り 与党内に「逆転可決」への不満も",
-      "summary": "参院特別委で1票差否決された飲食料品の消費税減税関連法案について、与党は12日の参院本会議での緊急上程・逆転可決を断念。参院自民内では官邸対応への不満も出ており、会期を23日まで延長した上で週明け以降の再挑戦を目指す。(12/12)",
-      "source": "livedoorニュース",
-      "link": "https://news.livedoor.com/topics/detail/33044196/"
+      "title": "高市首相、防衛費を今後5年で66兆3000億円程度に 安保関連経費含めGDP比3%方針",
+      "summary": "安全保障関連3文書の改定に関し、高市首相は来年度からの5年間の防衛費を66兆3000億円程度とし、安保関連経費を合わせた総額を2031年度にGDP比およそ3%とする方針を表明した。財源は予算編成過程で検討するとしている。(12/12)",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90493"
     },
     {
-      "title": "自民党への企業・団体献金96.2%に集中、「特定パーティー」収入は前年比68.7%増",
-      "summary": "共同通信の集計によると、現職国会議員関連の政党支部が受けた企業・団体献金23億6708万円のうち96.2%が自民党に集中。1回1000万円以上を集める「特定パーティー」収入も前年比68.7%増の40億6073万円に達し、高市首相の支部への献金が最多だった。",
-      "source": "神奈川新聞(共同通信配信)",
-      "link": "https://www.kanaloco.jp/news/social/article-1326130.html"
+      "title": "国会会期、12月23日まで11日間延長 消費税減税法案などの成立目指す",
+      "summary": "衆院本会議は、会期末の12日を前に会期を23日まで11日間延長することを自民・維新両党や国民民主党などの賛成多数で議決した。食料品の消費税減税関連法案や衆院定数31議席削減法案の確実な成立を図る狙い。(12/11)",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89975"
     },
     {
-      "title": "関文科相の政治資金パーティー出席問題、野党が追及続ける",
-      "summary": "関芳弘文科相が2021年に自身が開いた政治資金パーティーに当時政調会長だった高市首相が講師として出席していた問題で、収支報告書の記載や参加費の扱いを巡り野党の追及が続いている。",
-      "source": "文春オンライン",
-      "link": "https://bunshun.jp/denshiban/articles/b15406"
+      "title": "高市首相「関文科相は真摯に説明」続投重ねて表明、防衛相は安保文書改定に意欲",
+      "summary": "政治資金パーティー問題で野党の追及を受ける関芳弘文科相について、高市首相は参院本会議で国会等で真摯に説明に努めてきたとして続投させる考えを重ねて示した。防衛相は安全保障関連3文書の改定に意欲を見せた。",
+      "source": "熊本日日新聞",
+      "link": "https://kumanichi.com/articles/2067598"
     },
     {
-      "title": "日銀、12月会合で政策金利を1.5%程度に追加利上げへ 31年ぶり水準",
-      "summary": "共同通信によると、日銀は17・18日の金融政策決定会合で政策金利を1.25%程度から1.5%程度へ引き上げる方針を政府に伝えた。実現すれば1995年以来約31年ぶりの水準で、今年3回目・37年ぶりの高頻度利上げとなる。原油高・円安による物価上振れリスクを抑える狙い。",
-      "source": "熊本日日新聞(共同通信配信)",
-      "link": "https://kumanichi.com/articles/2065682"
+      "title": "消費税減税法案、参院特別委で否決も与党は本会議での「逆転可決」目指す 成立なら47年ぶり",
+      "summary": "食料品の消費税率を2年間1%に引き下げる関連法案は参院特別委で1票差で否決されたが、与党は本会議での「逆転可決」による成立を目指す方針。委員会否決後の本会議可決は参院で1979年以来47年ぶりとなる異例の展開。",
+      "source": "熊本日日新聞",
+      "link": "https://kumanichi.com/articles/2066298"
     }
   ],
   "tech": [
     {
-      "title": "Anthropicの未公開Claudeモデル、耐量子暗号に新たな攻撃の糸口を発見 NATO事務総長も警鐘",
-      "summary": "Anthropicの未公開Claudeモデルが、広く採用されている耐量子暗号標準の数学的基盤に新たな攻撃手法の糸口を発見したと報じられた。NATOのマルク・ルッテ事務総長は、AIが量子コンピューターより早く暗号を脅かす可能性があると警告した。(12/13報道)",
+      "title": "OpenAI、新フラッグシップモデル「GPT-6.3 Astra」を発表",
+      "summary": "OpenAIは12月11日、ChatGPTとCodex、APIで新フラッグシップ「GPT-6.3 Astra」の提供を開始した。音声・動画をネイティブに処理するマルチモーダル対応と、1回のタスクに最大24時間取り組み続ける「persistent mode」が特徴。",
       "source": "Fortune",
-      "link": "https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/"
+      "link": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
     },
     {
-      "title": "GMOグローバルサインのレンタルサーバーに不正アクセス、顧客サイトのデータ流出",
-      "summary": "GMOインターネットグループ傘下のGMOグローバルサイン・ホールディングスは、運営するレンタルサーバーの一部が不正アクセスを受け、顧客のウェブサイトのデータやメールアドレスなどが外部に漏えいしたと発表した。(12/11)",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90201"
+      "title": "Google、高精度な画像生成・編集モデル「Nano Banana 3」を発表",
+      "summary": "Googleは画像生成モデルの最新版「Nano Banana 3」を発表した。画像内の特定の物体だけを残りを変えずに編集したり、背景・物体・文字をレイヤーに分離したりできるのが特徴。Gemini ApプリやAI Studio、APIで順次利用可能に。(12/8)",
+      "source": "Google Blog",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
     },
     {
-      "title": "IEEE、1.6Tbpsイーサネット新規格「802.3dj」を正式承認",
-      "summary": "IEEE Standards Associationは12月9日、従来の800GbEの2倍となる1.6Tbps帯域を実現する新規格「IEEE 802.3dj-2026」を正式承認した。1レーンあたり200Gbpsを8レーン束ねる構成で、AIデータセンターの通信需要拡大に対応する。",
-      "source": "CryptoBriefing",
-      "link": "https://cryptobriefing.com/ieee-ratifies-1-6-tb-ethernet-standard/"
+      "title": "Anthropic、破局的AIリスク評価を「低」に引き上げ 自動AI研究リスクは「不確実」に",
+      "summary": "Anthropicは最新のリスクレポート更新で、誤動作(ミスアライメント)による破局的リスクの評価を8月時点から引き上げ「低」とした。特定のインシデントに基づくものではないとしつつ、自動化されたAI研究に伴うリスクは新たに「不確実」に分類した。(12/11)",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
     },
     {
-      "title": "半導体国際学会IEDM 2026が開幕、TSMCの1.4nmプロセスや次世代メモリ技術に注目",
-      "summary": "半導体の最先端技術を発表する国際学会「IEDM 2026」が12月12日から16日まで開催中。AI時代の半導体技術に関する約280件の発表が予定され、TSMCの1.4nmプロセスや176層次世代メモリなどが注目されている。",
+      "title": "ブロードコム、AI半導体売上が前年比245%増の223億ドルに",
+      "summary": "ブロードコムの四半期決算で、AI向け半導体売上が前年同期比245%増の223億ドルに達したことが明らかになった。次四半期は約260億ドルを見込むとしており、AI需要の強さが改めて示された。(12/9)",
+      "source": "SiliconANGLE",
+      "link": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
+    },
+    {
+      "title": "ラピダス、設計支援エコシステム「Rapidus CORE」に37社が参画",
+      "summary": "次世代半導体の量産を目指すラピダスは、EDAツールやIP提供など5分野にまたがる設計支援エコシステム「Rapidus CORE」に国内外37社が参画したと発表した。2ナノ世代半導体の早期量産に向け裾野を広げる狙い。(12/8)",
       "source": "マイナビTECH+",
-      "link": "https://news.mynavi.jp/techplus/article/20261209-5512699/"
+      "link": "https://news.mynavi.jp/techplus/article/20261208-5511695/"
     }
   ],
   "x_trending_tech": []
