@@ -1,97 +1,55 @@
 {
-  "run_label": "12/13 07:00",
+  "run_label": "12/13 19:00",
   "politics_economy": [
     {
-      "title": "消費税減税法案、参院特別委で否決 与党は本会議での逆転可決を目指す",
-      "summary": "飲食料品の消費税率を引き下げる関連法案が参院特別委員会で野党の反対多数により否決された。会期は23日まで延長されており、与党は本会議での採決による成立を目指す。(12/12)",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90494"
+      "title": "消費税減税法案、参院本会議での採決見送り 与党内に「逆転可決」への不満も",
+      "summary": "参院特別委で1票差否決された飲食料品の消費税減税関連法案について、与党は12日の参院本会議での緊急上程・逆転可決を断念。参院自民内では官邸対応への不満も出ており、会期を23日まで延長した上で週明け以降の再挑戦を目指す。(12/12)",
+      "source": "livedoorニュース",
+      "link": "https://news.livedoor.com/topics/detail/33044196/"
     },
     {
-      "title": "高市首相、防衛費「来年度から5年間で66.3兆円」を表明",
-      "summary": "高市早苗首相は11日、2027年度から5年間の防衛費総額を66.3兆円程度とする方針を表明した。関連予算を合わせた安保関連経費は90兆円程度で、2031年度にはGDP比約3%に相当するとした。財源は法人税増税も含め検討する。",
-      "source": "時事通信",
-      "link": "https://www.jiji.com/jc/article?k=2026121101467&g=pol"
+      "title": "自民党への企業・団体献金96.2%に集中、「特定パーティー」収入は前年比68.7%増",
+      "summary": "共同通信の集計によると、現職国会議員関連の政党支部が受けた企業・団体献金23億6708万円のうち96.2%が自民党に集中。1回1000万円以上を集める「特定パーティー」収入も前年比68.7%増の40億6073万円に達し、高市首相の支部への献金が最多だった。",
+      "source": "神奈川新聞(共同通信配信)",
+      "link": "https://www.kanaloco.jp/news/social/article-1326130.html"
     },
     {
-      "title": "楽天証券、外部サービス「KARTE」不正アクセスで顧客情報最大156万件が漏えいの可能性",
-      "summary": "楽天証券は、ウェブサイトでの情報発信に使う外部サービス「KARTE」への不正アクセスにより、顧客の年齢・性別など最大156万件余りの情報が漏えいしたと発表した。同社は11月以降、複数の不正アクセス事案が続いている。(12/10)",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89902"
+      "title": "関文科相の政治資金パーティー出席問題、野党が追及続ける",
+      "summary": "関芳弘文科相が2021年に自身が開いた政治資金パーティーに当時政調会長だった高市首相が講師として出席していた問題で、収支報告書の記載や参加費の扱いを巡り野党の追及が続いている。",
+      "source": "文春オンライン",
+      "link": "https://bunshun.jp/denshiban/articles/b15406"
     },
     {
-      "title": "円相場、一時1ドル=161円台後半に値下がり FRBの追加利上げ観測で",
-      "summary": "9日のニューヨーク外国為替市場で、FRBが来年も複数回利上げを行うとの観測から円売り・ドル買いが進み、円相場は一時1ドル=161円台後半まで値下がりした。(12/10報道)",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89351"
-    },
-    {
-      "title": "サントリー、サイバー攻撃の疑いで商品の出荷管理システムに障害",
-      "summary": "サントリーホールディングスは、グループ商品の出荷管理システムで障害が発生していることを明らかにした。不正アクセスによるものかどうかや出荷への影響を確認中としている。(12/10)",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261210de89867"
+      "title": "日銀、12月会合で政策金利を1.5%程度に追加利上げへ 31年ぶり水準",
+      "summary": "共同通信によると、日銀は17・18日の金融政策決定会合で政策金利を1.25%程度から1.5%程度へ引き上げる方針を政府に伝えた。実現すれば1995年以来約31年ぶりの水準で、今年3回目・37年ぶりの高頻度利上げとなる。原油高・円安による物価上振れリスクを抑える狙い。",
+      "source": "熊本日日新聞(共同通信配信)",
+      "link": "https://kumanichi.com/articles/2065682"
     }
   ],
   "tech": [
     {
-      "title": "ブロードコム、AI半導体売上高が前年比245%増の223億ドル 2027年度見通しを1250億ドルに上方修正",
-      "summary": "ブロードコムは2026年度第4四半期決算でAI半導体売上高が223億ドル(前年比245%増)に達したと発表。2027年度のAI半導体収益見通しを従来の1150億ドルから1250億ドルへ上方修正した。(12/9)",
-      "source": "AI Weekly / Broadcom 8-K",
-      "link": "https://aiweekly.co/alerts/broadcom-q4-revenue-jumps-97-to-354b-as-ai-chip-sales-hit-223b-raises-fy27-ai"
+      "title": "Anthropicの未公開Claudeモデル、耐量子暗号に新たな攻撃の糸口を発見 NATO事務総長も警鐘",
+      "summary": "Anthropicの未公開Claudeモデルが、広く採用されている耐量子暗号標準の数学的基盤に新たな攻撃手法の糸口を発見したと報じられた。NATOのマルク・ルッテ事務総長は、AIが量子コンピューターより早く暗号を脅かす可能性があると警告した。(12/13報道)",
+      "source": "Fortune",
+      "link": "https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/"
     },
     {
-      "title": "Nvidiaフアン氏、議会証言で地域クラウド向けAIシステムを「売らずに所有維持」する方針を表明",
-      "summary": "Nvidiaのジェンスン・フアンCEOは下院情報委員会での証言で、中国への不正転用防止のため、地域クラウド事業者に供給するAIシステム(Vera Rubin世代)の所有権を自社が維持し続けると明らかにした。(12/10)",
-      "source": "CryptoBriefing / Axios",
-      "link": "https://cryptobriefing.com/nvidia-own-computers-regional-cloud-customers/"
+      "title": "GMOグローバルサインのレンタルサーバーに不正アクセス、顧客サイトのデータ流出",
+      "summary": "GMOインターネットグループ傘下のGMOグローバルサイン・ホールディングスは、運営するレンタルサーバーの一部が不正アクセスを受け、顧客のウェブサイトのデータやメールアドレスなどが外部に漏えいしたと発表した。(12/11)",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90201"
     },
     {
-      "title": "米国17州以上の失業保険システムにAI活用型サイバー攻撃 複数州がポータル停止",
-      "summary": "AP通信によると、過去6日間で少なくとも17州の失業保険システムがAIを活用したとみられるサイバー攻撃を受け、うち7州がポータルを一時停止した。米労働省は刑事捜査を開始している。(12/10)",
-      "source": "ITV News (AP)",
-      "link": "https://www.itv.com/news/2026-12-10/ai-attacks-hit-at-least-17-states-unemployment-systems-ap-source-says"
+      "title": "IEEE、1.6Tbpsイーサネット新規格「802.3dj」を正式承認",
+      "summary": "IEEE Standards Associationは12月9日、従来の800GbEの2倍となる1.6Tbps帯域を実現する新規格「IEEE 802.3dj-2026」を正式承認した。1レーンあたり200Gbpsを8レーン束ねる構成で、AIデータセンターの通信需要拡大に対応する。",
+      "source": "CryptoBriefing",
+      "link": "https://cryptobriefing.com/ieee-ratifies-1-6-tb-ethernet-standard/"
     },
     {
-      "title": "DeepSeek、上海IPOで評価額2500億ドルを目指すと報道",
-      "summary": "ロイターによると、中国のAI企業DeepSeekは上海証券取引所への上場に向け、現在の評価額の約3倍となる2500億ドルの評価額を目指しており、2027年2月上旬までに申請を目指しているという。(12/10)",
-      "source": "StockAnalysis (Reuters報道)",
-      "link": "https://stockanalysis.com/news/deepseek-weighs-250b-ipo-valuation/"
-    },
-    {
-      "title": "米TIME誌、2026年「今年の人」にAnthropicのダリオ・アモデイCEOを選出",
-      "summary": "TIME誌は2026年のPerson of the Yearに、AnthropicのCEOダリオ・アモデイ氏を選んだと発表。AI開発におけるリスクと可能性の両方を体現する人物として評価された一方、批判的な声も出ている。(12/10)",
-      "source": "StockAnalysis / TIME",
-      "link": "https://stockanalysis.com/news/time-person-of-the-year-2026-dario-amodei/"
-    },
-    {
-      "title": "Nscale、資金調達難でAnthropic向け米ウェストバージニア州データセンター建設を一時停止",
-      "summary": "AIクラウド企業Nscaleは、Anthropicの計算資源利用を支える大型データセンター「Monarchキャンパス」の建設を、資金調達が確定していないことを理由に一時停止した。2027年第1四半期の資金確保を目指す。(12/9-10)",
-      "source": "StockAnalysis",
-      "link": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
-    },
-    {
-      "title": "Cloudflare、裁判所命令受けベルギーでのDNSサービス「1.1.1.1」提供を1月2日に終了",
-      "summary": "Cloudflareは著作権侵害サイトのブロッキングを命じたブルッセルの裁判所命令を受け、2027年1月2日からベルギー国内での無料DNSリゾルバ「1.1.1.1」の提供を停止すると発表した。同社は命令を不服として控訴中。(12/10)",
-      "source": "Cloudflare Blog",
-      "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
-    },
-    {
-      "title": "米司法省、Nvidia製サーバーの中国への不正転売容疑で中国人幹部を起訴",
-      "summary": "米司法省はMegaspeedを実質的な買い手としてNvidia製サーバー約25億ドル相当を中国へ不正転送したとして、中国人幹部Shuwei Shao氏を追加起訴した。NvidiaやJensen Huang氏への容疑はないとされる。(12/8)",
-      "source": "StockAnalysis",
-      "link": "https://stockanalysis.com/news/megaspeed-indictment-chinese-ceo-nvidia-chips/"
-    },
-    {
-      "title": "AI検索スタートアップExa、5億ドルのシリーズD調達 評価額70億ドルに",
-      "summary": "AIエージェント向け検索エンジンを手がけるExaが、Menlo Ventures主導のシリーズDで5億ドルを調達し、評価額70億ドルとなった。前回シリーズC(22億ドル評価)から3倍超の評価額となる。(12/9)",
-      "source": "SiliconANGLE",
-      "link": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/"
-    },
-    {
-      "title": "Microsoft IISの重大脆弱性「NemesIIS」、パッチ公開直後から悪用拡大 CISAが連邦機関に対応命令",
-      "summary": "ASP.NET/IISの事前認証不要なリモートコード実行脆弱性「NemesIIS」(CVSS9.8)が、12月8日の修正パッチ公開からわずか1日で悪用が始まり、2200台以上のホストに影響。CISAは連邦機関に12日までの対応を命じた。",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+      "title": "半導体国際学会IEDM 2026が開幕、TSMCの1.4nmプロセスや次世代メモリ技術に注目",
+      "summary": "半導体の最先端技術を発表する国際学会「IEDM 2026」が12月12日から16日まで開催中。AI時代の半導体技術に関する約280件の発表が予定され、TSMCの1.4nmプロセスや176層次世代メモリなどが注目されている。",
+      "source": "マイナビTECH+",
+      "link": "https://news.mynavi.jp/techplus/article/20261209-5512699/"
     }
   ],
   "x_trending_tech": []
