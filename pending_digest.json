@@ -1,61 +1,43 @@
 {
-  "run_label": "12/14 07:00",
+  "run_label": "12/14 19:00",
   "politics_economy": [
     {
-      "title": "高市首相、防衛費を今後5年で66兆3000億円程度に 安保関連経費含めGDP比3%方針",
-      "summary": "安全保障関連3文書の改定に関し、高市首相は来年度からの5年間の防衛費を66兆3000億円程度とし、安保関連経費を合わせた総額を2031年度にGDP比およそ3%とする方針を表明した。財源は予算編成過程で検討するとしている。(12/12)",
+      "title": "消費税減税法が成立 食料品1%に、参院で47年ぶり「逆転可決」",
+      "summary": "飲食料品の消費税率を来年4月から2年間、現行8%から1%に引き下げる法律が12月14日、参院本会議で賛成126票・反対117票で可決・成立した。参院特別委員会で一度否決された法案が本会議で可決される「逆転可決」は1979年以来47年ぶり。所得に応じた「就業者負担軽減支援金」制度も同時に創設される。",
+      "source": "時事通信",
+      "link": "https://www.jiji.com/jc/article?k=2026121400701&g=pol"
+    },
+    {
+      "title": "「ルフィ」広域強盗事件、渡邉優樹被告に死刑判決 強盗致死罪では裁判員裁判初",
+      "summary": "「ルフィ」を名乗る特殊詐欺グループの指示役だった渡邉優樹被告(42)に対し、東京地裁は12月14日、検察の求刑通り死刑判決を言い渡した。殺意のない強盗致死罪での死刑判決は裁判員裁判で初めて。",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261212de90493"
-    },
-    {
-      "title": "国会会期、12月23日まで11日間延長 消費税減税法案などの成立目指す",
-      "summary": "衆院本会議は、会期末の12日を前に会期を23日まで11日間延長することを自民・維新両党や国民民主党などの賛成多数で議決した。食料品の消費税減税関連法案や衆院定数31議席削減法案の確実な成立を図る狙い。(12/11)",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de89975"
-    },
-    {
-      "title": "高市首相「関文科相は真摯に説明」続投重ねて表明、防衛相は安保文書改定に意欲",
-      "summary": "政治資金パーティー問題で野党の追及を受ける関芳弘文科相について、高市首相は参院本会議で国会等で真摯に説明に努めてきたとして続投させる考えを重ねて示した。防衛相は安全保障関連3文書の改定に意欲を見せた。",
-      "source": "熊本日日新聞",
-      "link": "https://kumanichi.com/articles/2067598"
-    },
-    {
-      "title": "消費税減税法案、参院特別委で否決も与党は本会議での「逆転可決」目指す 成立なら47年ぶり",
-      "summary": "食料品の消費税率を2年間1%に引き下げる関連法案は参院特別委で1票差で否決されたが、与党は本会議での「逆転可決」による成立を目指す方針。委員会否決後の本会議可決は参院で1979年以来47年ぶりとなる異例の展開。",
-      "source": "熊本日日新聞",
-      "link": "https://kumanichi.com/articles/2066298"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91080"
     }
   ],
   "tech": [
     {
-      "title": "OpenAI、新フラッグシップモデル「GPT-6.3 Astra」を発表",
-      "summary": "OpenAIは12月11日、ChatGPTとCodex、APIで新フラッグシップ「GPT-6.3 Astra」の提供を開始した。音声・動画をネイティブに処理するマルチモーダル対応と、1回のタスクに最大24時間取り組み続ける「persistent mode」が特徴。",
-      "source": "Fortune",
-      "link": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+      "title": "Canva、レイアウトや複数ドキュメント生成も担う新AIアシスタント「Cora」を発表",
+      "summary": "Canvaは12月8日、既存のAI機能を統合し、デザインやプレゼン資料、表計算などを編集可能な状態で作成できる新AIアシスタント「Cora」を発表した。22%の人員削減と成長鈍化を受けた立て直し策と位置づけられている。",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
     },
     {
-      "title": "Google、高精度な画像生成・編集モデル「Nano Banana 3」を発表",
-      "summary": "Googleは画像生成モデルの最新版「Nano Banana 3」を発表した。画像内の特定の物体だけを残りを変えずに編集したり、背景・物体・文字をレイヤーに分離したりできるのが特徴。Gemini ApプリやAI Studio、APIで順次利用可能に。(12/8)",
-      "source": "Google Blog",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      "title": "光で動くAI推論チップのCeres、ステルスを解除し6500万ドルを調達",
+      "summary": "元Opticoreの米新興企業Ceresは12月8日、シリコンフォトニクス技術でAI推論計算を行うプロセッサの開発に向け、SequoiaやMicronなどから6500万ドルを調達したと発表した。256×256のフォトニック行列プロセッサは同種で最大級としている。",
+      "source": "Semiconductor Today",
+      "link": "https://semiconductor-today.com/news_items/2026/dec/ceres-081226.shtml"
     },
     {
-      "title": "Anthropic、破局的AIリスク評価を「低」に引き上げ 自動AI研究リスクは「不確実」に",
-      "summary": "Anthropicは最新のリスクレポート更新で、誤動作(ミスアライメント)による破局的リスクの評価を8月時点から引き上げ「低」とした。特定のインシデントに基づくものではないとしつつ、自動化されたAI研究に伴うリスクは新たに「不確実」に分類した。(12/11)",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
-    },
-    {
-      "title": "ブロードコム、AI半導体売上が前年比245%増の223億ドルに",
-      "summary": "ブロードコムの四半期決算で、AI向け半導体売上が前年同期比245%増の223億ドルに達したことが明らかになった。次四半期は約260億ドルを見込むとしており、AI需要の強さが改めて示された。(12/9)",
+      "title": "重要インフラ・AIエージェント保護のXage Security、新たに6500万ドルを調達",
+      "summary": "ゼロトラストセキュリティ企業Xage Securityは12月9日、重要インフラや産業・軍事・金融・医療分野への展開拡大に向け、新たに6500万ドルを調達したと発表した。累計調達額は1億5500万ドルに達した。",
       "source": "SiliconANGLE",
-      "link": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
+      "link": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/"
     },
     {
-      "title": "ラピダス、設計支援エコシステム「Rapidus CORE」に37社が参画",
-      "summary": "次世代半導体の量産を目指すラピダスは、EDAツールやIP提供など5分野にまたがる設計支援エコシステム「Rapidus CORE」に国内外37社が参画したと発表した。2ナノ世代半導体の早期量産に向け裾野を広げる狙い。(12/8)",
-      "source": "マイナビTECH+",
-      "link": "https://news.mynavi.jp/techplus/article/20261208-5511695/"
+      "title": "NVIDIAのフアンCEO、下院情報委員会の非公開聴取で輸出先半導体の追跡方針を表明",
+      "summary": "NVIDIAのジェンスン・フアンCEOは12月10日、米下院情報委員会の非公開聴取に応じ、地域クラウド事業者に販売したチップの所在地を独自ソフトウェア「Fleet Intelligence」で追跡していく方針を示した。議員からは説明への不満の声も上がっている。",
+      "source": "CryptoBriefing",
+      "link": "https://cryptobriefing.com/gottheimer-nvidia-can-track-chips"
     }
   ],
   "x_trending_tech": []
