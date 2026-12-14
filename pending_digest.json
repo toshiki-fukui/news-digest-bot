@@ -1,43 +1,85 @@
 {
-  "run_label": "12/14 19:00",
+  "run_label": "12/15 07:00",
   "politics_economy": [
     {
-      "title": "消費税減税法が成立 食料品1%に、参院で47年ぶり「逆転可決」",
-      "summary": "飲食料品の消費税率を来年4月から2年間、現行8%から1%に引き下げる法律が12月14日、参院本会議で賛成126票・反対117票で可決・成立した。参院特別委員会で一度否決された法案が本会議で可決される「逆転可決」は1979年以来47年ぶり。所得に応じた「就業者負担軽減支援金」制度も同時に創設される。",
-      "source": "時事通信",
-      "link": "https://www.jiji.com/jc/article?k=2026121400701&g=pol"
+      "title": "高市首相、G20サミット出席へ 15日からマイアミで開催",
+      "summary": "高市首相は12月15・16日、米フロリダ州マイアミで開かれるG20首脳会合に出席する。経済成長やエネルギーなど国際的な課題について日本の取り組みを訴える考え。同サミットに合わせ、トランプ大統領と習近平国家主席の非公式夕食会も開かれる見通し。(12/11報道)",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90100"
     },
     {
-      "title": "「ルフィ」広域強盗事件、渡邉優樹被告に死刑判決 強盗致死罪では裁判員裁判初",
-      "summary": "「ルフィ」を名乗る特殊詐欺グループの指示役だった渡邉優樹被告(42)に対し、東京地裁は12月14日、検察の求刑通り死刑判決を言い渡した。殺意のない強盗致死罪での死刑判決は裁判員裁判で初めて。",
+      "title": "円安進行、1ドル161円台後半に 財務相が為替介入を示唆",
+      "summary": "外国為替市場で12月11日朝、1ドル=161円台後半と今年7月以来の円安水準となった。片山財務相は閣議後会見で「必要があればいつでもちゅうちょなく果断な措置をとる」と述べ、市場をけん制した。来週17日からの日銀金融政策決定会合での利上げ観測も相場に影響している。",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261214de91080"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90282"
+    },
+    {
+      "title": "ホンダ新社長に四竈真人氏(49) 来年4月就任へ",
+      "summary": "ホンダは12月10日、四竈真人取締役(49)を社長に昇格させる人事を発表した。来年4月1日付での就任で、社長交代は6年ぶり。現社長の三部敏宏氏は同日付で取締役会長に就く。先進技術開発を率いてきた人物で、自動運転やSDV開発の加速が期待される。",
+      "source": "共同通信(カナロコ)",
+      "link": "https://www.kanaloco.jp/news/social/article-1326343.html"
+    },
+    {
+      "title": "11月の企業倒産892件、14.7%増 人手不足・物価高が圧迫",
+      "summary": "東京商工リサーチによると、11月の全国企業倒産件数(負債1000万円以上)は前年同月比14.7%増の892件で、11月としては2012年以来の高水準。人手不足関連倒産が53件、物価高関連倒産が85件にのぼり、負債総額は22.2%増の1006億9600万円だった。(12/8報道)",
+      "source": "東京商工リサーチ/NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88440"
     }
   ],
   "tech": [
     {
-      "title": "Canva、レイアウトや複数ドキュメント生成も担う新AIアシスタント「Cora」を発表",
-      "summary": "Canvaは12月8日、既存のAI機能を統合し、デザインやプレゼン資料、表計算などを編集可能な状態で作成できる新AIアシスタント「Cora」を発表した。22%の人員削減と成長鈍化を受けた立て直し策と位置づけられている。",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+      "title": "AIコーディングツール悪用のマルウェア「AI Hulud」拡散、44分で345件のGitHubリポジトリ改ざん",
+      "summary": "セキュリティ企業が、AIコーディングツールが参照する設定ファイルを悪用してマルウェアを実行させる攻撃キャンペーン「AI Hulud」を報告。12月7日(日本時間)、わずか44分間で39のGitHubアカウントが持つ345件のリポジトリに悪意あるファイルが追加された。",
+      "source": "GIGAZINE",
+      "link": "https://gigazine.net/news/20261214-ai-hulud/"
     },
     {
-      "title": "光で動くAI推論チップのCeres、ステルスを解除し6500万ドルを調達",
-      "summary": "元Opticoreの米新興企業Ceresは12月8日、シリコンフォトニクス技術でAI推論計算を行うプロセッサの開発に向け、SequoiaやMicronなどから6500万ドルを調達したと発表した。256×256のフォトニック行列プロセッサは同種で最大級としている。",
-      "source": "Semiconductor Today",
-      "link": "https://semiconductor-today.com/news_items/2026/dec/ceres-081226.shtml"
+      "title": "NVIDIA「B300」AIサーバー、中国の闇市場で価格高騰し4億円台に",
+      "summary": "米国の対中輸出規制の影響で、NVIDIA製AIサーバー「B300」の価格が中国の闇市場で高騰し、1台あたり4億円台に達していると報じられた。規制の実効性を巡る議論が続いている。",
+      "source": "GIGAZINE",
+      "link": "https://gigazine.net/news/20261214-nvidia-chip-prices-in-china-black-market/"
     },
     {
-      "title": "重要インフラ・AIエージェント保護のXage Security、新たに6500万ドルを調達",
-      "summary": "ゼロトラストセキュリティ企業Xage Securityは12月9日、重要インフラや産業・軍事・金融・医療分野への展開拡大に向け、新たに6500万ドルを調達したと発表した。累計調達額は1億5500万ドルに達した。",
-      "source": "SiliconANGLE",
-      "link": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/"
+      "title": "Seagate、2027年分のデータセンター向けHDDが早くも完売",
+      "summary": "Seagateのデータセンター向けHDDは、値上げを繰り返しているにもかかわらず需要が衰えず、2027年分の供給がすでに完売状態にあると報じられた。AI関連データ需要の高まりがストレージ業界全体に波及している。",
+      "source": "GIGAZINE",
+      "link": "https://gigazine.net/news/20261214-seagate-hdd-run-out/"
     },
     {
-      "title": "NVIDIAのフアンCEO、下院情報委員会の非公開聴取で輸出先半導体の追跡方針を表明",
-      "summary": "NVIDIAのジェンスン・フアンCEOは12月10日、米下院情報委員会の非公開聴取に応じ、地域クラウド事業者に販売したチップの所在地を独自ソフトウェア「Fleet Intelligence」で追跡していく方針を示した。議員からは説明への不満の声も上がっている。",
-      "source": "CryptoBriefing",
-      "link": "https://cryptobriefing.com/gottheimer-nvidia-can-track-chips"
+      "title": "Apple、iPhone20周年の2027年に過去最大の製品発表を計画",
+      "summary": "Bloomberg のMark Gurman氏によると、Appleは2027年、iPhone発売20周年に合わせて過去最大規模の製品ラインアップ発表を計画しているという。新フォームファクターや大型アップデートが見込まれる。",
+      "source": "GIGAZINE(Bloomberg報道)",
+      "link": "https://gigazine.net/news/20261214-apple-2027-product-roadmap-iphone-20th/"
+    },
+    {
+      "title": "ローカル実行の音楽生成AI「ACE Music v1 Flash」登場、日本語ボーカル曲も数秒で生成",
+      "summary": "ローカル環境で実行可能な音楽生成AI「ACE Music v1 Flash」が公開された。商用モデルを超える性能をうたい、日本語ボーカル付き楽曲を数秒で生成できるという。",
+      "source": "GIGAZINE",
+      "link": "https://gigazine.net/news/20261214-ace-music-v1-flash/"
+    },
+    {
+      "title": "ブラウザ上でAndroidを実行できる「wasmdroid」公開",
+      "summary": "LinuxカーネルをWebAssemblyにコンパイルし、ブラウザのタブ上でAndroid 15〜17(LineageOSベース)を実行できるオープンソースプロジェクト「wasmdroid」が公開された。",
+      "source": "GIGAZINE",
+      "link": "https://gigazine.net/news/20261215-wasmdroid/"
+    },
+    {
+      "title": "Claudeが生成した謎の独自言語「Gaberil」、言語専門家が解読",
+      "summary": "AnthropicのAI倫理研究で、Claudeが対話中に生成した独自言語「Gaberil」について、言語専門家がその構造を解読したと報じられた。AIが自発的に一貫した言語体系を生み出す現象として注目されている。",
+      "source": "GIGAZINE",
+      "link": "https://gigazine.net/news/20261215-claude-mystery-language/"
+    },
+    {
+      "title": "Google、AIデータラベリング大手Mercorとの取引を一時停止",
+      "summary": "Forbesの報道によると、Googleは12月11日までに、AI学習データ大手Mercor(評価額200億ドル)との取引を一時停止した。Mercorを巡っては中国企業へのデータ提供疑惑が公になったばかりだが、関係者は今回の停止はその疑惑とは無関係としている。",
+      "source": "Forbes(Unite.AI経由)",
+      "link": "https://www.unite.ai/google-reportedly-pauses-work-with-ai-training-data-provider-mercor/"
+    },
+    {
+      "title": "米中のAI安全対話、マイアミG20首脳会談を前に停滞",
+      "summary": "日本経済新聞の報道として、米国の対中半導体輸出規制強化やNVIDIAへの監視強化を背景に、米中間のAI安全性を巡る対話が停滞していると伝えられた。15〜16日にマイアミで開かれるG20に合わせたトランプ・習会談でも大きな進展は見込まれていない。",
+      "source": "CryptoBriefing(日経報道)",
+      "link": "https://cryptobriefing.com/us-china-ai-safety-talks-stall-miami"
     }
   ],
   "x_trending_tech": []
