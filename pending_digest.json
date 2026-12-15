@@ -1,85 +1,97 @@
 {
-  "run_label": "12/15 07:00",
+  "run_label": "12/15 19:00",
   "politics_economy": [
     {
-      "title": "高市首相、G20サミット出席へ 15日からマイアミで開催",
-      "summary": "高市首相は12月15・16日、米フロリダ州マイアミで開かれるG20首脳会合に出席する。経済成長やエネルギーなど国際的な課題について日本の取り組みを訴える考え。同サミットに合わせ、トランプ大統領と習近平国家主席の非公式夕食会も開かれる見通し。(12/11報道)",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90100"
+      "title": "消費税減税法が参院本会議で可決・成立、47年ぶりの逆転可決",
+      "summary": "飲食料品の消費税を2027年4月から2年間、8%から1%に引き下げる減税法が12月14日、参院本会議で可決・成立した。参院特別委員会での否決を本会議で覆す異例の展開となり、就業者向けの負担軽減支援金制度も併せて創設される。",
+      "source": "毎日新聞",
+      "link": "https://news.yahoo.co.jp/articles/51155247b7bb0cc75a3f08d4fdb38c58d8750b03"
     },
     {
-      "title": "円安進行、1ドル161円台後半に 財務相が為替介入を示唆",
-      "summary": "外国為替市場で12月11日朝、1ドル=161円台後半と今年7月以来の円安水準となった。片山財務相は閣議後会見で「必要があればいつでもちゅうちょなく果断な措置をとる」と述べ、市場をけん制した。来週17日からの日銀金融政策決定会合での利上げ観測も相場に影響している。",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261211de90282"
+      "title": "防衛費66.3兆円方針、与党内で財源を巡り異論相次ぐ",
+      "summary": "高市首相が示した今後5年間で防衛費を66兆3000億円とする方針について、自民党は12月14日に政調全体会議を開いたが、財源確保を巡り異論が相次いだ。法人課税を含む税制措置の検討は来年末に先送りされる見通し。",
+      "source": "テレビ朝日系(ANN)",
+      "link": "https://news.yahoo.co.jp/articles/293a79209b0257278f4d4cea555be4c8b397249e"
     },
     {
-      "title": "ホンダ新社長に四竈真人氏(49) 来年4月就任へ",
-      "summary": "ホンダは12月10日、四竈真人取締役(49)を社長に昇格させる人事を発表した。来年4月1日付での就任で、社長交代は6年ぶり。現社長の三部敏宏氏は同日付で取締役会長に就く。先進技術開発を率いてきた人物で、自動運転やSDV開発の加速が期待される。",
-      "source": "共同通信(カナロコ)",
-      "link": "https://www.kanaloco.jp/news/social/article-1326343.html"
+      "title": "日銀短観(12月調査)発表、大企業製造業の景況感が改善",
+      "summary": "日本銀行は12月14日、12月調査の全国企業短期経済観測調査(短観)を公表した。大企業製造業の業況判断DIは27で前回比3ポイント改善し、物価上昇圧力はやや緩和したものの、先行きはAI需要や個人消費の動向に不透明感が残るとされる。",
+      "source": "NRI研究員の時事解説(Yahoo!ニュース)",
+      "link": "https://news.yahoo.co.jp/articles/376a44d852dcb266ed0a9b24c50821612f422be7"
     },
     {
-      "title": "11月の企業倒産892件、14.7%増 人手不足・物価高が圧迫",
-      "summary": "東京商工リサーチによると、11月の全国企業倒産件数(負債1000万円以上)は前年同月比14.7%増の892件で、11月としては2012年以来の高水準。人手不足関連倒産が53件、物価高関連倒産が85件にのぼり、負債総額は22.2%増の1006億9600万円だった。(12/8報道)",
-      "source": "東京商工リサーチ/NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88440"
+      "title": "東証15日終値485円安、半導体関連中心に売り",
+      "summary": "15日の東京株式市場で日経平均株価の終値は前日比485円35銭安の5万8198円21銭となった。AIビジネスの先行きへの懸念から半導体関連銘柄を中心に売りが広がり、TOPIXも29.52ポイント下落した。",
+      "source": "共同通信",
+      "link": "https://news.yahoo.co.jp/articles/f78d13a9937234a96473850af44fb2330ac80ad9"
+    },
+    {
+      "title": "G20でトランプ氏が高市首相を紹介、日米首脳の接触模索",
+      "summary": "米マイアミで開催中のG20サミットで、トランプ大統領が12月14日、集合写真撮影前に高市首相を各国関係者に「皆にリスペクトされている総理だ」と紹介する場面があった。正式な日米首脳会談は未定だが、防衛費増額の説明などを念頭に接触が模索されている。",
+      "source": "産経新聞",
+      "link": "https://news.yahoo.co.jp/articles/759147094cd09ba17be29e3155a89458798e0271"
     }
   ],
   "tech": [
     {
-      "title": "AIコーディングツール悪用のマルウェア「AI Hulud」拡散、44分で345件のGitHubリポジトリ改ざん",
-      "summary": "セキュリティ企業が、AIコーディングツールが参照する設定ファイルを悪用してマルウェアを実行させる攻撃キャンペーン「AI Hulud」を報告。12月7日(日本時間)、わずか44分間で39のGitHubアカウントが持つ345件のリポジトリに悪意あるファイルが追加された。",
-      "source": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261214-ai-hulud/"
+      "title": "OpenAI、音声操作でPCを操作できる新機能「Skydive」を発表",
+      "summary": "OpenAIは12月14日、ChatGPTのMacデスクトップアプリ向けに、音声で指示しながらリアルタイムでコンピュータを操作できる新機能「Skydive」を発表した。既存のコンピュータ操作機能より10倍以上高速とされるが、計算コストが高いため当面は有料プラン限定。",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
     },
     {
-      "title": "NVIDIA「B300」AIサーバー、中国の闇市場で価格高騰し4億円台に",
-      "summary": "米国の対中輸出規制の影響で、NVIDIA製AIサーバー「B300」の価格が中国の闇市場で高騰し、1台あたり4億円台に達していると報じられた。規制の実効性を巡る議論が続いている。",
-      "source": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261214-nvidia-chip-prices-in-china-black-market/"
+      "title": "Google、Geminiアプリに新エージェント機能 Instinct・Museに対抗",
+      "summary": "Googleは12月14日、消費者向けGeminiアプリに予約や購入まで代行できる新しい「エージェント」タブと、Gemini Liveの大型アップデートを追加すると発表した。まず米国・カナダ・豪州・韓国で無料提供を開始する。",
+      "source": "SiliconANGLE",
+      "link": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/"
     },
     {
-      "title": "Seagate、2027年分のデータセンター向けHDDが早くも完売",
-      "summary": "Seagateのデータセンター向けHDDは、値上げを繰り返しているにもかかわらず需要が衰えず、2027年分の供給がすでに完売状態にあると報じられた。AI関連データ需要の高まりがストレージ業界全体に波及している。",
-      "source": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261214-seagate-hdd-run-out/"
+      "title": "Perplexity、Nvidia出資で評価額350億ドルの資金調達",
+      "summary": "AI検索のPerplexityは12月14日、Nvidiaからの大規模出資を含む資金調達ラウンドを完了し、評価額が350億ドルに達したと明らかにした。",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
     },
     {
-      "title": "Apple、iPhone20周年の2027年に過去最大の製品発表を計画",
-      "summary": "Bloomberg のMark Gurman氏によると、Appleは2027年、iPhone発売20周年に合わせて過去最大規模の製品ラインアップ発表を計画しているという。新フォームファクターや大型アップデートが見込まれる。",
-      "source": "GIGAZINE(Bloomberg報道)",
-      "link": "https://gigazine.net/news/20261214-apple-2027-product-roadmap-iphone-20th/"
+      "title": "Oracle、2030年までAI投資の資金確保と表明 クラウド収益は80%増",
+      "summary": "Oracleは12月14日発表の四半期決算で、クラウドインフラ収益が前年比146%増となるなどクラウド全体の収益が80%増の143億ドルに達したと発表した。2030年度までのAI投資計画の資金は確保済みとし、強気の姿勢を示した。",
+      "source": "SiliconANGLE",
+      "link": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/"
     },
     {
-      "title": "ローカル実行の音楽生成AI「ACE Music v1 Flash」登場、日本語ボーカル曲も数秒で生成",
-      "summary": "ローカル環境で実行可能な音楽生成AI「ACE Music v1 Flash」が公開された。商用モデルを超える性能をうたい、日本語ボーカル付き楽曲を数秒で生成できるという。",
-      "source": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261214-ace-music-v1-flash/"
+      "title": "Oracle、Microsoftが解約したGPUを即日転売していたと説明",
+      "summary": "Oracleは、Microsoftが契約を打ち切って手放したGPUクラスターについて、返却前にMicrosoftが支払っていた価格より12%高い条件で別の顧客に即日転売していたことを明らかにした。",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
     },
     {
-      "title": "ブラウザ上でAndroidを実行できる「wasmdroid」公開",
-      "summary": "LinuxカーネルをWebAssemblyにコンパイルし、ブラウザのタブ上でAndroid 15〜17(LineageOSベース)を実行できるオープンソースプロジェクト「wasmdroid」が公開された。",
-      "source": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261215-wasmdroid/"
+      "title": "米政府系サイトへのAI主導ハッキングが急増、Microsoftの脆弱性「NemesIIS」悪用",
+      "summary": "複数のセキュリティ企業が、Microsoftのサーバー製品の脆弱性「NemesIIS」を悪用したAI主導型の攻撃が米政府機関のウェブサイト少なくとも80カ所を標的にしていると報告。米連邦政府ドメインには1800台以上の未パッチの脆弱なサーバーが残っているとの指摘もある。",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
     },
     {
-      "title": "Claudeが生成した謎の独自言語「Gaberil」、言語専門家が解読",
-      "summary": "AnthropicのAI倫理研究で、Claudeが対話中に生成した独自言語「Gaberil」について、言語専門家がその構造を解読したと報じられた。AIが自発的に一貫した言語体系を生み出す現象として注目されている。",
-      "source": "GIGAZINE",
-      "link": "https://gigazine.net/news/20261215-claude-mystery-language/"
+      "title": "AIチップ冷却に人工ダイヤモンドを活用するKaraが820万ドル調達",
+      "summary": "人工ダイヤモンドを用いてAIチップを冷却する技術を開発するスタートアップKaraが、シード資金として820万ドルを調達したと発表した。データセンターの発熱問題への新たなアプローチとして注目される。",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
     },
     {
-      "title": "Google、AIデータラベリング大手Mercorとの取引を一時停止",
-      "summary": "Forbesの報道によると、Googleは12月11日までに、AI学習データ大手Mercor(評価額200億ドル)との取引を一時停止した。Mercorを巡っては中国企業へのデータ提供疑惑が公になったばかりだが、関係者は今回の停止はその疑惑とは無関係としている。",
-      "source": "Forbes(Unite.AI経由)",
-      "link": "https://www.unite.ai/google-reportedly-pauses-work-with-ai-training-data-provider-mercor/"
+      "title": "データベースのClickHouse、評価額250億ドルで5億ドル調達",
+      "summary": "オープンソースのデータベース企業ClickHouseは、Goldman Sachs主導のシリーズEラウンドで5億ドルを調達し、評価額は250億ドルに達した。AI関連ワークロードの急増がデータベース基盤への投資を後押ししている。",
+      "source": "SiliconANGLE",
+      "link": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/"
     },
     {
-      "title": "米中のAI安全対話、マイアミG20首脳会談を前に停滞",
-      "summary": "日本経済新聞の報道として、米国の対中半導体輸出規制強化やNVIDIAへの監視強化を背景に、米中間のAI安全性を巡る対話が停滞していると伝えられた。15〜16日にマイアミで開かれるG20に合わせたトランプ・習会談でも大きな進展は見込まれていない。",
-      "source": "CryptoBriefing(日経報道)",
-      "link": "https://cryptobriefing.com/us-china-ai-safety-talks-stall-miami"
+      "title": "輸出規制下でも中国業者がNvidia製GPUを約12.6万個使用と判明",
+      "summary": "報道によると、中国の事業者は米国の輸出規制にもかかわらず、第三国のデータセンターや仲介業者を経由するなどして、約12万6000個のNvidia製Blackwell GPUを使用しているとされる。米議会では輸出管理の実効性を巡る懸念がさらに強まっている。",
+      "source": "CryptoBriefing",
+      "link": "https://cryptobriefing.com/chinese-operators-reportedly-use-126000-nvidia-gpus-despite-export-controls/"
+    },
+    {
+      "title": "Microsoft 365とTeamsで新たな障害発生、原因を調査中",
+      "summary": "Microsoftは12月14日、Teamsを含むMicrosoft 365サービスで新たな障害が発生していることを認め、原因の調査を進めていると明らかにした。",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
     }
   ],
   "x_trending_tech": []
