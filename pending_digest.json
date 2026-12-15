@@ -1,97 +1,61 @@
 {
-  "run_label": "12/15 19:00",
+  "run_label": "12/16 07:00",
   "politics_economy": [
     {
-      "title": "消費税減税法が参院本会議で可決・成立、47年ぶりの逆転可決",
-      "summary": "飲食料品の消費税を2027年4月から2年間、8%から1%に引き下げる減税法が12月14日、参院本会議で可決・成立した。参院特別委員会での否決を本会議で覆す異例の展開となり、就業者向けの負担軽減支援金制度も併せて創設される。",
-      "source": "毎日新聞",
-      "link": "https://news.yahoo.co.jp/articles/51155247b7bb0cc75a3f08d4fdb38c58d8750b03"
+      "title": "トランプ氏、G20会場で高市首相を自身の執務室に案内 予定外の接触",
+      "summary": "米マイアミで開催中のG20サミットに出席した高市首相は12月14日、トランプ大統領から会場内の執務室に案内されるという予定外の接触があった。官房副長官は正式な会談・懇談には当たらないと説明している。",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91637"
     },
     {
-      "title": "防衛費66.3兆円方針、与党内で財源を巡り異論相次ぐ",
-      "summary": "高市首相が示した今後5年間で防衛費を66兆3000億円とする方針について、自民党は12月14日に政調全体会議を開いたが、財源確保を巡り異論が相次いだ。法人課税を含む税制措置の検討は来年末に先送りされる見通し。",
-      "source": "テレビ朝日系(ANN)",
-      "link": "https://news.yahoo.co.jp/articles/293a79209b0257278f4d4cea555be4c8b397249e"
+      "title": "日経平均、半導体株安で反落 15日大引けは485円安の5万8198円",
+      "summary": "12月15日の東京株式市場で日経平均株価は前日比485円35銭安の5万8198円21銭で取引を終えた。前日の米ハイテク株安を受け、AI・半導体関連株を中心に売りが広がった。",
+      "source": "株探(共同通信配信)",
+      "link": "https://kabutan.jp/news/marketnews/?b=n202612151104"
     },
     {
-      "title": "日銀短観(12月調査)発表、大企業製造業の景況感が改善",
-      "summary": "日本銀行は12月14日、12月調査の全国企業短期経済観測調査(短観)を公表した。大企業製造業の業況判断DIは27で前回比3ポイント改善し、物価上昇圧力はやや緩和したものの、先行きはAI需要や個人消費の動向に不透明感が残るとされる。",
-      "source": "NRI研究員の時事解説(Yahoo!ニュース)",
-      "link": "https://news.yahoo.co.jp/articles/376a44d852dcb266ed0a9b24c50821612f422be7"
-    },
-    {
-      "title": "東証15日終値485円安、半導体関連中心に売り",
-      "summary": "15日の東京株式市場で日経平均株価の終値は前日比485円35銭安の5万8198円21銭となった。AIビジネスの先行きへの懸念から半導体関連銘柄を中心に売りが広がり、TOPIXも29.52ポイント下落した。",
-      "source": "共同通信",
-      "link": "https://news.yahoo.co.jp/articles/f78d13a9937234a96473850af44fb2330ac80ad9"
-    },
-    {
-      "title": "G20でトランプ氏が高市首相を紹介、日米首脳の接触模索",
-      "summary": "米マイアミで開催中のG20サミットで、トランプ大統領が12月14日、集合写真撮影前に高市首相を各国関係者に「皆にリスペクトされている総理だ」と紹介する場面があった。正式な日米首脳会談は未定だが、防衛費増額の説明などを念頭に接触が模索されている。",
-      "source": "産経新聞",
-      "link": "https://news.yahoo.co.jp/articles/759147094cd09ba17be29e3155a89458798e0271"
+      "title": "日銀、12月17・18日会合で利上げ公算大 市場織り込みは9割に",
+      "summary": "日銀は17・18日の金融政策決定会合で、政策金利を現在の1.25%程度から1.5%程度へ引き上げる方向で最終調整しているとみられる。ロイターの報道では、12月会合での利上げ確率は足元で9割に達しているという。",
+      "source": "ニューズウィーク日本版(ロイター)",
+      "link": "https://www.newsweekjapan.jp/articles/-/342446"
     }
   ],
   "tech": [
     {
-      "title": "OpenAI、音声操作でPCを操作できる新機能「Skydive」を発表",
-      "summary": "OpenAIは12月14日、ChatGPTのMacデスクトップアプリ向けに、音声で指示しながらリアルタイムでコンピュータを操作できる新機能「Skydive」を発表した。既存のコンピュータ操作機能より10倍以上高速とされるが、計算コストが高いため当面は有料プラン限定。",
+      "title": "Nvidia、対中国向けAIチップの一部出荷を停止か",
+      "summary": "Nvidiaは12月15日までに、L20やRTX Pro 5000、RTX Pro 6000Dなど複数のAIチップの中国向け出荷を一時停止したと報じられた。ジェンスン・フアンCEOを巡る米議会での審議を控えたタイミングでの動きとされる。",
       "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china"
     },
     {
-      "title": "Google、Geminiアプリに新エージェント機能 Instinct・Museに対抗",
-      "summary": "Googleは12月14日、消費者向けGeminiアプリに予約や購入まで代行できる新しい「エージェント」タブと、Gemini Liveの大型アップデートを追加すると発表した。まず米国・カナダ・豪州・韓国で無料提供を開始する。",
-      "source": "SiliconANGLE",
-      "link": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/"
+      "title": "Cloudflare、7年総額86億ドル超のAI向けCPUコンピューティング契約を発表",
+      "summary": "Cloudflareは12月14日、米国の大手AI企業との間で7年間総額86億ドル超のCPUコンピューティング契約を結んだとSECに開示した。エージェント向けワークロード拡大を見込んだ大型契約としている。",
+      "source": "Cloudflare(SEC 8-K開示)",
+      "link": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
     },
     {
-      "title": "Perplexity、Nvidia出資で評価額350億ドルの資金調達",
-      "summary": "AI検索のPerplexityは12月14日、Nvidiaからの大規模出資を含む資金調達ラウンドを完了し、評価額が350億ドルに達したと明らかにした。",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+      "title": "中国Hygon、Nvidia H200級の新型AI GPU「DCU-4G」を12月中に発表へ",
+      "summary": "中国半導体大手Hygonが、性能面でNvidiaのH200に匹敵するとされる新型GPU「DCU-4G」を12月中に発表する見込みだと報じられた。複数の顧客への先行提供・テストも進んでいるという。",
+      "source": "TrendForce",
+      "link": "https://www.trendforce.com/news/2026/12/10/news-hygon-reportedly-readies-dcu-4g-gpu-supernodes-for-december-performance-said-to-match-global-flagships/"
     },
     {
-      "title": "Oracle、2030年までAI投資の資金確保と表明 クラウド収益は80%増",
-      "summary": "Oracleは12月14日発表の四半期決算で、クラウドインフラ収益が前年比146%増となるなどクラウド全体の収益が80%増の143億ドルに達したと発表した。2030年度までのAI投資計画の資金は確保済みとし、強気の姿勢を示した。",
-      "source": "SiliconANGLE",
-      "link": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/"
-    },
-    {
-      "title": "Oracle、Microsoftが解約したGPUを即日転売していたと説明",
-      "summary": "Oracleは、Microsoftが契約を打ち切って手放したGPUクラスターについて、返却前にMicrosoftが支払っていた価格より12%高い条件で別の顧客に即日転売していたことを明らかにした。",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
-    },
-    {
-      "title": "米政府系サイトへのAI主導ハッキングが急増、Microsoftの脆弱性「NemesIIS」悪用",
-      "summary": "複数のセキュリティ企業が、Microsoftのサーバー製品の脆弱性「NemesIIS」を悪用したAI主導型の攻撃が米政府機関のウェブサイト少なくとも80カ所を標的にしていると報告。米連邦政府ドメインには1800台以上の未パッチの脆弱なサーバーが残っているとの指摘もある。",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
-    },
-    {
-      "title": "AIチップ冷却に人工ダイヤモンドを活用するKaraが820万ドル調達",
-      "summary": "人工ダイヤモンドを用いてAIチップを冷却する技術を開発するスタートアップKaraが、シード資金として820万ドルを調達したと発表した。データセンターの発熱問題への新たなアプローチとして注目される。",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
-    },
-    {
-      "title": "データベースのClickHouse、評価額250億ドルで5億ドル調達",
-      "summary": "オープンソースのデータベース企業ClickHouseは、Goldman Sachs主導のシリーズEラウンドで5億ドルを調達し、評価額は250億ドルに達した。AI関連ワークロードの急増がデータベース基盤への投資を後押ししている。",
-      "source": "SiliconANGLE",
-      "link": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/"
-    },
-    {
-      "title": "輸出規制下でも中国業者がNvidia製GPUを約12.6万個使用と判明",
-      "summary": "報道によると、中国の事業者は米国の輸出規制にもかかわらず、第三国のデータセンターや仲介業者を経由するなどして、約12万6000個のNvidia製Blackwell GPUを使用しているとされる。米議会では輸出管理の実効性を巡る懸念がさらに強まっている。",
+      "title": "Broadcom、2027年度AIチップ売上目標を1250億ドルに上方修正",
+      "summary": "Broadcomは2027会計年度のAI半導体売上見通しを従来の1150億ドルから1250億ドルに引き上げた。直近四半期のAI関連売上は前年比245%増の223億ドルとなり、カスタムプロセッサ需要の強さを示した。",
       "source": "CryptoBriefing",
-      "link": "https://cryptobriefing.com/chinese-operators-reportedly-use-126000-nvidia-gpus-despite-export-controls/"
+      "link": "https://cryptobriefing.com/broadcom-raises-fy27-ai-revenue-forecast/"
     },
     {
-      "title": "Microsoft 365とTeamsで新たな障害発生、原因を調査中",
-      "summary": "Microsoftは12月14日、Teamsを含むMicrosoft 365サービスで新たな障害が発生していることを認め、原因の調査を進めていると明らかにした。",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+      "title": "英CMA、MetaによるWhatsApp上の他社AIエージェント排除疑惑を正式調査",
+      "summary": "英競争市場庁(CMA)は、MetaがWhatsApp上で自社AIエージェント「Muse」を優遇し、他社AIエージェントのアクセスを制限した疑いについて正式調査を開始したと発表。暫定的な是正措置の発動も検討しているという。",
+      "source": "CryptoBriefing",
+      "link": "https://cryptobriefing.com/cma-interim-measures-meta-whatsapp-ai/"
+    },
+    {
+      "title": "GitHub、5月の侵害で内部リポジトリ約4300件が流出していたと規模拡大を公表",
+      "summary": "GitHubは、5月に発生した侵害事案で持ち出された内部リポジトリが当初発表の約3800件から約4300件に拡大したと公表した。顧客企業への通知は12月10日に行われ、一部にEnterprise Server更新パッケージの署名鍵も含まれていたという。",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
     }
   ],
   "x_trending_tech": []
