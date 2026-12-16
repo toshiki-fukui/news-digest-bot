@@ -1,61 +1,73 @@
 {
-  "run_label": "12/16 07:00",
+  "run_label": "12/16 19:00",
   "politics_economy": [
     {
-      "title": "トランプ氏、G20会場で高市首相を自身の執務室に案内 予定外の接触",
-      "summary": "米マイアミで開催中のG20サミットに出席した高市首相は12月14日、トランプ大統領から会場内の執務室に案内されるという予定外の接触があった。官房副長官は正式な会談・懇談には当たらないと説明している。",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261215de91637"
+      "title": "日経平均、16日続落 一時1300円超安も後場に買い戻しで下げ縮小",
+      "summary": "12月16日の東京株式市場で日経平均株価は前日比165円10銭安の5万8033円11銭で取引を終えた。米国の追加利上げ観測を受けて寄り付き後に半導体・金融株中心に売りが広がり一時1300円超安となったが、後場は米中半導体分野での協力報道を受けてAI・半導体関連に買い戻しが入り下げ幅を縮小した。",
+      "source": "財経新聞",
+      "link": "https://www.zaikei.co.jp/article/20261216/882685.html"
     },
     {
-      "title": "日経平均、半導体株安で反落 15日大引けは485円安の5万8198円",
-      "summary": "12月15日の東京株式市場で日経平均株価は前日比485円35銭安の5万8198円21銭で取引を終えた。前日の米ハイテク株安を受け、AI・半導体関連株を中心に売りが広がった。",
-      "source": "株探(共同通信配信)",
-      "link": "https://kabutan.jp/news/marketnews/?b=n202612151104"
+      "title": "日銀、17・18日会合で利上げほぼ確実視 焦点は「次の一手」への言及",
+      "summary": "12月17・18日に開かれる日銀金融政策決定会合では、政策金利を1.25%程度から1.5%程度へ引き上げることが市場でほぼ完全に織り込まれている。利上げ自体は材料として出尽くしており、来年1月の追加利上げの可能性など植田総裁が「次回会合」についてどう語るかが円相場の焦点になるとみられている。",
+      "source": "外為どっとコム",
+      "link": "https://www.gaitame.com/media/entry/2026/12/16/100000"
     },
     {
-      "title": "日銀、12月17・18日会合で利上げ公算大 市場織り込みは9割に",
-      "summary": "日銀は17・18日の金融政策決定会合で、政策金利を現在の1.25%程度から1.5%程度へ引き上げる方向で最終調整しているとみられる。ロイターの報道では、12月会合での利上げ確率は足元で9割に達しているという。",
-      "source": "ニューズウィーク日本版(ロイター)",
-      "link": "https://www.newsweekjapan.jp/articles/-/342446"
+      "title": "消費減税、来年4月から実施へ 飲食料品1%に、就業者には新給付金",
+      "summary": "12月14日に成立した消費税減税関連法に基づき、来年4月から2年間、飲食料品の消費税率が1%に引き下げられる。あわせて就業者向けの新たな給付制度も創設される見通し。約10兆円とされる財源の具体化は先送りされている。",
+      "source": "熊本日日新聞",
+      "link": "https://kumanichi.com/articles/2068456"
+    },
+    {
+      "title": "高市内閣支持率48.6%に下落 ANN世論調査、前月比2.2ポイント減",
+      "summary": "ANNが12月12・13日に実施した世論調査で、高市内閣の支持率は48.6%となり、前回調査から2.2ポイント下落した。定数削減法案や消費税減税を巡る与野党攻防が続く中、政権運営への評価が徐々に厳しさを増している。",
+      "source": "ANNニュース(熊本朝日放送)",
+      "link": "https://www.kab.co.jp/news/article/17129791"
+    },
+    {
+      "title": "防衛費66.3兆円に増額も、円安・物価高で装備調達にしわ寄せ懸念",
+      "summary": "高市政権は来年度からの5年間の防衛費を66兆3000億円程度とする方針を示したが、円安や物価高で契約済み装備の支払いが膨らんでおり、増額分が実質的な調達能力の向上につながらない可能性が指摘されている。財源の一部では法人増税も視野に、来年末に向け与党税制調査会で議論される見通し。",
+      "source": "PRESIDENT Online",
+      "link": "https://president.jp/articles/-/124319"
     }
   ],
   "tech": [
     {
-      "title": "Nvidia、対中国向けAIチップの一部出荷を停止か",
-      "summary": "Nvidiaは12月15日までに、L20やRTX Pro 5000、RTX Pro 6000Dなど複数のAIチップの中国向け出荷を一時停止したと報じられた。ジェンスン・フアンCEOを巡る米議会での審議を控えたタイミングでの動きとされる。",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china"
+      "title": "DeepSeek、新型「V4.1-Flash」を公開 NvidiaとHuawei Ascendの混在学習で訓練",
+      "summary": "中国DeepSeekは12月14日、新モデル「DeepSeek-V4.1-Flash-1214」を公開した。NvidiaのGPUとHuaweiのAscend 950DTチップを組み合わせて学習させたとしており、重みはMITライセンスで無料公開されている。米国の対中輸出規制下で中国勢が国産チップ活用を進める動きの一環とみられる。",
+      "source": "The Next Web",
+      "link": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214"
     },
     {
-      "title": "Cloudflare、7年総額86億ドル超のAI向けCPUコンピューティング契約を発表",
-      "summary": "Cloudflareは12月14日、米国の大手AI企業との間で7年間総額86億ドル超のCPUコンピューティング契約を結んだとSECに開示した。エージェント向けワークロード拡大を見込んだ大型契約としている。",
-      "source": "Cloudflare(SEC 8-K開示)",
-      "link": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+      "title": "Anthropic、Claudeでホーム画面ウィジェットを自動生成できるベータ機能を提供開始",
+      "summary": "Anthropicは12月14日、Pro/Max/Ultra契約者向けに、文章や音声の指示だけでiPhone・iPad・Androidのホーム画面ウィジェットをClaudeに作らせられるベータ機能を発表した。連携アプリのデータを反映し15〜60分ごとに自動更新される仕組みで、初回生成がうまくいかない場合があるなど制約も残るとしている。",
+      "source": "TestingCatalog",
+      "link": "https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/"
     },
     {
-      "title": "中国Hygon、Nvidia H200級の新型AI GPU「DCU-4G」を12月中に発表へ",
-      "summary": "中国半導体大手Hygonが、性能面でNvidiaのH200に匹敵するとされる新型GPU「DCU-4G」を12月中に発表する見込みだと報じられた。複数の顧客への先行提供・テストも進んでいるという。",
-      "source": "TrendForce",
-      "link": "https://www.trendforce.com/news/2026/12/10/news-hygon-reportedly-readies-dcu-4g-gpu-supernodes-for-december-performance-said-to-match-global-flagships/"
+      "title": "Samsung、HBM4Eの量産前倒しへ SK hynixとのAIメモリ首位争いが激化",
+      "summary": "Samsung Electronicsが、次世代広帯域メモリ「HBM4E」の量産を世界に先駆けて前倒しで開始する可能性があると報じられた。調査会社のデータでは今年に入りSK hynixとのHBM市場シェア差が大きく縮小しており、来年にかけて両社の競争がさらに激しくなるとみられている。",
+      "source": "SamMobile",
+      "link": "https://sammobile.com/news/samsung-become-world-first-company-make-hbm4e-chips/"
     },
     {
-      "title": "Broadcom、2027年度AIチップ売上目標を1250億ドルに上方修正",
-      "summary": "Broadcomは2027会計年度のAI半導体売上見通しを従来の1150億ドルから1250億ドルに引き上げた。直近四半期のAI関連売上は前年比245%増の223億ドルとなり、カスタムプロセッサ需要の強さを示した。",
-      "source": "CryptoBriefing",
-      "link": "https://cryptobriefing.com/broadcom-raises-fy27-ai-revenue-forecast/"
+      "title": "TSMC、米テキサス州に226億ドル規模の2nm以降新工場を検討 2031年稼働目標",
+      "summary": "TSMCが、テキサス州ブラゾス郡に約226億ドルを投じて2ナノメートル以降の最先端プロセス工場を建設する計画を検討していることが、同州への税優遇申請書類から明らかになった。実現すれば2027年着工・2031年完成を目指すとされ、アリゾナに続く米国内2番目の大規模拠点となる見通し。",
+      "source": "Storm.mg(台湾メディア日本語版)",
+      "link": "https://japan.storm.mg/articles/1191494"
     },
     {
-      "title": "英CMA、MetaによるWhatsApp上の他社AIエージェント排除疑惑を正式調査",
-      "summary": "英競争市場庁(CMA)は、MetaがWhatsApp上で自社AIエージェント「Muse」を優遇し、他社AIエージェントのアクセスを制限した疑いについて正式調査を開始したと発表。暫定的な是正措置の発動も検討しているという。",
-      "source": "CryptoBriefing",
-      "link": "https://cryptobriefing.com/cma-interim-measures-meta-whatsapp-ai/"
+      "title": "AI向け先端DRAM優先で汎用品が逼迫、価格が「逆転」",
+      "summary": "AI需要の急拡大を受けて半導体メーカー各社が先端DRAMの生産を優先した結果、汎用DRAMの需給が逼迫し、価格が先端品を上回る「逆転」現象が起きていると日本経済新聞が報じた。AIブームが記憶媒体市場全体の構造に歪みを生んでいる実態を示している。",
+      "source": "日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUB2797Q0X21C26A1000000/"
     },
     {
-      "title": "GitHub、5月の侵害で内部リポジトリ約4300件が流出していたと規模拡大を公表",
-      "summary": "GitHubは、5月に発生した侵害事案で持ち出された内部リポジトリが当初発表の約3800件から約4300件に拡大したと公表した。顧客企業への通知は12月10日に行われ、一部にEnterprise Server更新パッケージの署名鍵も含まれていたという。",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+      "title": "米中半導体協力報道でAI関連株に買い戻し 東京市場クロージング",
+      "summary": "12月16日の東京株式市場では、米中間で半導体分野の協力が進むとの報道を受けて先行き不透明感が幾分後退し、AI関連株を中心に買い戻しの動きが強まった。日経平均は前日比165円安と続落したものの、後場にかけて下げ幅を大きく縮めた。",
+      "source": "財経新聞",
+      "link": "https://www.zaikei.co.jp/article/20261216/882698.html"
     }
   ],
   "x_trending_tech": []
