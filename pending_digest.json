@@ -1,93 +1,56 @@
 {
-  "run_label": "12/17 19:00",
+  "run_label": "12/18 19:00",
   "politics_economy": [
     {
-      "title": "日銀、17日から金融政策決定会合を開始 ― 18日に追加利上げを最終判断へ",
-      "summary": "日銀は17日から2日間の日程で金融政策決定会合を開催。政策金利を現行の1.25%程度から1.5%程度へ引き上げるかどうか、18日に最終判断する見通し。(17日報道)",
+      "title": "日銀、政策金利を1.5%程度に追加利上げ ― 37年ぶり年3回の利上げに",
+      "summary": "日銀は18日の金融政策決定会合で、7対2の賛成多数で政策金利を0.25%引き上げ1.5%程度とすることを決定。年3回の利上げはバブル期の1989年以来37年ぶり。11月の生鮮食品を除くCPIが前年比2.6%に加速したことも背景。植田総裁は会見で、今後の利上げのペースや時期について予断は持っていないと説明した。(18日発表)",
       "source": "NHKニュースウェブ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93129"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93478"
     },
     {
-      "title": "高市首相、G20サミット出席を終え帰国",
-      "summary": "米マイアミで開催されたG20サミットへの出席を終えた高市首相が、17日未明に日本へ帰国した。",
-      "source": "NHKニュースウェブ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261217de92762"
+      "title": "政府、安全保障関連3文書を改定 ― 防衛費5年で66兆円規模に、原潜導入も検討課題に",
+      "summary": "政府は18日、国家安全保障会議と臨時閣議で国家安全保障戦略など安保関連3文書の改定を決定したと報じられた。来年度からの5年間の防衛費を66兆円超とし、原子力潜水艦導入の是非は2031年度以降をめどに結論を出す方向とされる。(18日報道)",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026121800192&g=pol"
     },
     {
-      "title": "円相場、17日は小幅安 ― 日銀会合の結果見極めで様子見ムード",
-      "summary": "17日の東京外国為替市場で円相場は小幅に値下がりし、午後5時時点で1ドル=162円程度で推移。日銀会合の結果を見極めたいとして積極的な売買は手控えられた。",
-      "source": "NHKニュースウェブ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93274"
+      "title": "与党、2027年度税制改正大綱を決定 ― 東京の法人事業税、地方再配分を拡大へ",
+      "summary": "自民党・日本維新の会は18日、2027年度の与党税制改正大綱を決定したと報じられた。東京都の法人事業税について国税化・地方再配分する割合を現行の約3割から引き上げ、東京と地方の税収格差是正を図る内容。(18日報道)",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026121800194&g=pol"
     },
     {
-      "title": "東京と地方の税収格差めぐり、高市首相と小池都知事が再配分引き上げで合意",
-      "summary": "法人事業税のうち地方へ再配分する割合(現行約3割)の引き上げとインフラ整備支援について、高市首相と東京都の小池知事が17日までに合意したと報じられた。",
-      "source": "NHKニュースウェブ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93020"
-    },
-    {
-      "title": "高市首相、税収格差是正をめぐる自民党内の検討状況の報告を受ける",
-      "summary": "来年度税制改正の焦点である東京と地方の税収格差是正について、高市首相が17日、自民党・小野寺税制調査会長らから党内の検討状況の報告を受けた。",
-      "source": "NHKニュースウェブ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93164"
+      "title": "東京株式市場、日銀利上げを無難に通過し反発 ― 円は161円台で下げ渋り",
+      "summary": "18日の東京株式市場で日経平均株価は反発。日銀の利上げ決定が事前予想通りだったことで「イベント通過」の安心感が広がり買いが優勢となった。外国為替市場では円が一時160円台まで上昇する場面もあったが、その後161円台前半で推移した。(18日)",
+      "source": "中日新聞Web",
+      "link": "https://www.chunichi.co.jp/article/1355118"
     }
   ],
   "tech": [
     {
-      "title": "Micron、Appleと85億ドル規模の米国製メモリーチップ契約で提携拡大",
-      "summary": "Appleの自社5Gモデム向けメモリーチップについて、Micronが米バージニア州の工場に追加投資し米国初のLPDDR5X生産を行う契約を締結。AppleはMicronの「American Manufacturing Program」にも参加する。(12/16発表)",
-      "source": "Reuters(Investing.com配信)",
-      "link": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
+      "title": "米商務長官、上院公聴会でNvidia製AIチップの対中流出問題について証言",
+      "summary": "ルトニック商務長官は17日、上院銀行委員会で3時間超にわたりNvidia製先端AIチップの中国流出問題について証言。ベッセント財務長官やグリア通商代表に輸出規制対応の遅れの責任を転嫁する一方、密輸疑惑の中心人物とされるアリス・ファン氏について近く起訴されるとの見通しを示した。ウォーレン上院議員ら与野党双方から答弁の曖昧さを批判された。(17日)",
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
     },
     {
-      "title": "Anthropic主導でAI関連株が反発 ― 新モデルへの思惑とチップ需要懸念後退",
-      "summary": "新型モデルへの思惑やAIチップの需給懸念緩和を背景に、Anthropic株を中心にAI関連株が反発したとBloombergが報じた。(12/16報道)",
-      "source": "Bloomberg",
-      "link": "https://bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease"
+      "title": "米4州、OpenAIやGoogleなど主要AI企業を提訴 ― 高リスクAIモデルの学習差し止めを要求",
+      "summary": "ロードアイランド州・ケンタッキー州・ニューハンプシャー州・ニューメキシコ州の司法長官は16日、連邦地裁にOpenAI・Anthropic・Google・Meta・SpaceXを相手取り、独立した第三者機関による安全性評価がなされるまで新型の高リスクAIモデルの学習・公開の差し止めを求める仮処分を申し立てた。Anthropicは請求内容には反対しつつ、政府による強い監督は支持すると表明した。(16日報道)",
+      "source": "TechStartups",
+      "link": "https://techstartups.com/2026/12/16/openai-anthropic-meta-google-spacex-and-others-sued-by-four-u-s-states-over-ai-safety-risks/"
     },
     {
-      "title": "AI業界の『資金枯渇』懸念強まる ― AnthropicやOpenAIが新たな資金調達を模索",
-      "summary": "巨額の計算資源投資を背景にAnthropicやOpenAIが新たな資金調達を模索しており、AI業界で資金繰りの逼迫懸念が強まっているとSemaforが報じた。(12/16報道)",
-      "source": "Semafor",
-      "link": "https://www.semafor.com/article/12/16/2026/ai-cash-crunch-intensifies-as-anthropic-openai-seek-new-funds"
-    },
-    {
-      "title": "Nvidia、対中国向けAIチップ4モデルの出荷を一時停止",
-      "summary": "Nvidiaは米輸出規制上は合法に販売可能なL20やRTX Pro 5000など4モデルの中国向け出荷を停止したとReutersが報道。理由・期間は非公表で、対中輸出コンプライアンスへの監視強化が背景との見方がある。(12/15報道)",
-      "source": "Reuters(SCMP配信)",
-      "link": "https://scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
-    },
-    {
-      "title": "Google、楽曲を先に設計してから生成する音楽AIモデル「Lyria 4」を発表",
-      "summary": "Googleは楽曲をタイムスタンプ付きのセクション構成として先に設計してから音声を生成する新音楽AIモデル「Lyria 4」を発表。Google Flow MusicやGemini APIなどで利用可能。(12/15発表)",
+      "title": "Google、サイバー防衛特化の新フロンティアAIモデル「Gemini Titanium」を発表",
+      "summary": "Googleは16日、脆弱性の発見からパッチ作成、マルウェア解析までを担う最先端サイバーセキュリティ特化モデル「Gemini Titanium」を発表。一般公開はせず、CrowdStrikeやPalo Alto Networksなど信頼できる防衛パートナー向けの新プログラム「Fairwind Beacon」経由でのみ提供する。(16日発表)",
       "source": "Google公式ブログ",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     },
     {
-      "title": "Google、確率ベースで構造化判断を返す新モデル「Gemini Decision 2」を公開",
-      "summary": "入力と固定の設問に対し各選択肢の確率を直接返す意思決定特化モデル「Gemini Decision 2」をGoogleが発表。レイテンシ120〜170ミリ秒程度で、Google AI StudioやGemini for businessで利用可能。(12/15発表)",
-      "source": "Google公式ブログ",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
-    },
-    {
-      "title": "Nvidia、オープンな意思決定特化AIモデル「Nemotron 3.5 Decision」を公開",
-      "summary": "AIエージェントの選択肢を確率分布として高速返答する約85億パラメータの軽量モデル「Nemotron 3.5 Decision」をNvidiaが公開。RTX PRO 6000上で中央値約18ミリ秒のレイテンシを謳う。(12/15発表)",
-      "source": "NVIDIA公式ブログ",
-      "link": "https://blogs.nvidia.com/blog/nemotron-3-5/"
+      "title": "ソフトバンク、海外通信事業者向けAI技術ブランド「AI INNOVENDOR」を発表",
+      "summary": "ソフトバンクは15日、自社で構築・運用するAIインフラ技術を海外の通信事業者に提供する新ブランドコンセプト「AI INNOVENDOR」を発表。2027年3月開催の「MWC27 Barcelona」で宮川潤一CEOが基調講演を行う予定。(15日発表)",
+      "source": "ソフトバンク公式発表",
+      "link": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261215_02"
     }
   ],
-  "x_trending_tech": [
-    {
-      "title": "イラスト依頼サービスSkebの納品物からAI生成の電子透かし検出、模倣疑惑にも発展",
-      "summary": "Skebの納品イラストからGoogleのSynthID電子透かしが検出され、生成AI使用疑惑から過去作品の模倣疑惑にまで発展した騒動をまとめた投稿。(12/16夜の投稿)",
-      "source": "@wmzl0268ty19964",
-      "link": "https://x.com/wmzl0268ty19964/status/2133167180594467276"
-    },
-    {
-      "title": "複数AIに新聞社説を要約させると、結論は一致でも『書かれていない前提』は大きく食い違うとの検証結果",
-      "summary": "新聞社説78本を複数のAIに要約させたところ、結論の一致率(73/78)に比べ、明示されていない前提の一致率は41%にとどまったとの検証結果を報告する投稿。(12/17夕方の投稿)",
-      "source": "@K_Ichida",
-      "link": "https://x.com/K_Ichida/status/2133487383840772323"
-    }
-  ]
+  "x_trending_tech": []
 }
