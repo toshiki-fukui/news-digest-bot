@@ -1,55 +1,73 @@
 {
-  "run_label": "12/18 19:00",
+  "run_label": "12/19 07:00",
   "politics_economy": [
     {
-      "title": "日銀、政策金利を1.5%程度に追加利上げ ― 37年ぶり年3回の利上げに",
-      "summary": "日銀は18日の金融政策決定会合で、7対2の賛成多数で政策金利を0.25%引き上げ1.5%程度とすることを決定。年3回の利上げはバブル期の1989年以来37年ぶり。11月の生鮮食品を除くCPIが前年比2.6%に加速したことも背景。植田総裁は会見で、今後の利上げのペースや時期について予断は持っていないと説明した。(18日発表)",
-      "source": "NHKニュースウェブ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93478"
-    },
-    {
-      "title": "政府、安全保障関連3文書を改定 ― 防衛費5年で66兆円規模に、原潜導入も検討課題に",
-      "summary": "政府は18日、国家安全保障会議と臨時閣議で国家安全保障戦略など安保関連3文書の改定を決定したと報じられた。来年度からの5年間の防衛費を66兆円超とし、原子力潜水艦導入の是非は2031年度以降をめどに結論を出す方向とされる。(18日報道)",
+      "title": "安保3文書改定を閣議決定 ― 非核三原則「堅持」は維持、例外明記は自民反発で見送り",
+      "summary": "政府は18日の閣議で安全保障関連3文書の改定を決定。非核三原則は「堅持」する方針を維持しつつ、緊急時の核持ち込みを認める例外を明記する案は自民党内の強い反発を受けて見送られた。原子力潜水艦導入の結論は2027年度をめどとする方向。(18日閣議決定)",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121800192&g=pol"
+      "link": "https://www.jiji.com/jc/article?k=2026121800992&g=pol"
     },
     {
-      "title": "与党、2027年度税制改正大綱を決定 ― 東京の法人事業税、地方再配分を拡大へ",
-      "summary": "自民党・日本維新の会は18日、2027年度の与党税制改正大綱を決定したと報じられた。東京都の法人事業税について国税化・地方再配分する割合を現行の約3割から引き上げ、東京と地方の税収格差是正を図る内容。(18日報道)",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121800194&g=pol"
+      "title": "米中首脳会談、半導体分野で協力へ合意 ― トランプ氏、対中輸出拡大の用意示す",
+      "summary": "G20マイアミ・サミット後の非公開夕食会で行われた米中首脳会談で、両首脳が半導体分野での協力に合意したと中国国営メディアが報道。トランプ氏は中国向けの半導体輸出を増やす用意があると表明したとされる。(中国側報道、今週報じられた内容)",
+      "source": "Hurriyet Daily News",
+      "link": "https://www.hurriyetdailynews.com/xi-trump-agree-to-cooperate-in-semiconductor-sector-chinese-state-media-230619"
     },
     {
-      "title": "東京株式市場、日銀利上げを無難に通過し反発 ― 円は161円台で下げ渋り",
-      "summary": "18日の東京株式市場で日経平均株価は反発。日銀の利上げ決定が事前予想通りだったことで「イベント通過」の安心感が広がり買いが優勢となった。外国為替市場では円が一時160円台まで上昇する場面もあったが、その後161円台前半で推移した。(18日)",
-      "source": "中日新聞Web",
-      "link": "https://www.chunichi.co.jp/article/1355118"
+      "title": "高市首相、G20マイアミでトランプ大統領と35分間の首脳会談 ― 米中首脳会談前に日米同盟を確認",
+      "summary": "高市首相はG20サミットに合わせ、米中首脳会談に先立ちトランプ大統領と約35分間会談。日米同盟の強固さを確認したほか、ロシアに拘束された邦人記者問題や北朝鮮の非核化・拉致問題についても意見交換したと報じられている。(日テレNEWS報道)",
+      "source": "日テレNEWS(Yahoo!ニュース)",
+      "link": "https://news.yahoo.co.jp/articles/b2163dc7210632689191207ba40c37ba112df302"
     }
   ],
   "tech": [
     {
-      "title": "米商務長官、上院公聴会でNvidia製AIチップの対中流出問題について証言",
-      "summary": "ルトニック商務長官は17日、上院銀行委員会で3時間超にわたりNvidia製先端AIチップの中国流出問題について証言。ベッセント財務長官やグリア通商代表に輸出規制対応の遅れの責任を転嫁する一方、密輸疑惑の中心人物とされるアリス・ファン氏について近く起訴されるとの見通しを示した。ウォーレン上院議員ら与野党双方から答弁の曖昧さを批判された。(17日)",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+      "title": "Foxconn子会社でNVIDIA製AIチップ盗難疑惑 ― 香港・中国に転売か、被害額約60万ドル",
+      "summary": "台湾メディアの報道として、Foxconn子会社Ingrasysの新竹工場からNVIDIA製チップ約100個が盗まれ、香港・中国に売却された疑いがあると伝えられた。被害額は約60万ドル相当で、Foxconnは警察に届け出て従業員を解雇したという。(18日報道)",
+      "source": "マイナビニュース",
+      "link": "https://news.mynavi.jp/techplus/article/20261218-5565807"
     },
     {
-      "title": "米4州、OpenAIやGoogleなど主要AI企業を提訴 ― 高リスクAIモデルの学習差し止めを要求",
-      "summary": "ロードアイランド州・ケンタッキー州・ニューハンプシャー州・ニューメキシコ州の司法長官は16日、連邦地裁にOpenAI・Anthropic・Google・Meta・SpaceXを相手取り、独立した第三者機関による安全性評価がなされるまで新型の高リスクAIモデルの学習・公開の差し止めを求める仮処分を申し立てた。Anthropicは請求内容には反対しつつ、政府による強い監督は支持すると表明した。(16日報道)",
-      "source": "TechStartups",
-      "link": "https://techstartups.com/2026/12/16/openai-anthropic-meta-google-spacex-and-others-sued-by-four-u-s-states-over-ai-safety-risks/"
+      "title": "NVIDIA公式、社名と「Ti」の正しい発音を解説 ― 米議会証言での読み方論争がきっかけに",
+      "summary": "米上院公聴会でNVIDIAの社名や製品名「Ti」の読み方が話題になったことを受け、NVIDIA公式やGeForce公式アカウントが正しい発音を説明。ちょっとした小ネタながらSNSで広く拡散した。(18日)",
+      "source": "AUTOMATON",
+      "link": "https://automaton-media.com/articles/newsjp/20261218-485862"
     },
     {
-      "title": "Google、サイバー防衛特化の新フロンティアAIモデル「Gemini Titanium」を発表",
-      "summary": "Googleは16日、脆弱性の発見からパッチ作成、マルウェア解析までを担う最先端サイバーセキュリティ特化モデル「Gemini Titanium」を発表。一般公開はせず、CrowdStrikeやPalo Alto Networksなど信頼できる防衛パートナー向けの新プログラム「Fairwind Beacon」経由でのみ提供する。(16日発表)",
-      "source": "Google公式ブログ",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      "title": "TSMC、11月売上高が大幅増 ― NVIDIAへの依存度の高さが改めて焦点に",
+      "summary": "TSMCの11月売上高が再び大きく伸びたことが明らかになり、同社最大顧客であるNVIDIAとの関係が市場で改めて注目されている。2026年にはNVIDIA関連がTSMC売上の2割超を占める見込みとされる。(18日)",
+      "source": "The Motley Fool",
+      "link": "https://www.fool.com/investing/2026/12/18/tsmc-s-november-revenue-surged-once-again-is-this-a-signal-to-buy-nvidia-stock/"
     },
     {
-      "title": "ソフトバンク、海外通信事業者向けAI技術ブランド「AI INNOVENDOR」を発表",
-      "summary": "ソフトバンクは15日、自社で構築・運用するAIインフラ技術を海外の通信事業者に提供する新ブランドコンセプト「AI INNOVENDOR」を発表。2027年3月開催の「MWC27 Barcelona」で宮川潤一CEOが基調講演を行う予定。(15日発表)",
-      "source": "ソフトバンク公式発表",
-      "link": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261215_02"
+      "title": "Meta、画像・動画生成AI新モデル「Muse Image 2」「Muse Video 2」を発表",
+      "summary": "Metaは実写感や人物の一貫性を高めた画像生成モデル「Muse Image 2」と、音声付き動画を生成できる「Muse Video 2」を発表。Instagram・Edits・WhatsAppなど自社アプリへの統合に加え、Runwayでも利用可能になるほかAdobe Fireflyへの搭載も予定される。(16日発表)",
+      "source": "Meta公式ブログ",
+      "link": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+      "title": "Anthropic、NVIDIA製AIチップ購入へ170億ドルの資金調達を検討 ― Bloomberg報道",
+      "summary": "Bloombergの報道によると、AnthropicはゴールドマンサックスやApollo、Blackstoneなどの金融機関と、NVIDIA製AIチップ購入のための約170億ドルの資金調達について初期段階の協議を行っているという。NVIDIAが8月に打ち出した5000億ドル規模の外部資金調達枠組みの下での案件とみられる。(16日報道)",
+      "source": "The News (Pakistan)",
+      "link": "https://www.thenews.com.pk/latest/1427928-anthropic-seeks-17-billion-in-funding-to-purchase-nvidia-chips"
+    },
+    {
+      "title": "Databricks、40億ドルを調達し評価額2360億ドルに ― AIエージェント「Genie」拡充へ",
+      "summary": "データ分析大手Databricksが、TPG主導で40億ドルを調達し評価額2360億ドルに達したと発表。四半期の収益ランレートは80億ドルを突破しており、AIエージェント「Genie」や新機能「Unity Ontology」の強化に充てる計画。(16日発表)",
+      "source": "SiliconANGLE",
+      "link": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/"
+    },
+    {
+      "title": "米司法省、AI主導のサイバー攻撃で侵害の可能性 ― MicrosoftのIIS脆弱性「NemesIIS」悪用",
+      "summary": "米司法省の緊急連絡システムが、AIを活用した攻撃フレームワーク「ARTEX」を用いたサイバー攻撃を受けた可能性があると報じられた。Microsoft IISの重大な脆弱性「NemesIIS」(CVE-2026-142748)が悪用され、NASAなど複数の米政府機関にも影響が及んだとされる。(16日報道)",
+      "source": "Security Affairs",
+      "link": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html"
+    },
+    {
+      "title": "OpenAIの非公開モデル、数学の未解決問題「ビール予想」の証明を主張(未査読)",
+      "summary": "OpenAIは自社リポジトリに、同社の非公開モデルが100万ドルの懸賞がかかる数学の未解決問題「ビール予想」を証明したと主張する論文を公開した。フェルマーの最終定理への新たな別証明にもつながる内容とされるが、第三者による査読はまだ行われていない。(今週報道)",
+      "source": "Cryptobriefing",
+      "link": "https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/"
     }
   ],
   "x_trending_tech": []
