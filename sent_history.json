@@ -1,13 +1,4 @@
 {
-  "https://news.web.nhk/newsweb/na/nd-20261215de91637": 1797373103,
-  "https://kabutan.jp/news/marketnews/?b=n202612151104": 1797373103,
-  "https://www.newsweekjapan.jp/articles/-/342446": 1797373103,
-  "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china": 1797373103,
-  "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm": 1797373103,
-  "https://www.trendforce.com/news/2026/12/10/news-hygon-reportedly-readies-dcu-4g-gpu-supernodes-for-december-performance-said-to-match-global-flagships/": 1797373103,
-  "https://cryptobriefing.com/broadcom-raises-fy27-ai-revenue-forecast/": 1797373103,
-  "https://cryptobriefing.com/cma-interim-measures-meta-whatsapp-ai/": 1797373103,
-  "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html": 1797373103,
   "https://www.zaikei.co.jp/article/20261216/882685.html": 1797415940,
   "https://www.gaitame.com/media/entry/2026/12/16/100000": 1797415940,
   "https://kumanichi.com/articles/2068456": 1797415940,
@@ -65,5 +56,16 @@
   "https://www.thenews.com.pk/latest/1427928-anthropic-seeks-17-billion-in-funding-to-purchase-nvidia-chips": 1797631530,
   "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/": 1797631530,
   "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html": 1797631530,
-  "https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/": 1797631530
+  "https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/": 1797631530,
+  "https://news.yahoo.co.jp/articles/2ff552a6ce27cafe9578df33b89c78b67d1cdc64": 1797675250,
+  "https://www.jiji.com/jc/article?k=2026121801164&g=pol&m=rss": 1797675250,
+  "https://www.chunichi.co.jp/article/1355253": 1797675250,
+  "https://finance.yahoo.co.jp/news/detail/fc7de66eed72301756c713e5f6355e76eb5a74e9": 1797675250,
+  "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/": 1797675250,
+  "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1": 1797675250,
+  "https://monoist.itmedia.co.jp/mn/articles/2612/16/news038.html": 1797675250,
+  "https://www.dailysabah.com/business/tech/tsmc-selects-texas-for-226-billion-chipmaking-campus/amp": 1797675250,
+  "https://news.web.nhk/newsweb/na/nd-20261217de93008": 1797675250,
+  "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/": 1797675250,
+  "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls": 1797675250
 }
